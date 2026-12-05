@@ -77,7 +77,7 @@ class HelpTableTests(unittest.TestCase):
                 self.assertEqual(confidence.count('scope="row"'), 3)
                 self.assertIn('Fictional reading exercise', confidence)
                 self.assertIn('pp-confidence-page', confidence)
-                self.assertIn('FtkX3AuujJk', confidence)
+                self.assertIn('vEWKLb2Nz1U', confidence)
                 self.assertNotIn('class="summary"', confidence)
                 self.assertIn('September 10, 2026', confidence)
                 continue
