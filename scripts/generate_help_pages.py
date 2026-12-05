@@ -451,7 +451,7 @@ PAGES = [
                 'describes how strongly the available signals support More/Over or Less/Under. A higher '
                 'score can support either direction. It is not a calibrated win probability, a prediction of '
                 'how many picks will win, or a reason to skip checking the line.',
-     'video': {'id': 'FtkX3AuujJk',
+     'video': {'id': 'vEWKLb2Nz1U',
                'title': 'What Does a 72 Confidence Score Mean? | Propeller Picks',
                'short_title': 'What Does a 72 Confidence Score Mean?',
                'description': 'Learn why a Propeller confidence score measures directional model strength '
