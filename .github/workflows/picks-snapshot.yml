@@ -7,6 +7,12 @@ name: Picks snapshot
 
 on:
   schedule:
+    # Morning backstops: GitHub sometimes drops or delays scheduled runs by
+    # hours (Dec 2 and Dec 5, 2026 lost the 06:30 ET SEO maintenance run, so
+    # the boards kept the prior day's slate all morning). Off-the-hour
+    # minutes, because top-of-hour schedules are the ones GitHub drops most.
+    - cron: "17 11 * * *" # 06:17 ET (07:17 EDT)
+    - cron: "47 13 * * *" # 08:47 ET (09:47 EDT)
     - cron: "5 16 * * *"  # 11:05 ET (12:05 EDT)
     - cron: "5 20 * * *"  # 15:05 ET (16:05 EDT)
     - cron: "35 22 * * *" # 17:35 ET (18:35 EDT)
