@@ -16,37 +16,42 @@
       "source": "ai-sports-betting/index.html"
     },
     "https://propellerpicks.com/analyzer/": {
-      "fingerprint": "eae90eb002b0ac458aef93f98bd505882ec9aa95467952fe803d76c59eb8f19a",
+      "fingerprint": "f9c4538746c7fa870807b9ff4b3559ef1d1f07756528fa32fc5164b44a3d4f34",
       "lastmod": "2026-12-05",
       "source": "analyzer/index.html"
     },
     "https://propellerpicks.com/analyzer/nba/": {
-      "fingerprint": "b06877de357265806dbe58eaa185815dc9e9a44be00adca2dd5b0cc33a89c31d",
+      "fingerprint": "fcc333bfb6aa05afe3faaec4f4d1cd9573d8f371f9976a38579e2f7c98e38962",
       "lastmod": "2026-12-05",
       "source": "analyzer/nba/index.html"
     },
     "https://propellerpicks.com/analyzer/nba/baylor-scheierman/": {
-      "fingerprint": "15125371bd7035e30e8892037be1291af97ca66e381c0c6196c534307918d5d3",
+      "fingerprint": "be837bc686b901ff11537a4782bd766a059e0bba43d91c2d20e6643fce2c2330",
       "lastmod": "2026-12-05",
       "source": "analyzer/nba/baylor-scheierman/index.html"
     },
     "https://propellerpicks.com/analyzer/nba/duncan-robinson/": {
-      "fingerprint": "5ee21b510dc16fb119a4dbac564e2546de3e555e8c9d15da6484e7d7c65a422c",
+      "fingerprint": "dfda437e79016748386dffb57c53d2fa1fe01fae5613f55e91b02eef2697b75d",
       "lastmod": "2026-12-05",
       "source": "analyzer/nba/duncan-robinson/index.html"
     },
     "https://propellerpicks.com/analyzer/nba/mitchell-robinson/": {
-      "fingerprint": "fd91c7c9fcef7f18330fc6ff550642e78a9fae0ea86f89f33e942a916faedb07",
+      "fingerprint": "b86c75b924e4a9cc876022930dae6f5f89458e34e62b6005656f3cbcc44df538",
       "lastmod": "2026-12-05",
       "source": "analyzer/nba/mitchell-robinson/index.html"
     },
+    "https://propellerpicks.com/analyzer/nba/sam-hauser/": {
+      "fingerprint": "460821423fa31171c1e12d901ffaae99bc56c11d38ab66a5de4f8ed6f62d3bac",
+      "lastmod": "2026-12-05",
+      "source": "analyzer/nba/sam-hauser/index.html"
+    },
     "https://propellerpicks.com/analyzer/nba/zach-edey/": {
-      "fingerprint": "f9eefff4dea6c4efb99cb22ee6ca941f51543d2d393960542c11251b3c463ce7",
+      "fingerprint": "dad48f20fcde80c0c00255f98e6f61112ee71705ea23be5af675006cca49bf10",
       "lastmod": "2026-12-05",
       "source": "analyzer/nba/zach-edey/index.html"
     },
     "https://propellerpicks.com/analyzer/nfl/": {
-      "fingerprint": "a68ca8bce7700d7b006cbef2fe498fa904582364701da627eb6ce734dd8e2366",
+      "fingerprint": "73794d3fdb80a2687bcecea65a18f25a13df75dc7466426ba04d2b0846e8529e",
       "lastmod": "2026-12-05",
       "source": "analyzer/nfl/index.html"
     },
@@ -316,12 +321,12 @@
       "source": "picks/mlb/index.html"
     },
     "https://propellerpicks.com/picks/nba/": {
-      "fingerprint": "b82086bbb8c734f9676c9e1d1881afcfac0e82b6a8a9357e159905bc7036d2f8",
+      "fingerprint": "0cff494d817cfefe67daa8eec758ff54f2d4acd80cc9860da962bba8823a45b0",
       "lastmod": "2026-12-05",
       "source": "picks/nba/index.html"
     },
     "https://propellerpicks.com/picks/nfl/": {
-      "fingerprint": "b8a29f85c7a2d1540aef0483c94e03de820143bd90dea26706c37ffb5a657eb2",
+      "fingerprint": "3ce2c6e2de09b9de92747691dd9321cc2693e33ae174690c361928f61fc18150",
       "lastmod": "2026-12-05",
       "source": "picks/nfl/index.html"
     },
@@ -331,12 +336,12 @@
       "source": "picks/nhl/index.html"
     },
     "https://propellerpicks.com/picks/pick6/": {
-      "fingerprint": "761760c980d23e598c9a54692b2ae3903259fbd7cc9c41b53a22f20357534e4e",
+      "fingerprint": "92b0dbc0b0e98492bb8920ba3c6123adb32a8b08bb15fd9bcdff688693d6450f",
       "lastmod": "2026-12-05",
       "source": "picks/pick6/index.html"
     },
     "https://propellerpicks.com/picks/prizepicks/": {
-      "fingerprint": "81c0255cc41f9571e28d332a114f2cda6682854359802eaeba3b4c0e9a0ccd94",
+      "fingerprint": "bea361b84ca516dd6be997b10dcdb64258d56cbd07160227e90a8d4193585bcc",
       "lastmod": "2026-12-05",
       "source": "picks/prizepicks/index.html"
     },
@@ -346,7 +351,7 @@
       "source": "picks/soccer/index.html"
     },
     "https://propellerpicks.com/picks/underdog/": {
-      "fingerprint": "97bfb4fe3936a3aeaa7270a475dfc69554807dc05385552e363090683718d609",
+      "fingerprint": "cbaf59eed4995f6eb2e2dc42ce447b009ada7cb637fc614c97497485bcac4a13",
       "lastmod": "2026-12-05",
       "source": "picks/underdog/index.html"
     },
