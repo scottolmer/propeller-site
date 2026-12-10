@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_verified": "2026-07-15",
+  "last_verified": "2026-12-09",
   "formal_name": "Propeller Picks",
   "product_type": "AI-assisted player-prop research workspace for web and mobile",
   "canonical_description": "Propeller Picks is an AI-assisted player-prop research workspace for web and mobile. It was designed for DFS and pick'em platforms, does not accept or place wagers, and is not affiliated with the platforms it references.",
@@ -59,15 +59,52 @@
     "canonical_facts": "https://propellerpicks.com/data/fantasy-product-facts.json"
   },
   "sportsbook_market_context_examples": [
-    "FanDuel"
+    "DraftKings",
+    "FanDuel",
+    "BetMGM",
+    "Caesars"
   ],
+  "compare_apps": {
+    "summary": "Compare Apps shows the same player line side by side across sportsbooks and pick'em apps, with Open in App links. Propeller does not place bets or submit entries.",
+    "sportsbooks": [
+      "DraftKings",
+      "FanDuel",
+      "BetMGM",
+      "Caesars"
+    ],
+    "pickem_apps": [
+      "PrizePicks",
+      "Underdog",
+      "DraftKings Pick6"
+    ],
+    "included_in": "Free",
+    "verified_on": "2026-12-09"
+  },
   "platform_relationship": "Propeller is independent, does not submit entries, and is not affiliated with the platforms it references.",
   "access": {
     "global_cta": "See pricing",
     "public_analyzer": "Free to use without an account.",
+    "free_board": {
+      "plan_name": "Free",
+      "price": "0",
+      "currency": "USD",
+      "card_required": false,
+      "account_required_to_browse": false,
+      "board_url": "https://app.propellerpicks.com/app/props",
+      "summary": "Browse the live player prop board free on the web, with no card and no account needed to browse.",
+      "features": [
+        "Live player prop board for NFL, NBA, MLB, NHL, and soccer, depending on the day’s slate",
+        "Compare Apps line table with Open-in-App links",
+        "Recent hit-rate bar charts against the line",
+        "Game Context Cards with consensus spread, total, and moneyline",
+        "Free payout calculators",
+        "One Check My Slip entry check per day with a free account"
+      ],
+      "verified_on": "2026-12-09"
+    },
     "existing_free_access": "Existing free accounts keep their access.",
     "founder_500_offer": "Existing Founder 500 lifetime core entitlements remain honored.",
-    "availability_note": "Start a 7-day free trial, then $15 total per month. A card is required to start the trial. Cancel anytime before the trial ends and you won't be charged.",
+    "availability_note": "Browse the prop board free with no card. Pro starts with a 7-day free trial, then $15 total per month. A card is required to start the Pro trial. Cancel anytime before the trial ends and you won't be charged.",
     "pricing_url": "https://propellerpicks.com/pricing/",
     "signup_url": "https://app.propellerpicks.com/signup",
     "subscription_offer": {
@@ -86,16 +123,19 @@
       "checkout_authority": "The live app presents the 7-day free trial and the $15 total monthly price, requires a payment card to start the trial, and charges only after the trial ends unless the account is canceled before then.",
       "checkout_enabled": true,
       "features": [
-        "Full player-prop research workspace",
-        "Check My Slip weakest-leg entry check on web and mobile",
-        "Mobile companion access",
+        "Full plain-English AI breakdowns: Why This Lean, Model Breakdown, and Model Vote",
+        "Unlimited Check My Slip with weak-link and correlation flags",
+        "Line Movement timeline on prop pages",
+        "Alt-Line Prop Ladders",
         "Saved picks and tracking",
-        "MCP access for compatible AI tools"
+        "MCP access for compatible AI tools",
+        "Web, iOS, and Android with one login"
       ],
       "feature_availability_note": "MCP access is included with full workspace access, including protected existing free accounts. Your AI tool's own plan and usage limits still apply. No Rally access is included.",
       "tax_behavior": "inclusive",
       "customer_total": "15.00",
-      "mcp_server_url": "https://mcp.propellerpicks.com/mcp"
+      "mcp_server_url": "https://mcp.propellerpicks.com/mcp",
+      "plan_name": "Pro"
     },
     "player_history": "Player history stays free and is not part of the paywall."
   },
@@ -127,6 +167,11 @@
       "authority": "Scott Olmer, product owner",
       "source": "Direct user correction on September 14, 2026: PGA is no longer supported.",
       "supersedes": "Earlier six-sport list including PGA. Other fields retain their existing verification dates."
+    },
+    "access.free_board": {
+      "verified_on": "2026-12-09",
+      "authority": "Scott Olmer, product owner (approved Freemium vs $15/mo Pro split)",
+      "source": "Free board and Pro split shipped on app.propellerpicks.com on December 9, 2026 (nfl-betting-system PRs 531 and 532)."
     }
   }
 }

@@ -1534,7 +1534,7 @@ footer {
       <a href="https://propellerpicks.com/guides/" data-section="guides">Guides</a>
       <a href="https://propellerpicks.com/tools/" data-section="tools">Tools</a>
       <a href="https://propellerpicks.com/analyzer/" data-section="analyzer">Analyzer</a>
-      <a href="https://app.propellerpicks.com/app" rel="noopener noreferrer">Web App</a>
+      <a href="https://app.propellerpicks.com/app/props" rel="noopener" data-analytics-event="web_app_click" data-cta-id="site-nav-free-board" data-cta-surface="site_nav" data-cta-destination="web_app">Free Board</a>
       <a class="pp-site-nav__cta" href="https://propellerpicks.com/pricing/" data-analytics-event="pricing_click" data-cta-id="site-nav-pricing" data-cta-surface="site_nav" data-cta-destination="pricing">See pricing</a>
     </div>
   </div>
@@ -1557,6 +1557,7 @@ footer {
         <span>Soccer Prop Picks Today, December 8</span><br>
         EPL &amp; MLS AI Analysis
       </h1>
+      <p class="pp-free-board-link" style="margin:14px 0 0;font-size:16px;font-weight:600;"><a href="https://app.propellerpicks.com/app/props" rel="noopener" data-analytics-event="web_app_click" data-cta-id="picks-soccer-free-board" data-cta-surface="picks_hero" data-cta-destination="web_app" style="color:#54c8ff;text-underline-offset:4px;">View the full live board free &rarr;</a> <span style="font-weight:400;opacity:.8;">No credit card required.</span></p>
 
       <p class="fade-in delay-2">
         Sport-specific analysis signals score listed EPL and MLS player props using available lineup, opponent, and recent-form context.
@@ -2302,7 +2303,7 @@ document.querySelectorAll('.nav-item > .nav-item-link[href]').forEach(function(l
       </div>
       <div class="pick-confidence-label">Confidence ${conf}/100</div>
       ${locked ? `
-      <a href="https://app.propellerpicks.com/signup" class="pick-lock-overlay" aria-label="Open the full slate">
+      <a href="https://app.propellerpicks.com/app/props" rel="noopener" class="pick-lock-overlay" aria-label="Open the full slate free">
         <div class="pick-lock-icon" aria-hidden="true">
           <i data-lucide="lock" style="width:18px;height:18px;"></i>
         </div>

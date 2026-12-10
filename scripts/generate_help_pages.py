@@ -62,13 +62,14 @@ PAGES = [
         "summary": 'Propeller Picks helps you research player props on web and mobile with AI-assisted analysis tailored to each sport. You can compare the information behind a prop and read a documented archive of historical results before making your own decision. Propeller is not a sportsbook and does not accept or place wagers.',
         "sections": [
             ("What Propeller Helps With", 'Propeller brings together matchup information, injuries, role changes, historical hit rates, market probability, recent form and confidence scores to help you research a player prop.'),
-            ("Who It Is For", "Propeller was designed for people researching player lines used on PrizePicks, Underdog Fantasy, and DraftKings Pick6. Sportsbook lines such as FanDuel may appear only as market context."),
+            ("Who It Is For", "Propeller was designed for people researching player lines used on PrizePicks, Underdog Fantasy, and DraftKings Pick6. Compare Apps also shows the same line at DraftKings, FanDuel, BetMGM, and Caesars, with Open in App links."),
             ("What Propeller Is Not", "Propeller is not a sportsbook, does not set lines, does not submit entries or place wagers, and does not pay out entries. It is independent and is not affiliated with the platforms it references."),
         ],
         "faqs": [
             ("What is Propeller Picks?", "Propeller Picks is an AI player prop research workspace for web and mobile. It analyzes over/under props with sport-specific signals, directional scores, a documented historical archive, and player-context pages."),
             ("Does Propeller Picks place bets for users?", "No. Propeller Picks does not place bets, accept wagers, or pay out entries. Users are responsible for their own decisions and local laws."),
-            ("What platforms was Propeller designed for?", "Propeller was designed for DFS and pick'em research used with PrizePicks, Underdog Fantasy, and DraftKings Pick6. Sportsbook lines such as FanDuel may appear only as market context. Propeller does not submit entries and is not affiliated with those platforms."),
+            ("What platforms was Propeller designed for?", "Propeller was designed for DFS and pick'em research used with PrizePicks, Underdog Fantasy, and DraftKings Pick6. Compare Apps shows the same line side by side across seven apps: DraftKings, FanDuel, BetMGM, Caesars, PrizePicks, Underdog, and DraftKings Pick6. Propeller does not place bets or submit entries and is not affiliated with those apps."),
+            ("Is Propeller Picks free?", "Yes. The live player prop board is free to browse on the web with no credit card and no account. Free includes Compare Apps, recent hit-rate charts, Game Context Cards, payout calculators, and one Check My Slip per day with a free account. Pro adds full AI breakdowns, unlimited Check My Slip with weak-link and correlation flags, the Line Movement timeline, and Alt-Line Prop Ladders for $15 a month, tax included, after a 7-day free trial. A card is required to start the Pro trial."),
         ],
         "related": ["/analyzer/", "/how-it-works/", "/results/", "/track-record/"],
     },
