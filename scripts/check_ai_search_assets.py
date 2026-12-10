@@ -63,7 +63,7 @@ def main() -> int:
         errors,
     )
 
-    require(len(PICKS) == 9, f"expected 9 picks pages, found {len(PICKS)}", errors)
+    require(len(PICKS) == 13, f"expected 13 picks pages, found {len(PICKS)}", errors)
     for path in PICKS:
         source = path.read_text(encoding="utf-8")
         rel = path.relative_to(ROOT)
