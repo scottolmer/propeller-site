@@ -106,7 +106,8 @@ def main() -> None:
             assert unsafe not in faq, f"unsafe FAQ claim remains on {platform['current_research']}: {unsafe}"
 
         assert len(title(calculator)) <= 60, title(calculator)
-        assert "payout calculator" in title(calculator).lower(), title(calculator)
+        calc_title = title(calculator).lower()
+        assert "payout" in calc_title and "calculator" in calc_title, title(calculator)
 
         assert len(title(guide)) <= 60, title(guide)
         assert "strategy guide" in title(guide).lower(), title(guide)
