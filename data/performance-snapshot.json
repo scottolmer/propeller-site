@@ -1,27 +1,27 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T16:23:21Z",
+  "generated_at": "2026-12-13T02:10:59Z",
   "latest_sample_game_date": "2026-12-11",
   "canonical_report": "https://propellerpicks.com/results/",
   "historical_database": {
     "unit": "raw graded analysis rows",
-    "total": 4313124,
-    "wins": 2768032,
-    "losses": 1543324,
-    "pushes": 1768,
-    "historical_outcome_rate": 64.2,
+    "total": 4385858,
+    "wins": 2804267,
+    "losses": 1579518,
+    "pushes": 2073,
+    "historical_outcome_rate": 64.0,
     "rate_formula": "wins / (wins + losses); pushes excluded",
     "source": "https://web-production-3c1c4.up.railway.app/api/public/results-summary"
   },
   "deduplicated_public_ledger": {
     "unit": "prop-result entries after the current public API collapse rules",
-    "total": 569900,
-    "wins": 372057,
-    "losses": 197661,
-    "pushes": 182,
-    "historical_outcome_rate": 65.3,
+    "total": 578496,
+    "wins": 376339,
+    "losses": 201954,
+    "pushes": 203,
+    "historical_outcome_rate": 65.1,
     "rate_formula": "wins / (wins + losses); pushes excluded",
-    "raw_to_ledger_ratio": 7.57,
+    "raw_to_ledger_ratio": 7.58,
     "source": "https://web-production-3c1c4.up.railway.app/api/public/results?days=3650&min_confidence=0&limit=100&offset=0"
   },
   "coverage": {
@@ -41,27 +41,27 @@
       "MLS"
     ],
     "top_raw_bucket": "MLB",
-    "top_raw_bucket_share": 75.3
+    "top_raw_bucket_share": 74.1
   },
   "raw_sport_buckets": [
     {
       "key": "nfl",
       "label": "NFL",
-      "total": 687219,
-      "wins": 341953,
-      "losses": 343596,
-      "pushes": 1670,
-      "win_rate": 49.9,
+      "total": 750036,
+      "wins": 372332,
+      "losses": 375729,
+      "pushes": 1975,
+      "win_rate": 49.8,
       "published": true
     },
     {
       "key": "nba",
       "label": "NBA",
-      "total": 93594,
-      "wins": 51731,
-      "losses": 41863,
+      "total": 103511,
+      "wins": 57587,
+      "losses": 45924,
       "pushes": 0,
-      "win_rate": 55.3,
+      "win_rate": 55.6,
       "published": true
     },
     {
@@ -141,25 +141,25 @@
       "min": 65,
       "max": 74,
       "all": {
-        "total": 1022679,
-        "wins": 795122,
-        "losses": 227481,
-        "pushes": 76,
-        "win_rate": 77.8
+        "total": 1031282,
+        "wins": 798974,
+        "losses": 232194,
+        "pushes": 114,
+        "win_rate": 77.5
       },
       "over": {
-        "total": 32702,
-        "wins": 20041,
-        "losses": 12635,
+        "total": 35088,
+        "wins": 20866,
+        "losses": 14196,
         "pushes": 26,
-        "win_rate": 61.3
+        "win_rate": 59.5
       },
       "under": {
-        "total": 989977,
-        "wins": 775081,
-        "losses": 214846,
-        "pushes": 50,
-        "win_rate": 78.3
+        "total": 996194,
+        "wins": 778108,
+        "losses": 217998,
+        "pushes": 88,
+        "win_rate": 78.1
       }
     },
     {
@@ -169,25 +169,25 @@
       "min": 55,
       "max": 64,
       "all": {
-        "total": 1917194,
-        "wins": 1170102,
-        "losses": 746198,
-        "pushes": 894,
-        "win_rate": 61.1
+        "total": 1961255,
+        "wins": 1192517,
+        "losses": 767698,
+        "pushes": 1040,
+        "win_rate": 60.8
       },
       "over": {
-        "total": 486423,
-        "wins": 263666,
-        "losses": 222420,
-        "pushes": 337,
-        "win_rate": 54.2
+        "total": 497284,
+        "wins": 269035,
+        "losses": 227895,
+        "pushes": 354,
+        "win_rate": 54.1
       },
       "under": {
-        "total": 1430771,
-        "wins": 906436,
-        "losses": 523778,
-        "pushes": 557,
-        "win_rate": 63.4
+        "total": 1463971,
+        "wins": 923482,
+        "losses": 539803,
+        "pushes": 686,
+        "win_rate": 63.1
       }
     },
     {
@@ -197,25 +197,25 @@
       "min": null,
       "max": 54,
       "all": {
-        "total": 1140369,
-        "wins": 595464,
-        "losses": 544117,
-        "pushes": 788,
-        "win_rate": 52.3
+        "total": 1160439,
+        "wins": 605432,
+        "losses": 554098,
+        "pushes": 909,
+        "win_rate": 52.2
       },
       "over": {
-        "total": 517490,
-        "wins": 250682,
-        "losses": 266275,
-        "pushes": 533,
-        "win_rate": 48.5
+        "total": 527564,
+        "wins": 256175,
+        "losses": 270817,
+        "pushes": 572,
+        "win_rate": 48.6
       },
       "under": {
-        "total": 622879,
-        "wins": 344782,
-        "losses": 277842,
-        "pushes": 255,
-        "win_rate": 55.4
+        "total": 632875,
+        "wins": 349257,
+        "losses": 283281,
+        "pushes": 337,
+        "win_rate": 55.2
       }
     }
   ],
@@ -263,6 +263,20 @@
       "bookmaker": "draftkings"
     },
     {
+      "result_id": "pr_8cee0830bbe88fde4050",
+      "sport": "nba",
+      "player_name": "De'Aaron Fox",
+      "stat_type": "points",
+      "line": 13.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 39.0,
+      "confidence_pct": 61.0,
+      "result": "win",
+      "actual_value": 3.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
       "result_id": "pr_8e2f64113795743ed9c4",
       "sport": "nhl",
       "player_name": "Alexander Nikishin",
@@ -291,10 +305,24 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_7b2c8451769f3d94258a",
+      "result_id": "pr_b58d05dc8a385b5e2d6e",
+      "sport": "nba",
+      "player_name": "De'Aaron Fox",
+      "stat_type": "pts_rebs",
+      "line": 16.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 39.3,
+      "confidence_pct": 60.70000076293945,
+      "result": "win",
+      "actual_value": 8.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
+      "result_id": "pr_ed487aeee4706f9fc7ee",
       "sport": "nhl",
-      "player_name": "Jalen Chatfield",
-      "stat_type": "points",
+      "player_name": "Sean Walker",
+      "stat_type": "assists",
       "line": 0.5,
       "predicted_direction": "UNDER",
       "predicted_score": 39.3,
@@ -305,10 +333,10 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_ed487aeee4706f9fc7ee",
+      "result_id": "pr_7b2c8451769f3d94258a",
       "sport": "nhl",
-      "player_name": "Sean Walker",
-      "stat_type": "assists",
+      "player_name": "Jalen Chatfield",
+      "stat_type": "points",
       "line": 0.5,
       "predicted_direction": "UNDER",
       "predicted_score": 39.3,
@@ -329,6 +357,20 @@
       "confidence_pct": 60.599998474121094,
       "result": "win",
       "actual_value": 0.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
+      "result_id": "pr_c832709005d91b89d5ec",
+      "sport": "nhl",
+      "player_name": "Brandon Bussi",
+      "stat_type": "saves",
+      "line": 20.5,
+      "predicted_direction": "OVER",
+      "predicted_score": 60.5,
+      "confidence_pct": 60.5,
+      "result": "win",
+      "actual_value": 32.0,
       "game_date": "2026-12-11",
       "bookmaker": "draftkings"
     },
@@ -361,30 +403,16 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_c832709005d91b89d5ec",
-      "sport": "nhl",
-      "player_name": "Brandon Bussi",
-      "stat_type": "saves",
-      "line": 20.5,
-      "predicted_direction": "OVER",
-      "predicted_score": 60.5,
-      "confidence_pct": 60.5,
+      "result_id": "pr_a5e216da016be228e27d",
+      "sport": "nba",
+      "player_name": "Payton Pritchard",
+      "stat_type": "pts_rebs",
+      "line": 17.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 39.6,
+      "confidence_pct": 60.400001525878906,
       "result": "win",
-      "actual_value": 32.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_52ca9f008e988ce676dc",
-      "sport": "nhl",
-      "player_name": "Adam Fox",
-      "stat_type": "shots_on_goal",
-      "line": 1.5,
-      "predicted_direction": "OVER",
-      "predicted_score": 60.3,
-      "confidence_pct": 60.29999923706055,
-      "result": "loss",
-      "actual_value": 1.0,
+      "actual_value": 8.0,
       "game_date": "2026-12-11",
       "bookmaker": "draftkings"
     },
@@ -399,6 +427,20 @@
       "confidence_pct": 60.29999923706055,
       "result": "win",
       "actual_value": 0.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
+      "result_id": "pr_52ca9f008e988ce676dc",
+      "sport": "nhl",
+      "player_name": "Adam Fox",
+      "stat_type": "shots_on_goal",
+      "line": 1.5,
+      "predicted_direction": "OVER",
+      "predicted_score": 60.3,
+      "confidence_pct": 60.29999923706055,
+      "result": "loss",
+      "actual_value": 1.0,
       "game_date": "2026-12-11",
       "bookmaker": "draftkings"
     },
@@ -431,6 +473,20 @@
       "bookmaker": "draftkings"
     },
     {
+      "result_id": "pr_1d9cf62315438d579e15",
+      "sport": "nba",
+      "player_name": "De'Aaron Fox",
+      "stat_type": "pts_rebs",
+      "line": 17.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 40.0,
+      "confidence_pct": 60.0,
+      "result": "win",
+      "actual_value": 8.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
       "result_id": "pr_d992a2b4293f63f10185",
       "sport": "nhl",
       "player_name": "Jaccob Slavin",
@@ -459,6 +515,20 @@
       "bookmaker": "draftkings"
     },
     {
+      "result_id": "pr_2df5163d096bbf813349",
+      "sport": "nhl",
+      "player_name": "Will Smith",
+      "stat_type": "goals",
+      "line": 0.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 40.4,
+      "confidence_pct": 59.599998474121094,
+      "result": "loss",
+      "actual_value": 1.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "fanduel"
+    },
+    {
       "result_id": "pr_92eb941cdbff92436cd2",
       "sport": "nhl",
       "player_name": "Mats Zuccarello",
@@ -473,18 +543,18 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_2df5163d096bbf813349",
+      "result_id": "pr_3edc7025377b5df8f8d3",
       "sport": "nhl",
-      "player_name": "Will Smith",
-      "stat_type": "goals",
+      "player_name": "Kiefer Sherwood",
+      "stat_type": "assists",
       "line": 0.5,
       "predicted_direction": "UNDER",
-      "predicted_score": 40.4,
-      "confidence_pct": 59.599998474121094,
-      "result": "loss",
-      "actual_value": 1.0,
+      "predicted_score": 40.5,
+      "confidence_pct": 59.5,
+      "result": "win",
+      "actual_value": 0.0,
       "game_date": "2026-12-11",
-      "bookmaker": "fanduel"
+      "bookmaker": "draftkings"
     },
     {
       "result_id": "pr_8ef546a16d0d18f7fcc0",
@@ -515,16 +585,44 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_3edc7025377b5df8f8d3",
-      "sport": "nhl",
-      "player_name": "Kiefer Sherwood",
-      "stat_type": "assists",
-      "line": 0.5,
+      "result_id": "pr_ca336678b93fa5a86c2d",
+      "sport": "nba",
+      "player_name": "De'Aaron Fox",
+      "stat_type": "pts_asts",
+      "line": 19.5,
       "predicted_direction": "UNDER",
-      "predicted_score": 40.5,
-      "confidence_pct": 59.5,
+      "predicted_score": 40.6,
+      "confidence_pct": 59.400001525878906,
       "result": "win",
-      "actual_value": 0.0,
+      "actual_value": 8.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
+      "result_id": "pr_c7d638d45c23229c63e6",
+      "sport": "nba",
+      "player_name": "Mitchell Robinson",
+      "stat_type": "pts_rebs",
+      "line": 12.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 40.7,
+      "confidence_pct": 59.29999923706055,
+      "result": "win",
+      "actual_value": 12.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
+      "result_id": "pr_35081a41ceadec7d2ec0",
+      "sport": "nba",
+      "player_name": "Paul George",
+      "stat_type": "pts_rebs",
+      "line": 23.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 40.7,
+      "confidence_pct": 59.29999923706055,
+      "result": "loss",
+      "actual_value": 28.0,
       "game_date": "2026-12-11",
       "bookmaker": "draftkings"
     },
@@ -585,9 +683,9 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_75384301f683774f1eff",
+      "result_id": "pr_4c2b81574a5be5351d13",
       "sport": "nhl",
-      "player_name": "Collin Graf",
+      "player_name": "Travis Sanheim",
       "stat_type": "assists",
       "line": 0.5,
       "predicted_direction": "UNDER",
@@ -599,9 +697,9 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_4c2b81574a5be5351d13",
+      "result_id": "pr_75384301f683774f1eff",
       "sport": "nhl",
-      "player_name": "Travis Sanheim",
+      "player_name": "Collin Graf",
       "stat_type": "assists",
       "line": 0.5,
       "predicted_direction": "UNDER",
@@ -655,6 +753,20 @@
       "bookmaker": "draftkings"
     },
     {
+      "result_id": "pr_58da79d03e06199c612a",
+      "sport": "nba",
+      "player_name": "Payton Pritchard",
+      "stat_type": "pts_rebs",
+      "line": 16.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 41.3,
+      "confidence_pct": 58.70000076293945,
+      "result": "win",
+      "actual_value": 8.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
       "result_id": "pr_d14db3a00573639b25df",
       "sport": "nhl",
       "player_name": "Andrei Svechnikov",
@@ -665,6 +777,20 @@
       "confidence_pct": 58.599998474121094,
       "result": "win",
       "actual_value": 1.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
+      "result_id": "pr_0e51840c36f07777a358",
+      "sport": "nba",
+      "player_name": "Payton Pritchard",
+      "stat_type": "points",
+      "line": 14.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 41.4,
+      "confidence_pct": 58.599998474121094,
+      "result": "win",
+      "actual_value": 7.0,
       "game_date": "2026-12-11",
       "bookmaker": "draftkings"
     },
@@ -697,20 +823,6 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_79a146987eefc96ac98d",
-      "sport": "nhl",
-      "player_name": "Tyson Foerster",
-      "stat_type": "assists",
-      "line": 0.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 41.6,
-      "confidence_pct": 58.400001525878906,
-      "result": "win",
-      "actual_value": 0.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
       "result_id": "pr_4c639915685b49925121",
       "sport": "nhl",
       "player_name": "Joonas Korpisalo",
@@ -728,6 +840,20 @@
       "result_id": "pr_36d0465fb9ca45acc630",
       "sport": "nhl",
       "player_name": "Sean Couturier",
+      "stat_type": "assists",
+      "line": 0.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 41.6,
+      "confidence_pct": 58.400001525878906,
+      "result": "win",
+      "actual_value": 0.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
+      "result_id": "pr_79a146987eefc96ac98d",
+      "sport": "nhl",
+      "player_name": "Tyson Foerster",
       "stat_type": "assists",
       "line": 0.5,
       "predicted_direction": "UNDER",
@@ -781,6 +907,20 @@
       "bookmaker": "draftkings"
     },
     {
+      "result_id": "pr_ac988ab75b67eba8f4ab",
+      "sport": "nba",
+      "player_name": "De'Aaron Fox",
+      "stat_type": "points",
+      "line": 12.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 41.9,
+      "confidence_pct": 58.099998474121094,
+      "result": "win",
+      "actual_value": 3.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
       "result_id": "pr_f37a86d5f123289a1b14",
       "sport": "nhl",
       "player_name": "Adam Fox",
@@ -805,6 +945,20 @@
       "confidence_pct": 58.0,
       "result": "loss",
       "actual_value": 2.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
+      "result_id": "pr_848683132db26517d345",
+      "sport": "nba",
+      "player_name": "Payton Pritchard",
+      "stat_type": "pts_asts",
+      "line": 18.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 42.0,
+      "confidence_pct": 58.0,
+      "result": "win",
+      "actual_value": 9.0,
       "game_date": "2026-12-11",
       "bookmaker": "draftkings"
     },
@@ -837,6 +991,20 @@
       "bookmaker": "draftkings"
     },
     {
+      "result_id": "pr_8a87b40aa61924d8b5c3",
+      "sport": "nhl",
+      "player_name": "Alex Laferriere",
+      "stat_type": "goals",
+      "line": 0.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 42.1,
+      "confidence_pct": 57.900001525878906,
+      "result": "loss",
+      "actual_value": 1.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "fanduel"
+    },
+    {
       "result_id": "pr_61e206c18d531ebd11cf",
       "sport": "nhl",
       "player_name": "Adam Fox",
@@ -851,18 +1019,18 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_8a87b40aa61924d8b5c3",
-      "sport": "nhl",
-      "player_name": "Alex Laferriere",
-      "stat_type": "goals",
-      "line": 0.5,
+      "result_id": "pr_e7f30b83655bd6b91e4c",
+      "sport": "nba",
+      "player_name": "De'Aaron Fox",
+      "stat_type": "pts_asts",
+      "line": 18.5,
       "predicted_direction": "UNDER",
       "predicted_score": 42.1,
       "confidence_pct": 57.900001525878906,
-      "result": "loss",
-      "actual_value": 1.0,
+      "result": "win",
+      "actual_value": 8.0,
       "game_date": "2026-12-11",
-      "bookmaker": "fanduel"
+      "bookmaker": "draftkings"
     },
     {
       "result_id": "pr_577daa824c7eaba72a12",
@@ -879,6 +1047,20 @@
       "bookmaker": "fanduel"
     },
     {
+      "result_id": "pr_edc9546612e407ac5d48",
+      "sport": "nba",
+      "player_name": "De'Aaron Fox",
+      "stat_type": "threes",
+      "line": 1.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 42.2,
+      "confidence_pct": 57.79999923706055,
+      "result": "win",
+      "actual_value": 1.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
       "result_id": "pr_6ce43abfac35922fb5a8",
       "sport": "nhl",
       "player_name": "Seth Jarvis",
@@ -889,6 +1071,20 @@
       "confidence_pct": 57.79999923706055,
       "result": "win",
       "actual_value": 2.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
+      "result_id": "pr_236743a77d55532d7f8c",
+      "sport": "nba",
+      "player_name": "De'Aaron Fox",
+      "stat_type": "pts_rebs_asts",
+      "line": 22.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 42.2,
+      "confidence_pct": 57.79999923706055,
+      "result": "win",
+      "actual_value": 13.0,
       "game_date": "2026-12-11",
       "bookmaker": "draftkings"
     },
@@ -917,6 +1113,20 @@
       "confidence_pct": 57.70000076293945,
       "result": "win",
       "actual_value": 1.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
+      "result_id": "pr_417ca33dd32b66394188",
+      "sport": "nba",
+      "player_name": "Mitchell Robinson",
+      "stat_type": "pts_rebs",
+      "line": 11.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 42.4,
+      "confidence_pct": 57.599998474121094,
+      "result": "loss",
+      "actual_value": 12.0,
       "game_date": "2026-12-11",
       "bookmaker": "draftkings"
     },
@@ -1103,6 +1313,20 @@
       "bookmaker": "draftkings"
     },
     {
+      "result_id": "pr_8c5e183b70c3954b5c39",
+      "sport": "nba",
+      "player_name": "Payton Pritchard",
+      "stat_type": "pts_rebs_asts",
+      "line": 21.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 43.1,
+      "confidence_pct": 56.900001525878906,
+      "result": "win",
+      "actual_value": 10.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
       "result_id": "pr_37d91b76507cbc6e1f3f",
       "sport": "nhl",
       "player_name": "Trevor Moore",
@@ -1215,6 +1439,20 @@
       "bookmaker": "fanduel"
     },
     {
+      "result_id": "pr_a1db80e51133419000f8",
+      "sport": "nba",
+      "player_name": "Paul George",
+      "stat_type": "pts_rebs",
+      "line": 22.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 43.4,
+      "confidence_pct": 56.599998474121094,
+      "result": "loss",
+      "actual_value": 28.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
+    },
+    {
       "result_id": "pr_3f7f12cfd5e7db8f9172",
       "sport": "nhl",
       "player_name": "Travis Konecny",
@@ -1241,6 +1479,20 @@
       "actual_value": 0.0,
       "game_date": "2026-12-11",
       "bookmaker": "fanduel"
+    },
+    {
+      "result_id": "pr_7659670b7b6e7b8bad7b",
+      "sport": "nba",
+      "player_name": "Payton Pritchard",
+      "stat_type": "points",
+      "line": 13.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 43.5,
+      "confidence_pct": 56.5,
+      "result": "win",
+      "actual_value": 7.0,
+      "game_date": "2026-12-11",
+      "bookmaker": "draftkings"
     },
     {
       "result_id": "pr_99ea6fea941a73ddd173",
@@ -1365,258 +1617,6 @@
       "confidence_pct": 56.20000076293945,
       "result": "win",
       "actual_value": 0.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_8f5bef8921fd7394e57e",
-      "sport": "nhl",
-      "player_name": "Bo Horvat",
-      "stat_type": "shots_on_goal",
-      "line": 2.5,
-      "predicted_direction": "OVER",
-      "predicted_score": 56.1,
-      "confidence_pct": 56.099998474121094,
-      "result": "win",
-      "actual_value": 3.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_bd83110916bc52d0aa41",
-      "sport": "nhl",
-      "player_name": "Morgan Frost",
-      "stat_type": "assists",
-      "line": 0.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 44.0,
-      "confidence_pct": 56.0,
-      "result": "win",
-      "actual_value": 0.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_10d3a93fcf5dd834be17",
-      "sport": "nhl",
-      "player_name": "Alexander Nikishin",
-      "stat_type": "points",
-      "line": 0.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 44.0,
-      "confidence_pct": 56.0,
-      "result": "win",
-      "actual_value": 0.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_109a85d06f5df1433cd5",
-      "sport": "nhl",
-      "player_name": "Jackson Blake",
-      "stat_type": "goals",
-      "line": 0.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 44.0,
-      "confidence_pct": 56.0,
-      "result": "win",
-      "actual_value": 0.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "fanduel"
-    },
-    {
-      "result_id": "pr_a69d54a61e265663d4e6",
-      "sport": "nhl",
-      "player_name": "Artemi Panarin",
-      "stat_type": "goals",
-      "line": 0.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 44.0,
-      "confidence_pct": 56.0,
-      "result": "loss",
-      "actual_value": 1.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "fanduel"
-    },
-    {
-      "result_id": "pr_ac256e61d622b86e850a",
-      "sport": "nhl",
-      "player_name": "Artemi Panarin",
-      "stat_type": "assists",
-      "line": 0.5,
-      "predicted_direction": "OVER",
-      "predicted_score": 56.0,
-      "confidence_pct": 56.0,
-      "result": "win",
-      "actual_value": 1.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_f7f998e70f25dde85e4c",
-      "sport": "nhl",
-      "player_name": "Emmitt Finnie",
-      "stat_type": "assists",
-      "line": 0.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 44.1,
-      "confidence_pct": 55.900001525878906,
-      "result": "loss",
-      "actual_value": 1.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_486cf2f688781f375040",
-      "sport": "nhl",
-      "player_name": "Travis Konecny",
-      "stat_type": "shots_on_goal",
-      "line": 2.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 44.1,
-      "confidence_pct": 55.900001525878906,
-      "result": "loss",
-      "actual_value": 3.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_73e316801c8437b5146c",
-      "sport": "nhl",
-      "player_name": "Luca Cagnoni",
-      "stat_type": "points",
-      "line": 0.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 44.2,
-      "confidence_pct": 55.79999923706055,
-      "result": "win",
-      "actual_value": 0.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_6a35b2e514650f63c3b4",
-      "sport": "nhl",
-      "player_name": "Andrei Svechnikov",
-      "stat_type": "goals",
-      "line": 0.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 44.2,
-      "confidence_pct": 55.79999923706055,
-      "result": "loss",
-      "actual_value": 1.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "fanduel"
-    },
-    {
-      "result_id": "pr_290aabc4c59127a796eb",
-      "sport": "nhl",
-      "player_name": "Owen Tippett",
-      "stat_type": "shots_on_goal",
-      "line": 2.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 44.2,
-      "confidence_pct": 55.79999923706055,
-      "result": "loss",
-      "actual_value": 6.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_96abeaf6a34a856a8634",
-      "sport": "nhl",
-      "player_name": "Taylor Hall",
-      "stat_type": "shots_on_goal",
-      "line": 2.5,
-      "predicted_direction": "OVER",
-      "predicted_score": 55.8,
-      "confidence_pct": 55.79999923706055,
-      "result": "loss",
-      "actual_value": 2.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_5962dfc99014e8d0d85a",
-      "sport": "nhl",
-      "player_name": "Mark Jankowski",
-      "stat_type": "points",
-      "line": 0.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 44.3,
-      "confidence_pct": 55.70000076293945,
-      "result": "win",
-      "actual_value": 0.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_d72674183ef7eb9ea655",
-      "sport": "nhl",
-      "player_name": "Kevin Fiala",
-      "stat_type": "assists",
-      "line": 0.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 44.3,
-      "confidence_pct": 55.70000076293945,
-      "result": "win",
-      "actual_value": 0.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_0ee467dd7e2d1da62065",
-      "sport": "nhl",
-      "player_name": "Bo Horvat",
-      "stat_type": "points",
-      "line": 0.5,
-      "predicted_direction": "OVER",
-      "predicted_score": 55.7,
-      "confidence_pct": 55.70000076293945,
-      "result": "win",
-      "actual_value": 1.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_d99e224c659032c56379",
-      "sport": "nhl",
-      "player_name": "Tyson Foerster",
-      "stat_type": "shots_on_goal",
-      "line": 1.5,
-      "predicted_direction": "OVER",
-      "predicted_score": 55.7,
-      "confidence_pct": 55.70000076293945,
-      "result": "win",
-      "actual_value": 6.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "draftkings"
-    },
-    {
-      "result_id": "pr_a6c5fa4097ce4ae5b053",
-      "sport": "nhl",
-      "player_name": "Alex DeBrincat",
-      "stat_type": "goals",
-      "line": 0.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 44.4,
-      "confidence_pct": 55.599998474121094,
-      "result": "loss",
-      "actual_value": 1.0,
-      "game_date": "2026-12-11",
-      "bookmaker": "fanduel"
-    },
-    {
-      "result_id": "pr_0bfb0d7e07024c18b330",
-      "sport": "nhl",
-      "player_name": "Shayne Gostisbehere",
-      "stat_type": "points",
-      "line": 0.5,
-      "predicted_direction": "OVER",
-      "predicted_score": 55.6,
-      "confidence_pct": 55.599998474121094,
-      "result": "win",
-      "actual_value": 2.0,
       "game_date": "2026-12-11",
       "bookmaker": "draftkings"
     }
