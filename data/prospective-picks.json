@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T16:02:34Z",
+  "generated_at": "2026-12-14T16:09:03Z",
   "publication_definition": "First observed in the Propeller public picks preview. Event-start ordering and outcome timing are not verified because the public preview does not expose event start time.",
   "before_event_start_verified": false,
   "records": [
@@ -549490,6 +549490,23 @@
       "direction": "UNDER",
       "model_score": 40.1,
       "confidence": 60,
+      "status": "open",
+      "settled_at": null,
+      "actual_value": null,
+      "result_id": null
+    },
+    {
+      "publication_id": "pub_696fb6e37adef9c4a4ca",
+      "published_at": "2026-12-14T16:09:00Z",
+      "captured_at": "2026-12-14T16:09:03Z",
+      "sport": "nfl",
+      "game_date": "2026-12-14",
+      "player_name": "Bhayshul Tuten",
+      "stat_type": "player_rush_reception_yds",
+      "line": 67.5,
+      "direction": "UNDER",
+      "model_score": 37.5,
+      "confidence": 62,
       "status": "open",
       "settled_at": null,
       "actual_value": null,
