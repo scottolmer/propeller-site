@@ -1,8 +1,8 @@
 {
   "entries": {
     "https://propellerpicks.com/": {
-      "fingerprint": "ea4562ca5fb400ab97da73c9fc426e9c6d86004cd88bfb4f0ea1484be1af0d99",
-      "lastmod": "2026-12-13",
+      "fingerprint": "c36cbd683dd4ba01ab2288fbba8a02455a03fded72df912e667d4658c723d361",
+      "lastmod": "2026-12-14",
       "source": "index.html"
     },
     "https://propellerpicks.com/about/": {
@@ -16,49 +16,219 @@
       "source": "ai-sports-betting/index.html"
     },
     "https://propellerpicks.com/analyzer/": {
-      "fingerprint": "84758a8ae579cbf6cda07b09ee1e066ef2e5df24ff3d5f8726d4cdb00d5eedfd",
-      "lastmod": "2026-12-13",
+      "fingerprint": "c50fd68e16becf0efa3ac534913b04a9613ababdb3747f58b1b70d1c733e107b",
+      "lastmod": "2026-12-14",
       "source": "analyzer/index.html"
     },
     "https://propellerpicks.com/analyzer/nba/": {
-      "fingerprint": "a0bd2b15047f07e273763e07ac8946705852afca60f0cd82dc9d84d0d2e4b6be",
-      "lastmod": "2026-12-13",
+      "fingerprint": "ad262da443b691887f29ffa0187453d94cf56a4023d917cf70ef0bad91c3d541",
+      "lastmod": "2026-12-14",
       "source": "analyzer/nba/index.html"
     },
-    "https://propellerpicks.com/analyzer/nba/daniss-jenkins/": {
-      "fingerprint": "db531029271ba4cb0332b3ae72d1bcad6c557a17f263314132d4a734c5a4dd4d",
-      "lastmod": "2026-12-13",
-      "source": "analyzer/nba/daniss-jenkins/index.html"
+    "https://propellerpicks.com/analyzer/nba/aaron-wiggins/": {
+      "fingerprint": "0cb2ecbb88e3ac6c78772a3f8fedebe7e6935c7096de5de2610e261a64a7e040",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/aaron-wiggins/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/anfernee-simons/": {
+      "fingerprint": "d8d20f804e0bdd821ab4299a3f36b760744f887d62095860d04290611bd5807a",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/anfernee-simons/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/anthony-black/": {
+      "fingerprint": "1aa7c1b96c031be641f52d5764a8b785365a44db4a32e35eeb8b6a42138dc615",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/anthony-black/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/austin-reaves/": {
+      "fingerprint": "0f745e1e49ee2a4d8741f032dd858fd86ee3512d9ff0219a2725fdbcf0a0fd37",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/austin-reaves/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/ayo-dosunmu/": {
+      "fingerprint": "b11fc2110695f8cf4df0fb612489e2b093bef12cf3ba098a20556c928c8c96bc",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/ayo-dosunmu/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/bam-adebayo/": {
+      "fingerprint": "91967c66c8dc399628fa925ad471d2c3a0e91aebaa6d0b1673fe5f872b431647",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/bam-adebayo/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/bilal-coulibaly/": {
+      "fingerprint": "cedc71e851dd866d699231067f9ee7cd595998fe52f6ee77713967a3a529ba9b",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/bilal-coulibaly/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/bobby-portis/": {
+      "fingerprint": "0ffb67f23f6f4cf239d79f074fa74cc898c7c495e38645fe6d0717cc8589a749",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/bobby-portis/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/brayden-burries/": {
+      "fingerprint": "19edf699b904ad26320ded20272cff202e4cd142d035e370c21a00f9ae4b6091",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/brayden-burries/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/collin-sexton/": {
+      "fingerprint": "5d9139b1e91bb402d429d8e902cb4ed29de1f5ca829edac729e0cf636be48ec1",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/collin-sexton/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/darryn-peterson/": {
+      "fingerprint": "9032c2b6ead2e51e483c48831df9acd23d26229f33bdd8008ac8e1acc07e7e8b",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/darryn-peterson/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/dejounte-murray/": {
+      "fingerprint": "30837173c30c7f5806b39db81b5b1b5a0d2ba5b34f18df36e3e3f1c9237b3a68",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/dejounte-murray/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/derrick-white/": {
+      "fingerprint": "6ef050e84555f3eda85608fd5c2119aeb2ac3e5f02130454dce1849a61f7942a",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/derrick-white/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/desmond-bane/": {
+      "fingerprint": "064537a448d4abd80490df5ac1cb2e70669ec20ea7f5ccf54c9b1bb3d055d1c8",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/desmond-bane/index.html"
     },
     "https://propellerpicks.com/analyzer/nba/duncan-robinson/": {
-      "fingerprint": "e4be483e5d06a2d368fac176106d0671e8173f6690ecf5f8b44e6c8fd7ceaa7b",
-      "lastmod": "2026-12-13",
+      "fingerprint": "c7430a9b7f25d56bc480b797e2b006795b2e366ba5abb8a52ed425d5b3bbda1c",
+      "lastmod": "2026-12-14",
       "source": "analyzer/nba/duncan-robinson/index.html"
     },
+    "https://propellerpicks.com/analyzer/nba/dyson-daniels/": {
+      "fingerprint": "bd49faeb5b98e67929d3dbd2d02bc566bbd8888fead139ade7ac132f0becd85c",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/dyson-daniels/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/giannis-antetokounmpo/": {
+      "fingerprint": "9c5e49ba320b5d9e8b8599fd8e8535d4b08dcf6f592fa791a605f06a8da0c6ce",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/giannis-antetokounmpo/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/goga-bitadze/": {
+      "fingerprint": "cfe73e6589e8b79dab451e7218dd03433f649503b6871a2ca4b4e1978edba521",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/goga-bitadze/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/gui-santos/": {
+      "fingerprint": "65151de2e5c3fea5ffa34d0c4be45e3f05a4c4a7186bd316087989c0f475cf01",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/gui-santos/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/isaac-okoro/": {
+      "fingerprint": "888e51af6a0e125dbab4e1938c3228289e26490e073c33dfb4a74149fdfd3be9",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/isaac-okoro/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/jaden-mcdaniels/": {
+      "fingerprint": "0f2392c837884442cf6ff5aa01b3a4877d5de23e016302154d6ca6376c8b7090",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/jaden-mcdaniels/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/jalen-brunson/": {
+      "fingerprint": "733e85e7e0f58d897644ac034d6070822182e5a8d4e8ff5b349f259940da15fb",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/jalen-brunson/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/jaylen-wells/": {
+      "fingerprint": "2d50210f7ddd6fa21d84678f88f9d99a89df6600c374700cb56f2adc9f51d738",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/jaylen-wells/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/jeremiah-fears/": {
+      "fingerprint": "b6800208718ce8e612de3a7e28c7a681b04bacd96c6922d6a42d980e2e7c4fc9",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/jeremiah-fears/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/joel-embiid/": {
+      "fingerprint": "06bde071bab3675c9e1465c72a82f398fa00539a63af038e1b1995a4d91f63f4",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/joel-embiid/index.html"
+    },
     "https://propellerpicks.com/analyzer/nba/john-collins/": {
-      "fingerprint": "aa7de7abd7a08f9a6260a1cc10b84f4bc16901f176999f97bbdb14415874d52d",
-      "lastmod": "2026-12-13",
+      "fingerprint": "45f4e73fe890dfa2cf0c7b9184db477b157e0f25ca33533e6a1121d9e5e79446",
+      "lastmod": "2026-12-14",
       "source": "analyzer/nba/john-collins/index.html"
     },
-    "https://propellerpicks.com/analyzer/nba/luke-kornet/": {
-      "fingerprint": "a0c723724f71cd0640b97b726d9d84faa2e23bb69808e15a554a0da483f6e860",
-      "lastmod": "2026-12-13",
-      "source": "analyzer/nba/luke-kornet/index.html"
+    "https://propellerpicks.com/analyzer/nba/keyonte-george/": {
+      "fingerprint": "64c41f2aa54d0b1869e12d77ea7e0dbf260d4e8e817730e9a4b3dda7c78b9776",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/keyonte-george/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/khaman-maluach/": {
+      "fingerprint": "f5085e47a60573563adf77a0b20b8d54ab88dc2076d12c3ff9cedb7aab560adb",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/khaman-maluach/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/marcus-smart/": {
+      "fingerprint": "deb784e910880d3d8281f1ec72809a689a71fee2c45fbcda0cbd9bec4ca13fdc",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/marcus-smart/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/naji-marshall/": {
+      "fingerprint": "9e0d5a8c1512c2b1bed11acf30aa7cbee4d7657fe335663fa0e80a8fc9574824",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/naji-marshall/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/nickeil-alexander-walker/": {
+      "fingerprint": "1340e81df520e7605231a1757900e47688209020a5b2aaa31af2d4ec100aa3d8",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/nickeil-alexander-walker/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/quentin-grimes/": {
+      "fingerprint": "2ef6d0b744b54cb819746ee6a9bd6fd980700225ef816114fbe95b32bcf76a4a",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/quentin-grimes/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/rudy-gobert/": {
+      "fingerprint": "f3056016d0a4fb645fefee013d1a352ae96f1f9a5954f841caf6650ebf19bf4d",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/rudy-gobert/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/tyrese-maxey/": {
+      "fingerprint": "22629645358687d1467bf513edd4b6e3318c97498e24892561334eb2b5ff1ebc",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nba/tyrese-maxey/index.html"
     },
     "https://propellerpicks.com/analyzer/nfl/": {
-      "fingerprint": "16c98c3405e5d31c5fe27180b65a9eaf0742406946af1ceee4bfb331fa91923e",
-      "lastmod": "2026-12-13",
+      "fingerprint": "0231fe6cfdd05b6bf4273c4d9aedbb7ddfa253bfc945a5f8e1c446aaab29a506",
+      "lastmod": "2026-12-14",
       "source": "analyzer/nfl/index.html"
     },
-    "https://propellerpicks.com/analyzer/nfl/dylan-sampson/": {
-      "fingerprint": "b1d69f3ef8618383609cf97c0ffb888edbf4be3315a4a25cd6cc74e9fb1edc29",
-      "lastmod": "2026-12-13",
-      "source": "analyzer/nfl/dylan-sampson/index.html"
+    "https://propellerpicks.com/analyzer/nfl/bhayshul-tuten/": {
+      "fingerprint": "78bc9c6061d9b39e52b116ffaa64d6d22ccb9d2948b0e094610b69449a749db7",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nfl/bhayshul-tuten/index.html"
     },
-    "https://propellerpicks.com/analyzer/nfl/harold-fannin-jr/": {
-      "fingerprint": "40ac3a3b80b6e140f0edc8fec34742d70dbcfd5fc1cafb281ea39eaa25e06e87",
-      "lastmod": "2026-12-13",
-      "source": "analyzer/nfl/harold-fannin-jr/index.html"
+    "https://propellerpicks.com/analyzer/nfl/brenton-strange/": {
+      "fingerprint": "985a0bed1401dc17746866581fe58799881339da10882124245644d89dfe234d",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nfl/brenton-strange/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nfl/brian-thomas-jr/": {
+      "fingerprint": "00fca25dfef635cf1907af376f47604732cc5ea2f0490a5a3396571f25392784",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nfl/brian-thomas-jr/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nfl/darnell-washington/": {
+      "fingerprint": "6857ce74a12d41dddb52d0737b10721813674e9e11a429a9373498f2a673ec0d",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nfl/darnell-washington/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nfl/dk-metcalf/": {
+      "fingerprint": "5342e8a6ffc9d878e84d9d5024a2cab0278ee7d0af2a1820d2bca6ecbcb82e9d",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nfl/dk-metcalf/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nfl/jaylen-warren/": {
+      "fingerprint": "f27159490ea8319c0116bddbc3d45098837d51ace896e56dc212920e5830bcfb",
+      "lastmod": "2026-12-14",
+      "source": "analyzer/nfl/jaylen-warren/index.html"
     },
     "https://propellerpicks.com/blog/": {
       "fingerprint": "88105739ff0a12f6113ee2e829ba741d4d7431327a7e468384a64fdc742749ce",
@@ -331,8 +501,8 @@
       "source": "mcp/index.html"
     },
     "https://propellerpicks.com/picks/": {
-      "fingerprint": "ef3d92b8d02a95d5919e53d114594aa38d77e3cdd882ef7fc954d4ef3f79b535",
-      "lastmod": "2026-12-13",
+      "fingerprint": "01a9f19d20f7a70ed81349c4279cddf260832aba040cdc652aa7993c594e296e",
+      "lastmod": "2026-12-14",
       "source": "picks/index.html"
     },
     "https://propellerpicks.com/picks/betmgm/": {
@@ -361,38 +531,38 @@
       "source": "picks/mlb/index.html"
     },
     "https://propellerpicks.com/picks/nba/": {
-      "fingerprint": "e81e5b087328724b56263132337807d57cd13107b258b4b6b118d66987420c3b",
-      "lastmod": "2026-12-13",
+      "fingerprint": "17c353ffe9e1e201a1b2f124fa1e5d2f12062bdcc60d0c39c0774f8da6c72430",
+      "lastmod": "2026-12-14",
       "source": "picks/nba/index.html"
     },
     "https://propellerpicks.com/picks/nfl/": {
-      "fingerprint": "7b95ade81219c3a9c03870227fc6cd83b1bfac1534c553ffc50ac93f0002a32e",
-      "lastmod": "2026-12-13",
+      "fingerprint": "26f279ffe58c2a5292678a6b02584b6a00189f78151e62980a0b652eeaff2277",
+      "lastmod": "2026-12-14",
       "source": "picks/nfl/index.html"
     },
     "https://propellerpicks.com/picks/nhl/": {
-      "fingerprint": "384326145b9f32c9813b44ed77dab40b69aeccc66bd634220f7bf12e9e892aea",
-      "lastmod": "2026-12-13",
+      "fingerprint": "5d34100f62235a2011e6023878b951f934ec3dd06821c63688fca8eaf14f6f12",
+      "lastmod": "2026-12-14",
       "source": "picks/nhl/index.html"
     },
     "https://propellerpicks.com/picks/pick6/": {
-      "fingerprint": "5b1a1ac0a1a1068d15a6acf4f315bc3acbb4bf457d904dd68c0691907111fe3b",
-      "lastmod": "2026-12-13",
+      "fingerprint": "f0becda47cab905072c19d2e51489ff6f2ff36bf8ec1eddea18bf0a0f71a22b9",
+      "lastmod": "2026-12-14",
       "source": "picks/pick6/index.html"
     },
     "https://propellerpicks.com/picks/prizepicks/": {
-      "fingerprint": "a58b3935eb89cec4b8d72e6802738c159440e65c932688f2eac96a88bb34be2f",
-      "lastmod": "2026-12-13",
+      "fingerprint": "70f486acb3dc24049aec0875aec18863e5c4f50340511e38fbf52cf20715b78c",
+      "lastmod": "2026-12-14",
       "source": "picks/prizepicks/index.html"
     },
     "https://propellerpicks.com/picks/soccer/": {
-      "fingerprint": "cf894b94bec74768b68763b1de5d6e045b643daeb8dfbc5a6543bbb8bd306b7c",
-      "lastmod": "2026-12-13",
+      "fingerprint": "48ff78e7102a7a40444916e914ddb10fe0ff1c9c6506f8a5d2995e8e825558ff",
+      "lastmod": "2026-12-14",
       "source": "picks/soccer/index.html"
     },
     "https://propellerpicks.com/picks/underdog/": {
-      "fingerprint": "d6e9569ca89072591fae48ab3b485cc15f08a5be99762f38341dc2c4a258de32",
-      "lastmod": "2026-12-13",
+      "fingerprint": "dba2e077a077853422ab40aeac6ffef53d79dda4c1a9c0f70d18e9f15eba5856",
+      "lastmod": "2026-12-14",
       "source": "picks/underdog/index.html"
     },
     "https://propellerpicks.com/pricing/": {
@@ -426,8 +596,8 @@
       "source": "research/prospective-record/index.html"
     },
     "https://propellerpicks.com/results/": {
-      "fingerprint": "eff11af79927914363b08b8cbab1be181d6abfe2fc23089e567a80892c973a34",
-      "lastmod": "2026-12-13",
+      "fingerprint": "dd461ad94b86c261ccc4a761157613a273de39c6ffcf0306d1d9e21d935ec540",
+      "lastmod": "2026-12-14",
       "source": "results/index.html"
     },
     "https://propellerpicks.com/results/mlb-2026-season/": {
@@ -476,8 +646,8 @@
       "source": "tools/underdog-payout-calculator/index.html"
     },
     "https://propellerpicks.com/track-record/": {
-      "fingerprint": "a1c1a9e3c3b64147efd0cb5715b1d8acc9d7cde99bd64e1cf79b4116301541fc",
-      "lastmod": "2026-12-13",
+      "fingerprint": "a14c9aa7f1f6d02502810207d01740c40661f727d33761564e31ba17da159688",
+      "lastmod": "2026-12-14",
       "source": "track-record/index.html"
     }
   },

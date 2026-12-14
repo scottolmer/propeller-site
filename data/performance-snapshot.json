@@ -1,27 +1,27 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T02:07:27Z",
+  "generated_at": "2026-12-14T11:10:23Z",
   "latest_sample_game_date": "2026-12-13",
   "canonical_report": "https://propellerpicks.com/results/",
   "historical_database": {
     "unit": "raw graded analysis rows",
-    "total": 4444005,
-    "wins": 2835737,
-    "losses": 1606021,
-    "pushes": 2247,
+    "total": 4452812,
+    "wins": 2840981,
+    "losses": 1609555,
+    "pushes": 2276,
     "historical_outcome_rate": 63.8,
     "rate_formula": "wins / (wins + losses); pushes excluded",
     "source": "https://web-production-3c1c4.up.railway.app/api/public/results-summary"
   },
   "deduplicated_public_ledger": {
     "unit": "prop-result entries after the current public API collapse rules",
-    "total": 584754,
-    "wins": 379617,
-    "losses": 204924,
-    "pushes": 213,
+    "total": 585498,
+    "wins": 380038,
+    "losses": 205245,
+    "pushes": 215,
     "historical_outcome_rate": 64.9,
     "rate_formula": "wins / (wins + losses); pushes excluded",
-    "raw_to_ledger_ratio": 7.6,
+    "raw_to_ledger_ratio": 7.61,
     "source": "https://web-production-3c1c4.up.railway.app/api/public/results?days=3650&min_confidence=0&limit=100&offset=0"
   },
   "coverage": {
@@ -41,16 +41,16 @@
       "MLS"
     ],
     "top_raw_bucket": "MLB",
-    "top_raw_bucket_share": 73.1
+    "top_raw_bucket_share": 73.0
   },
   "raw_sport_buckets": [
     {
       "key": "nfl",
       "label": "NFL",
-      "total": 798841,
-      "wins": 398132,
-      "losses": 398560,
-      "pushes": 2149,
+      "total": 805060,
+      "wins": 401733,
+      "losses": 401149,
+      "pushes": 2178,
       "win_rate": 50.0,
       "published": true
     },
@@ -67,11 +67,11 @@
     {
       "key": "nhl",
       "label": "NHL",
-      "total": 235711,
-      "wins": 142897,
-      "losses": 92814,
+      "total": 238299,
+      "wins": 144540,
+      "losses": 93759,
       "pushes": 0,
-      "win_rate": 60.6,
+      "win_rate": 60.7,
       "published": true
     },
     {
@@ -141,23 +141,23 @@
       "min": 65,
       "max": 74,
       "all": {
-        "total": 1036985,
-        "wins": 802042,
-        "losses": 234826,
+        "total": 1038090,
+        "wins": 802573,
+        "losses": 235400,
         "pushes": 117,
-        "win_rate": 77.4
+        "win_rate": 77.3
       },
       "over": {
-        "total": 36251,
-        "wins": 21570,
-        "losses": 14655,
+        "total": 36554,
+        "wins": 21713,
+        "losses": 14815,
         "pushes": 26,
-        "win_rate": 59.5
+        "win_rate": 59.4
       },
       "under": {
-        "total": 1000734,
-        "wins": 780472,
-        "losses": 220171,
+        "total": 1001536,
+        "wins": 780860,
+        "losses": 220585,
         "pushes": 91,
         "win_rate": 78.0
       }
@@ -169,25 +169,25 @@
       "min": 55,
       "max": 64,
       "all": {
-        "total": 1994103,
-        "wins": 1210296,
-        "losses": 782654,
-        "pushes": 1153,
+        "total": 1998184,
+        "wins": 1212775,
+        "losses": 784227,
+        "pushes": 1182,
         "win_rate": 60.7
       },
       "over": {
-        "total": 505648,
-        "wins": 273738,
-        "losses": 231506,
-        "pushes": 404,
-        "win_rate": 54.2
+        "total": 507956,
+        "wins": 275423,
+        "losses": 232128,
+        "pushes": 405,
+        "win_rate": 54.3
       },
       "under": {
-        "total": 1488455,
-        "wins": 936558,
-        "losses": 551148,
-        "pushes": 749,
-        "win_rate": 63.0
+        "total": 1490228,
+        "wins": 937352,
+        "losses": 552099,
+        "pushes": 777,
+        "win_rate": 62.9
       }
     },
     {
@@ -197,23 +197,23 @@
       "min": null,
       "max": 54,
       "all": {
-        "total": 1180035,
-        "wins": 616055,
-        "losses": 563013,
+        "total": 1183656,
+        "wins": 618289,
+        "losses": 564400,
         "pushes": 967,
-        "win_rate": 52.2
+        "win_rate": 52.3
       },
       "over": {
-        "total": 536868,
-        "wins": 261396,
-        "losses": 274890,
+        "total": 539040,
+        "wins": 262844,
+        "losses": 275614,
         "pushes": 582,
-        "win_rate": 48.7
+        "win_rate": 48.8
       },
       "under": {
-        "total": 643167,
-        "wins": 354659,
-        "losses": 288123,
+        "total": 644616,
+        "wins": 355445,
+        "losses": 288786,
         "pushes": 385,
         "win_rate": 55.2
       }
@@ -361,20 +361,6 @@
       "bookmaker": "underdog"
     },
     {
-      "result_id": "pr_3051a24192840f1aca58",
-      "sport": "nfl",
-      "player_name": "Ashton Jeanty",
-      "stat_type": "rec_yds",
-      "line": 32.5,
-      "predicted_direction": "OVER",
-      "predicted_score": 65.0,
-      "confidence_pct": 65.0,
-      "result": "loss",
-      "actual_value": 29.0,
-      "game_date": "2026-12-13",
-      "bookmaker": "prizepicks"
-    },
-    {
       "result_id": "pr_917ae7292cc2a0ded9d3",
       "sport": "nfl",
       "player_name": "Ashton Jeanty",
@@ -389,18 +375,32 @@
       "bookmaker": "underdog"
     },
     {
-      "result_id": "pr_9017ba0efaab0a8d1994",
+      "result_id": "pr_60e2860e0acc9803bfac",
+      "sport": "nfl",
+      "player_name": "Andy Dalton",
+      "stat_type": "player_pass_yds",
+      "line": 174.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 35.0,
+      "confidence_pct": 65.0,
+      "result": "loss",
+      "actual_value": 250.0,
+      "game_date": "2026-12-13",
+      "bookmaker": "caesars"
+    },
+    {
+      "result_id": "pr_3051a24192840f1aca58",
       "sport": "nfl",
       "player_name": "Ashton Jeanty",
-      "stat_type": "rush_rec_yds",
-      "line": 73.5,
+      "stat_type": "rec_yds",
+      "line": 32.5,
       "predicted_direction": "OVER",
       "predicted_score": 65.0,
       "confidence_pct": 65.0,
-      "result": "win",
-      "actual_value": 83.0,
+      "result": "loss",
+      "actual_value": 29.0,
       "game_date": "2026-12-13",
-      "bookmaker": "underdog"
+      "bookmaker": "prizepicks"
     },
     {
       "result_id": "pr_eeb30ff3006cf7042594",
@@ -417,11 +417,11 @@
       "bookmaker": "prizepicks"
     },
     {
-      "result_id": "pr_3f46f4f297b65b5b4a58",
+      "result_id": "pr_1778643ee29f43da54f0",
       "sport": "nfl",
       "player_name": "Andy Dalton",
       "stat_type": "player_pass_yds",
-      "line": 171.5,
+      "line": 167.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
@@ -487,20 +487,6 @@
       "bookmaker": "caesars"
     },
     {
-      "result_id": "pr_9b393430e00949db5199",
-      "sport": "nfl",
-      "player_name": "Anthony Gould",
-      "stat_type": "player_receptions",
-      "line": 2.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 35.0,
-      "confidence_pct": 65.0,
-      "result": "loss",
-      "actual_value": 3.0,
-      "game_date": "2026-12-13",
-      "bookmaker": "draftkings"
-    },
-    {
       "result_id": "pr_254041aba4a512c2fae4",
       "sport": "nfl",
       "player_name": "Ashton Jeanty",
@@ -513,6 +499,20 @@
       "actual_value": 54.0,
       "game_date": "2026-12-13",
       "bookmaker": "prizepicks"
+    },
+    {
+      "result_id": "pr_08a9cb1c258209ed098b",
+      "sport": "nfl",
+      "player_name": "Ashton Jeanty",
+      "stat_type": "player_reception_yds",
+      "line": 29.5,
+      "predicted_direction": "OVER",
+      "predicted_score": 65.0,
+      "confidence_pct": 65.0,
+      "result": "loss",
+      "actual_value": 29.0,
+      "game_date": "2026-12-13",
+      "bookmaker": "draftkings"
     },
     {
       "result_id": "pr_87bb00e95956308e734f",
@@ -571,32 +571,32 @@
       "bookmaker": "fanduel"
     },
     {
-      "result_id": "pr_60e2860e0acc9803bfac",
+      "result_id": "pr_3e6258b9b5a73cff7922",
       "sport": "nfl",
       "player_name": "Andy Dalton",
-      "stat_type": "player_pass_yds",
-      "line": 174.5,
+      "stat_type": "pass_yds",
+      "line": 189.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
       "actual_value": 250.0,
       "game_date": "2026-12-13",
-      "bookmaker": "caesars"
+      "bookmaker": "prizepicks"
     },
     {
-      "result_id": "pr_063776cc6bdbb04a2d13",
+      "result_id": "pr_7e2ad1a3250aa2ab7279",
       "sport": "nfl",
       "player_name": "Ashton Jeanty",
       "stat_type": "player_rush_yds",
-      "line": 42.5,
+      "line": 46.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
       "actual_value": 54.0,
       "game_date": "2026-12-13",
-      "bookmaker": "fanduel"
+      "bookmaker": "draftkings"
     },
     {
       "result_id": "pr_4b96ff7e66736c080046",
@@ -613,18 +613,18 @@
       "bookmaker": "caesars"
     },
     {
-      "result_id": "pr_a8133b65390c86011126",
+      "result_id": "pr_9017ba0efaab0a8d1994",
       "sport": "nfl",
-      "player_name": "Andy Dalton",
-      "stat_type": "player_pass_yds",
-      "line": 183.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 35.0,
+      "player_name": "Ashton Jeanty",
+      "stat_type": "rush_rec_yds",
+      "line": 73.5,
+      "predicted_direction": "OVER",
+      "predicted_score": 65.0,
       "confidence_pct": 65.0,
-      "result": "loss",
-      "actual_value": 250.0,
+      "result": "win",
+      "actual_value": 83.0,
       "game_date": "2026-12-13",
-      "bookmaker": "draftkings"
+      "bookmaker": "underdog"
     },
     {
       "result_id": "pr_fa69bce56ae3405f4196",
@@ -655,11 +655,11 @@
       "bookmaker": "caesars"
     },
     {
-      "result_id": "pr_7eefdfcfa79b51eb17f5",
+      "result_id": "pr_5e9bac88c41676bc286d",
       "sport": "nfl",
       "player_name": "Andy Dalton",
       "stat_type": "pass_yds",
-      "line": 179.5,
+      "line": 187.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
@@ -667,20 +667,6 @@
       "actual_value": 250.0,
       "game_date": "2026-12-13",
       "bookmaker": "prizepicks"
-    },
-    {
-      "result_id": "pr_dadd54afa50bcd336183",
-      "sport": "nfl",
-      "player_name": "Ashton Jeanty",
-      "stat_type": "player_reception_yds",
-      "line": 25.5,
-      "predicted_direction": "OVER",
-      "predicted_score": 65.0,
-      "confidence_pct": 65.0,
-      "result": "win",
-      "actual_value": 29.0,
-      "game_date": "2026-12-13",
-      "bookmaker": "draftkings"
     },
     {
       "result_id": "pr_bf0112c8f09b02d4d510",
@@ -697,24 +683,38 @@
       "bookmaker": "betmgm"
     },
     {
-      "result_id": "pr_ba85c81a4b9316a97b0b",
+      "result_id": "pr_dadd54afa50bcd336183",
+      "sport": "nfl",
+      "player_name": "Ashton Jeanty",
+      "stat_type": "player_reception_yds",
+      "line": 25.5,
+      "predicted_direction": "OVER",
+      "predicted_score": 65.0,
+      "confidence_pct": 65.0,
+      "result": "win",
+      "actual_value": 29.0,
+      "game_date": "2026-12-13",
+      "bookmaker": "draftkings"
+    },
+    {
+      "result_id": "pr_71abcd070133a71cb1d6",
       "sport": "nfl",
       "player_name": "Andy Dalton",
       "stat_type": "player_pass_yds",
-      "line": 176.5,
+      "line": 177.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
       "actual_value": 250.0,
       "game_date": "2026-12-13",
-      "bookmaker": "caesars"
+      "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_41976e79901a73ddb260",
+      "result_id": "pr_9b393430e00949db5199",
       "sport": "nfl",
       "player_name": "Anthony Gould",
-      "stat_type": "receptions",
+      "stat_type": "player_receptions",
       "line": 2.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
@@ -722,7 +722,7 @@
       "result": "loss",
       "actual_value": 3.0,
       "game_date": "2026-12-13",
-      "bookmaker": "prizepicks"
+      "bookmaker": "draftkings"
     },
     {
       "result_id": "pr_63a95b429d8a0bbb06e5",
@@ -781,18 +781,18 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_aefae30f3f49062e0dd1",
+      "result_id": "pr_9611927fc88aff752311",
       "sport": "nfl",
       "player_name": "Andy Dalton",
       "stat_type": "player_pass_yds",
-      "line": 168.5,
+      "line": 170.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
       "actual_value": 250.0,
       "game_date": "2026-12-13",
-      "bookmaker": "caesars"
+      "bookmaker": "draftkings"
     },
     {
       "result_id": "pr_65c44dd6681fa3bde60e",
@@ -823,18 +823,18 @@
       "bookmaker": "betmgm"
     },
     {
-      "result_id": "pr_08a9cb1c258209ed098b",
+      "result_id": "pr_2fd1a1feecdf8cde85b9",
       "sport": "nfl",
-      "player_name": "Ashton Jeanty",
-      "stat_type": "player_reception_yds",
-      "line": 29.5,
-      "predicted_direction": "OVER",
-      "predicted_score": 65.0,
+      "player_name": "Andy Dalton",
+      "stat_type": "pass_yds",
+      "line": 190.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
-      "actual_value": 29.0,
+      "actual_value": 250.0,
       "game_date": "2026-12-13",
-      "bookmaker": "draftkings"
+      "bookmaker": "prizepicks"
     },
     {
       "result_id": "pr_94dfeb7dbfd183a0f67c",
@@ -851,32 +851,32 @@
       "bookmaker": "betmgm"
     },
     {
-      "result_id": "pr_d2a336399a6e1b42a2bc",
-      "sport": "nfl",
-      "player_name": "Andy Dalton",
-      "stat_type": "pass_yds",
-      "line": 167.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 35.0,
-      "confidence_pct": 65.0,
-      "result": "loss",
-      "actual_value": 250.0,
-      "game_date": "2026-12-13",
-      "bookmaker": "prizepicks"
-    },
-    {
-      "result_id": "pr_41fb84e3b94eb2f3f3ce",
+      "result_id": "pr_c9aec1e9952378b3b1f2",
       "sport": "nfl",
       "player_name": "Andy Dalton",
       "stat_type": "player_pass_yds",
-      "line": 178.5,
+      "line": 175.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
       "actual_value": 250.0,
       "game_date": "2026-12-13",
-      "bookmaker": "caesars"
+      "bookmaker": "betmgm"
+    },
+    {
+      "result_id": "pr_a8133b65390c86011126",
+      "sport": "nfl",
+      "player_name": "Andy Dalton",
+      "stat_type": "player_pass_yds",
+      "line": 183.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 35.0,
+      "confidence_pct": 65.0,
+      "result": "loss",
+      "actual_value": 250.0,
+      "game_date": "2026-12-13",
+      "bookmaker": "draftkings"
     },
     {
       "result_id": "pr_af82110e86b8a4311698",
@@ -963,16 +963,30 @@
       "bookmaker": "prizepicks"
     },
     {
-      "result_id": "pr_1694237ead8aa139fd08",
+      "result_id": "pr_e5cd03a8146dc7be437a",
       "sport": "nfl",
       "player_name": "Andy Dalton",
-      "stat_type": "pass_yds",
-      "line": 193.5,
+      "stat_type": "pass_completions",
+      "line": 18.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
-      "actual_value": 250.0,
+      "actual_value": 23.0,
+      "game_date": "2026-12-13",
+      "bookmaker": "prizepicks"
+    },
+    {
+      "result_id": "pr_d26f0a2a0414d2b8f026",
+      "sport": "nfl",
+      "player_name": "AJ Barner",
+      "stat_type": "rec_yds",
+      "line": 28.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 35.0,
+      "confidence_pct": 65.0,
+      "result": "win",
+      "actual_value": 10.0,
       "game_date": "2026-12-13",
       "bookmaker": "prizepicks"
     },
@@ -991,32 +1005,18 @@
       "bookmaker": "caesars"
     },
     {
-      "result_id": "pr_d26f0a2a0414d2b8f026",
-      "sport": "nfl",
-      "player_name": "AJ Barner",
-      "stat_type": "rec_yds",
-      "line": 28.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 35.0,
-      "confidence_pct": 65.0,
-      "result": "win",
-      "actual_value": 10.0,
-      "game_date": "2026-12-13",
-      "bookmaker": "prizepicks"
-    },
-    {
-      "result_id": "pr_7e2ad1a3250aa2ab7279",
+      "result_id": "pr_063776cc6bdbb04a2d13",
       "sport": "nfl",
       "player_name": "Ashton Jeanty",
       "stat_type": "player_rush_yds",
-      "line": 46.5,
+      "line": 42.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
       "actual_value": 54.0,
       "game_date": "2026-12-13",
-      "bookmaker": "draftkings"
+      "bookmaker": "fanduel"
     },
     {
       "result_id": "pr_ae47d1ca45565afc01e5",
@@ -1047,18 +1047,18 @@
       "bookmaker": "draftkings_pick6"
     },
     {
-      "result_id": "pr_eacf0e184b627206df0d",
+      "result_id": "pr_41976e79901a73ddb260",
       "sport": "nfl",
-      "player_name": "Andy Dalton",
-      "stat_type": "player_pass_completions",
-      "line": 18.5,
+      "player_name": "Anthony Gould",
+      "stat_type": "receptions",
+      "line": 2.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
-      "actual_value": 23.0,
+      "actual_value": 3.0,
       "game_date": "2026-12-13",
-      "bookmaker": "betmgm"
+      "bookmaker": "prizepicks"
     },
     {
       "result_id": "pr_846dc1aee10bb31ab4dc",
@@ -1075,32 +1075,18 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_3e6258b9b5a73cff7922",
+      "result_id": "pr_eacf0e184b627206df0d",
       "sport": "nfl",
       "player_name": "Andy Dalton",
-      "stat_type": "pass_yds",
-      "line": 189.5,
+      "stat_type": "player_pass_completions",
+      "line": 18.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
-      "actual_value": 250.0,
+      "actual_value": 23.0,
       "game_date": "2026-12-13",
-      "bookmaker": "prizepicks"
-    },
-    {
-      "result_id": "pr_f3e68c7258eee8c6a115",
-      "sport": "nfl",
-      "player_name": "Amon-Ra St. Brown",
-      "stat_type": "rec_yds",
-      "line": 78.5,
-      "predicted_direction": "OVER",
-      "predicted_score": 65.0,
-      "confidence_pct": 65.0,
-      "result": "win",
-      "actual_value": 92.0,
-      "game_date": "2026-12-13",
-      "bookmaker": "prizepicks"
+      "bookmaker": "betmgm"
     },
     {
       "result_id": "pr_eeba48ab6e157d3663ed",
@@ -1117,6 +1103,20 @@
       "bookmaker": "draftkings_pick6"
     },
     {
+      "result_id": "pr_f3e68c7258eee8c6a115",
+      "sport": "nfl",
+      "player_name": "Amon-Ra St. Brown",
+      "stat_type": "rec_yds",
+      "line": 78.5,
+      "predicted_direction": "OVER",
+      "predicted_score": 65.0,
+      "confidence_pct": 65.0,
+      "result": "win",
+      "actual_value": 92.0,
+      "game_date": "2026-12-13",
+      "bookmaker": "prizepicks"
+    },
+    {
       "result_id": "pr_69c29fe7ab5fefff5bf5",
       "sport": "nfl",
       "player_name": "Adonai Mitchell",
@@ -1129,6 +1129,20 @@
       "actual_value": 1.0,
       "game_date": "2026-12-13",
       "bookmaker": "betmgm"
+    },
+    {
+      "result_id": "pr_7eefdfcfa79b51eb17f5",
+      "sport": "nfl",
+      "player_name": "Andy Dalton",
+      "stat_type": "pass_yds",
+      "line": 179.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 35.0,
+      "confidence_pct": 65.0,
+      "result": "loss",
+      "actual_value": 250.0,
+      "game_date": "2026-12-13",
+      "bookmaker": "prizepicks"
     },
     {
       "result_id": "pr_5b194c12936f882f0d12",
@@ -1159,20 +1173,6 @@
       "bookmaker": "prizepicks"
     },
     {
-      "result_id": "pr_92ba5b781393926e9274",
-      "sport": "nfl",
-      "player_name": "Andy Dalton",
-      "stat_type": "player_rush_yds",
-      "line": 1.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 35.0,
-      "confidence_pct": 65.0,
-      "result": "win",
-      "actual_value": 0.0,
-      "game_date": "2026-12-13",
-      "bookmaker": "caesars"
-    },
-    {
       "result_id": "pr_bc817a514d028744bdb5",
       "sport": "nfl",
       "player_name": "Alvin Kamara",
@@ -1187,11 +1187,11 @@
       "bookmaker": "betmgm"
     },
     {
-      "result_id": "pr_005fc578f75d38572470",
+      "result_id": "pr_1694237ead8aa139fd08",
       "sport": "nfl",
       "player_name": "Andy Dalton",
       "stat_type": "pass_yds",
-      "line": 192.5,
+      "line": 193.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
@@ -1215,18 +1215,18 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_5e9bac88c41676bc286d",
+      "result_id": "pr_ba85c81a4b9316a97b0b",
       "sport": "nfl",
       "player_name": "Andy Dalton",
-      "stat_type": "pass_yds",
-      "line": 187.5,
+      "stat_type": "player_pass_yds",
+      "line": 176.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
       "actual_value": 250.0,
       "game_date": "2026-12-13",
-      "bookmaker": "prizepicks"
+      "bookmaker": "caesars"
     },
     {
       "result_id": "pr_cf597ac5755d1e92c36f",
@@ -1243,18 +1243,32 @@
       "bookmaker": "draftkings_pick6"
     },
     {
-      "result_id": "pr_71abcd070133a71cb1d6",
+      "result_id": "pr_005fc578f75d38572470",
       "sport": "nfl",
       "player_name": "Andy Dalton",
-      "stat_type": "player_pass_yds",
-      "line": 177.5,
+      "stat_type": "pass_yds",
+      "line": 192.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
       "actual_value": 250.0,
       "game_date": "2026-12-13",
-      "bookmaker": "draftkings"
+      "bookmaker": "prizepicks"
+    },
+    {
+      "result_id": "pr_92ba5b781393926e9274",
+      "sport": "nfl",
+      "player_name": "Andy Dalton",
+      "stat_type": "player_rush_yds",
+      "line": 1.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 35.0,
+      "confidence_pct": 65.0,
+      "result": "win",
+      "actual_value": 0.0,
+      "game_date": "2026-12-13",
+      "bookmaker": "caesars"
     },
     {
       "result_id": "pr_3b3c0cd24fad0bee3f7a",
@@ -1269,20 +1283,6 @@
       "actual_value": 250.0,
       "game_date": "2026-12-13",
       "bookmaker": "caesars"
-    },
-    {
-      "result_id": "pr_1778643ee29f43da54f0",
-      "sport": "nfl",
-      "player_name": "Andy Dalton",
-      "stat_type": "player_pass_yds",
-      "line": 167.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 35.0,
-      "confidence_pct": 65.0,
-      "result": "loss",
-      "actual_value": 250.0,
-      "game_date": "2026-12-13",
-      "bookmaker": "draftkings"
     },
     {
       "result_id": "pr_a876086f142647835d81",
@@ -1327,18 +1327,18 @@
       "bookmaker": "betmgm"
     },
     {
-      "result_id": "pr_3b5dafc2f5f104188988",
+      "result_id": "pr_aefae30f3f49062e0dd1",
       "sport": "nfl",
       "player_name": "Andy Dalton",
-      "stat_type": "pass_yds",
-      "line": 175.5,
+      "stat_type": "player_pass_yds",
+      "line": 168.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
       "actual_value": 250.0,
       "game_date": "2026-12-13",
-      "bookmaker": "prizepicks"
+      "bookmaker": "caesars"
     },
     {
       "result_id": "pr_a9fdab17edf3d8789744",
@@ -1355,18 +1355,18 @@
       "bookmaker": "betmgm"
     },
     {
-      "result_id": "pr_9611927fc88aff752311",
+      "result_id": "pr_3b5dafc2f5f104188988",
       "sport": "nfl",
       "player_name": "Andy Dalton",
-      "stat_type": "player_pass_yds",
-      "line": 170.5,
+      "stat_type": "pass_yds",
+      "line": 175.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
       "actual_value": 250.0,
       "game_date": "2026-12-13",
-      "bookmaker": "draftkings"
+      "bookmaker": "prizepicks"
     },
     {
       "result_id": "pr_0aa70fe74814f1543e8b",
@@ -1411,18 +1411,18 @@
       "bookmaker": "prizepicks"
     },
     {
-      "result_id": "pr_953c15b3a0c5ebfeb4b4",
+      "result_id": "pr_3f46f4f297b65b5b4a58",
       "sport": "nfl",
       "player_name": "Andy Dalton",
       "stat_type": "player_pass_yds",
-      "line": 169.5,
+      "line": 171.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
       "actual_value": 250.0,
       "game_date": "2026-12-13",
-      "bookmaker": "caesars"
+      "bookmaker": "draftkings"
     },
     {
       "result_id": "pr_29f3abbd41937ae6bc95",
@@ -1439,18 +1439,18 @@
       "bookmaker": "fanduel"
     },
     {
-      "result_id": "pr_2fd1a1feecdf8cde85b9",
+      "result_id": "pr_953c15b3a0c5ebfeb4b4",
       "sport": "nfl",
       "player_name": "Andy Dalton",
-      "stat_type": "pass_yds",
-      "line": 190.5,
+      "stat_type": "player_pass_yds",
+      "line": 169.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
       "actual_value": 250.0,
       "game_date": "2026-12-13",
-      "bookmaker": "prizepicks"
+      "bookmaker": "caesars"
     },
     {
       "result_id": "pr_d94a65c54ea357947e3d",
@@ -1495,18 +1495,18 @@
       "bookmaker": "betmgm"
     },
     {
-      "result_id": "pr_c9aec1e9952378b3b1f2",
+      "result_id": "pr_d2a336399a6e1b42a2bc",
       "sport": "nfl",
       "player_name": "Andy Dalton",
-      "stat_type": "player_pass_yds",
-      "line": 175.5,
+      "stat_type": "pass_yds",
+      "line": 167.5,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
       "result": "loss",
       "actual_value": 250.0,
       "game_date": "2026-12-13",
-      "bookmaker": "betmgm"
+      "bookmaker": "prizepicks"
     },
     {
       "result_id": "pr_0956a1eef98d68169bbc",
@@ -1523,11 +1523,11 @@
       "bookmaker": "underdog"
     },
     {
-      "result_id": "pr_e5cd03a8146dc7be437a",
+      "result_id": "pr_bde84d9ef1ffb413467a",
       "sport": "nfl",
       "player_name": "Andy Dalton",
       "stat_type": "pass_completions",
-      "line": 18.5,
+      "line": 18.0,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
@@ -1549,6 +1549,20 @@
       "actual_value": 5.0,
       "game_date": "2026-12-13",
       "bookmaker": "underdog"
+    },
+    {
+      "result_id": "pr_41fb84e3b94eb2f3f3ce",
+      "sport": "nfl",
+      "player_name": "Andy Dalton",
+      "stat_type": "player_pass_yds",
+      "line": 178.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 35.0,
+      "confidence_pct": 65.0,
+      "result": "loss",
+      "actual_value": 250.0,
+      "game_date": "2026-12-13",
+      "bookmaker": "caesars"
     },
     {
       "result_id": "pr_f54bd231a3e9706082af",
@@ -1584,20 +1598,6 @@
       "player_name": "Andy Dalton",
       "stat_type": "pass_completions",
       "line": 17.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 35.0,
-      "confidence_pct": 65.0,
-      "result": "loss",
-      "actual_value": 23.0,
-      "game_date": "2026-12-13",
-      "bookmaker": "prizepicks"
-    },
-    {
-      "result_id": "pr_bde84d9ef1ffb413467a",
-      "sport": "nfl",
-      "player_name": "Andy Dalton",
-      "stat_type": "pass_completions",
-      "line": 18.0,
       "predicted_direction": "UNDER",
       "predicted_score": 35.0,
       "confidence_pct": 65.0,
