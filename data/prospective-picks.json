@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T16:03:27Z",
+  "generated_at": "2026-12-17T16:10:18Z",
   "publication_definition": "First observed in the Propeller public picks preview. Event-start ordering and outcome timing are not verified because the public preview does not expose event start time.",
   "before_event_start_verified": false,
   "records": [
@@ -559571,6 +559571,23 @@
       "direction": "UNDER",
       "model_score": 42.5,
       "confidence": 58,
+      "status": "open",
+      "settled_at": null,
+      "actual_value": null,
+      "result_id": null
+    },
+    {
+      "publication_id": "pub_7fd8aa289254f59e51b1",
+      "published_at": "2026-12-17T16:10:15Z",
+      "captured_at": "2026-12-17T16:10:18Z",
+      "sport": "nfl",
+      "game_date": "2026-12-17",
+      "player_name": "Brock Purdy",
+      "stat_type": "player_pass_yds",
+      "line": 260.5,
+      "direction": "UNDER",
+      "model_score": 38.3,
+      "confidence": 62,
       "status": "open",
       "settled_at": null,
       "actual_value": null,
