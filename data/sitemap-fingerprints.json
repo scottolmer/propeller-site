@@ -16,18 +16,18 @@
       "source": "ai-sports-betting/index.html"
     },
     "https://propellerpicks.com/analyzer/": {
-      "fingerprint": "e16cbbff8a9f2679af75252c5299a34db6d4524640cc7670fe94643617338640",
-      "lastmod": "2026-12-17",
+      "fingerprint": "1b6f55b07e9ae4d15d8c34515827cc4cf02e80b5432abccff29461d2c7ff9544",
+      "lastmod": "2026-12-18",
       "source": "analyzer/index.html"
     },
     "https://propellerpicks.com/analyzer/nba/": {
-      "fingerprint": "3eddcd22fc406908c966b859342cf3d2149730ecbac3c3146694da2f58a6669b",
-      "lastmod": "2026-12-17",
+      "fingerprint": "6e4c435f99984677dcf7fbf02e97974765391fae3e9bb6141a04b0101aa85b34",
+      "lastmod": "2026-12-18",
       "source": "analyzer/nba/index.html"
     },
     "https://propellerpicks.com/analyzer/nfl/": {
-      "fingerprint": "a0e5224fe7b4914c45c69ac27bd00ff837bd4aac97b0931a39a810d3e585c45c",
-      "lastmod": "2026-12-17",
+      "fingerprint": "3161a19586c4cbf19233ce479bfd8a971309027ea7adb92960af64b740453434",
+      "lastmod": "2026-12-18",
       "source": "analyzer/nfl/index.html"
     },
     "https://propellerpicks.com/blog/": {
@@ -111,8 +111,8 @@
       "source": "fantasy/mlb/index.html"
     },
     "https://propellerpicks.com/guides/": {
-      "fingerprint": "0a6a44c3181e79c3337a8a80e0f305498848e43acea096f20dd3c26dd740de3e",
-      "lastmod": "2026-12-15",
+      "fingerprint": "911db8da5aa8213b57beb7dbf6120c61d52560267474aaa6607a670cca4a6e83",
+      "lastmod": "2026-12-18",
       "source": "guides/index.html"
     },
     "https://propellerpicks.com/guides/ai-player-prop-analyzer-vs-dfs-optimizer/": {
@@ -195,14 +195,19 @@
       "lastmod": "2026-12-09",
       "source": "guides/prop-ladders-and-alt-lines/index.html"
     },
+    "https://propellerpicks.com/guides/underdog-combo-entry-rollover/": {
+      "fingerprint": "83be5812957850e373b668f20f5651c3a52e757371a1d962c7a4c022329011a5",
+      "lastmod": "2026-12-18",
+      "source": "guides/underdog-combo-entry-rollover/index.html"
+    },
     "https://propellerpicks.com/guides/underdog-rescues-explained/": {
-      "fingerprint": "583a89f8a34859f97c69dcd9bd4b554510154f9e1c2d154819fff290dab8308d",
-      "lastmod": "2026-12-15",
+      "fingerprint": "0856cb44ff4f9b919b98920fce83f663e5a5c50f5593b33019450338b8111dcb",
+      "lastmod": "2026-12-18",
       "source": "guides/underdog-rescues-explained/index.html"
     },
     "https://propellerpicks.com/guides/underdog-strategy/": {
-      "fingerprint": "53eecc9590ed3814f1791bcc3950dbe1d29dd09ee18ea6972ee526f1ed1c13c8",
-      "lastmod": "2026-12-15",
+      "fingerprint": "ca34a4ee8ce3c8e823d3f6432bb758cd4e4e67c9be4259a1553273ef3472fee0",
+      "lastmod": "2026-12-18",
       "source": "guides/underdog-strategy/index.html"
     },
     "https://propellerpicks.com/guides/underdog-streaks-champions-payouts/": {
@@ -336,13 +341,13 @@
       "source": "picks/mlb/index.html"
     },
     "https://propellerpicks.com/picks/nba/": {
-      "fingerprint": "49661f89cd8f59509cab27594664275a078e89da024a65cd6c83be980ef5004f",
-      "lastmod": "2026-12-17",
+      "fingerprint": "b151607550a92c1e6191115cb4100d69fb8ad15f615853b6702f501ab9742e3f",
+      "lastmod": "2026-12-18",
       "source": "picks/nba/index.html"
     },
     "https://propellerpicks.com/picks/nfl/": {
-      "fingerprint": "bd971597d3d96a351341ca23e752f9b938e3b55a015bde3c7c908c3b37453ec9",
-      "lastmod": "2026-12-17",
+      "fingerprint": "9ea2ce5252d7b7c4df9b45a8c4059c787d7cd6bcda2a681578f4db2ee7825813",
+      "lastmod": "2026-12-18",
       "source": "picks/nfl/index.html"
     },
     "https://propellerpicks.com/picks/nhl/": {
@@ -351,13 +356,13 @@
       "source": "picks/nhl/index.html"
     },
     "https://propellerpicks.com/picks/pick6/": {
-      "fingerprint": "edf38bf204841959917ef8015d320f5dbbbee52602c2e7595f5b6496f821ecf3",
-      "lastmod": "2026-12-17",
+      "fingerprint": "3919a07c3524fd41241f49a5d211c3bd7e45c7758f2745d2063c3a39dd10b171",
+      "lastmod": "2026-12-18",
       "source": "picks/pick6/index.html"
     },
     "https://propellerpicks.com/picks/prizepicks/": {
-      "fingerprint": "9c67d677a6b72e19fe083c95ff15ddeaeecbe5767f9785f3ad93303334c8b820",
-      "lastmod": "2026-12-17",
+      "fingerprint": "8d495efcd40367120c777637e96528551305b1fb70d5eb2e4756e5216afd1c1f",
+      "lastmod": "2026-12-18",
       "source": "picks/prizepicks/index.html"
     },
     "https://propellerpicks.com/picks/soccer/": {
@@ -366,8 +371,8 @@
       "source": "picks/soccer/index.html"
     },
     "https://propellerpicks.com/picks/underdog/": {
-      "fingerprint": "9a33a81b3cdf97376a04babdefae04ebf403bb8afed9930923e66111bd813ad1",
-      "lastmod": "2026-12-17",
+      "fingerprint": "78a0880cdaa64905f8dacfb5cdfd49b464fadefa0a0c23e74b62ae1a9287f5d5",
+      "lastmod": "2026-12-18",
       "source": "picks/underdog/index.html"
     },
     "https://propellerpicks.com/pricing/": {
