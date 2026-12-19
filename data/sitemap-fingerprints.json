@@ -16,39 +16,19 @@
       "source": "ai-sports-betting/index.html"
     },
     "https://propellerpicks.com/analyzer/": {
-      "fingerprint": "c22af7f19367619a8f396145bac5cd4f687039a5f91cf76c799572a1072600a1",
+      "fingerprint": "2c2960f097a401a103b111b50ac0c6a9b9961253cd84e8af834fa9d6da87a559",
       "lastmod": "2026-12-19",
       "source": "analyzer/index.html"
     },
     "https://propellerpicks.com/analyzer/nba/": {
-      "fingerprint": "6413c140ae7948191bc3216f979039a2c712479368c8f96d1df3971d7051b271",
+      "fingerprint": "7d5be915e2cbb16217d27057fa03deb3b435bffa1adf8feaaa17c7dd0678890e",
       "lastmod": "2026-12-19",
       "source": "analyzer/nba/index.html"
     },
     "https://propellerpicks.com/analyzer/nfl/": {
-      "fingerprint": "4cb017506626d8fbd1bb8d6465c033b8f398ac5d66495445ceba22b8246a064a",
+      "fingerprint": "53c4db2c40df9322bd3640e41b4a823dfbdf087546221263eb15ad7026ef3497",
       "lastmod": "2026-12-19",
       "source": "analyzer/nfl/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/caleb-williams/": {
-      "fingerprint": "1aafe8873f253b449cb3003b32cd849c6071be5c5a8b18449fc394d36d54a192",
-      "lastmod": "2026-12-19",
-      "source": "analyzer/nfl/caleb-williams/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/dalton-kincaid/": {
-      "fingerprint": "76a5131aa9b7c1dcf8e8cf568d1b0e1cedf622b0706df3cc3d2710c7f6b80baa",
-      "lastmod": "2026-12-19",
-      "source": "analyzer/nfl/dalton-kincaid/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/dawson-knox/": {
-      "fingerprint": "e77a607c6a71b468a948afe209a40073f64ba7a8a7570eb20927c6eb1e5cae69",
-      "lastmod": "2026-12-19",
-      "source": "analyzer/nfl/dawson-knox/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/joe-milton/": {
-      "fingerprint": "4b87d9879ad6e6f83688ca049b5753962126a0ec9123ed5f8a89a5780f324c44",
-      "lastmod": "2026-12-19",
-      "source": "analyzer/nfl/joe-milton/index.html"
     },
     "https://propellerpicks.com/blog/": {
       "fingerprint": "148b99f61eeb8bfedb5f9fed7f0e7b4abe06e34a626a7d921fb55039c891788e",
@@ -361,12 +341,12 @@
       "source": "picks/mlb/index.html"
     },
     "https://propellerpicks.com/picks/nba/": {
-      "fingerprint": "dd985d22d8c512b22d9f80a47b34f08fed9dbe0eada980b5aa92febf3e6eb5bd",
+      "fingerprint": "5ba2c5ffac953356ea44889829865652fa82394d758d0250fec2a6e89f869000",
       "lastmod": "2026-12-19",
       "source": "picks/nba/index.html"
     },
     "https://propellerpicks.com/picks/nfl/": {
-      "fingerprint": "ba0707daee0f98a10fef1f635888f71f794a309463a886f5a67aa2233b902ddd",
+      "fingerprint": "73e9c320ca9c4e2659f58a75a6f8665b54c6a891da98f47a4ee0f65097177479",
       "lastmod": "2026-12-19",
       "source": "picks/nfl/index.html"
     },
@@ -376,12 +356,12 @@
       "source": "picks/nhl/index.html"
     },
     "https://propellerpicks.com/picks/pick6/": {
-      "fingerprint": "c9ea65469ebd007fbde7bb9c7b35b9c46fa79004571709ce7c40167be1ff5305",
+      "fingerprint": "73babf641a888cb065e7743d511cf0d71120c75c9e740d28f35c96d853f3bc78",
       "lastmod": "2026-12-19",
       "source": "picks/pick6/index.html"
     },
     "https://propellerpicks.com/picks/prizepicks/": {
-      "fingerprint": "c8d653afba86dfa9028d067314ac00d7c726b107c15135bc01af0cebb36c56ba",
+      "fingerprint": "45ed172e5ab86aeb0841bff3c01948edd91977a68592abfc42db86b2d1750f32",
       "lastmod": "2026-12-19",
       "source": "picks/prizepicks/index.html"
     },
@@ -391,7 +371,7 @@
       "source": "picks/soccer/index.html"
     },
     "https://propellerpicks.com/picks/underdog/": {
-      "fingerprint": "164d406e9137971ca439ce54bf791ade181a7352d100e7cf935ac23ce1fcf944",
+      "fingerprint": "02787b369d9f5343bf712689f7009ea893fb81bd76f58fed6893bb2c5da55149",
       "lastmod": "2026-12-19",
       "source": "picks/underdog/index.html"
     },
@@ -426,7 +406,7 @@
       "source": "research/prospective-record/index.html"
     },
     "https://propellerpicks.com/results/": {
-      "fingerprint": "072a5208d3410bb17e05b66867cde366bbd2eea004fa35449bf77f6b70e96ee5",
+      "fingerprint": "dd3aebb80767527374387266e4c37a23ad365b80aabfb7437e7f46db5b45f546",
       "lastmod": "2026-12-19",
       "source": "results/index.html"
     },
