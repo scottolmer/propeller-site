@@ -16,17 +16,37 @@
       "source": "ai-sports-betting/index.html"
     },
     "https://propellerpicks.com/analyzer/": {
-      "fingerprint": "01c5adab4dae076a63ab56c59cc150b24d049f5987f3d02a78d446a982763380",
+      "fingerprint": "d603b4c9cd25f05d7ec72320c8e2ef041181dae4a36000ed6f7834d088a4b658",
       "lastmod": "2026-12-21",
       "source": "analyzer/index.html"
     },
     "https://propellerpicks.com/analyzer/nba/": {
-      "fingerprint": "2dbe1c7ab62de120f15cc8f3ba6b207229dc86607138d8a6d983ddc7f957b0a2",
+      "fingerprint": "f58df550c4c9d0ce359b3088eccca457264afb725be567beb100ef8e28eb9005",
       "lastmod": "2026-12-21",
       "source": "analyzer/nba/index.html"
     },
+    "https://propellerpicks.com/analyzer/nba/julian-champagnie/": {
+      "fingerprint": "28193892b4ffb223e1c8db5069f9803aedb240e3fc6690567815f2348b403674",
+      "lastmod": "2026-12-21",
+      "source": "analyzer/nba/julian-champagnie/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/saddiq-bey/": {
+      "fingerprint": "256410e4bdbb6e3995ce4b66e56496b890b94da51db4da4317b23428da0692e5",
+      "lastmod": "2026-12-21",
+      "source": "analyzer/nba/saddiq-bey/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/stephon-castle/": {
+      "fingerprint": "3566567b793f0acc4e7d5c2951af45cb6bccadba0ea569405486444f8ccb61ea",
+      "lastmod": "2026-12-21",
+      "source": "analyzer/nba/stephon-castle/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/tyler-herro/": {
+      "fingerprint": "9ff83c258336f8d3de5bb004a67216bfb54ea9000ddbbe6d3253a0ff704beef4",
+      "lastmod": "2026-12-21",
+      "source": "analyzer/nba/tyler-herro/index.html"
+    },
     "https://propellerpicks.com/analyzer/nfl/": {
-      "fingerprint": "4788de46c3692fea42973a6f22d0b3ce48f09ab7a661b4d4868f8eb392ee0a8f",
+      "fingerprint": "4096dbda43db00d81e0e3f265645dc8720fdf89387c3f6555156bab74d7c2fd7",
       "lastmod": "2026-12-21",
       "source": "analyzer/nfl/index.html"
     },
@@ -341,12 +361,12 @@
       "source": "picks/mlb/index.html"
     },
     "https://propellerpicks.com/picks/nba/": {
-      "fingerprint": "5d645d378b6778a3d0534a3636b2d3d98eded246a73511d2b9408b1bb4bda52c",
+      "fingerprint": "65de9ade046caac0241907c7669fe4e0e095f0acb63855b16efbebd31fe27019",
       "lastmod": "2026-12-21",
       "source": "picks/nba/index.html"
     },
     "https://propellerpicks.com/picks/nfl/": {
-      "fingerprint": "f9b64577152fb05d428f37e35e66656b8607b1058a4de354ce3126bbd05d4a91",
+      "fingerprint": "a897594688109d7d9250a65d66400aa3b4fc6d27bd88b9debb46d8aa9cec6f9a",
       "lastmod": "2026-12-21",
       "source": "picks/nfl/index.html"
     },
@@ -356,12 +376,12 @@
       "source": "picks/nhl/index.html"
     },
     "https://propellerpicks.com/picks/pick6/": {
-      "fingerprint": "eb6df2fb973febd34a084cb266f20f414cabb06d51f246a9e4f291248e8c5482",
+      "fingerprint": "1daf681810adbbf28d57f958aa51d57154710a284a151d9a0be8ae8f4e8c87f6",
       "lastmod": "2026-12-21",
       "source": "picks/pick6/index.html"
     },
     "https://propellerpicks.com/picks/prizepicks/": {
-      "fingerprint": "10c8d98f7e8eb39d57ce425c944faa94a2b25bd586f553bdbbb0a322f9aa0118",
+      "fingerprint": "22f2cbf05142b13c8f51598b81eec6b490208e76491d606446ba16ac40aa2872",
       "lastmod": "2026-12-21",
       "source": "picks/prizepicks/index.html"
     },
@@ -371,7 +391,7 @@
       "source": "picks/soccer/index.html"
     },
     "https://propellerpicks.com/picks/underdog/": {
-      "fingerprint": "6787fb65b05e0ccc4c555cbf8a95d5e39a97ec7dfccdd4d35737d8e55aad2762",
+      "fingerprint": "6ba2b85888f08526d170c81dfede242637fbad6fd6e6b76564e26c1595cbb336",
       "lastmod": "2026-12-21",
       "source": "picks/underdog/index.html"
     },
