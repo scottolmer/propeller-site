@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T16:04:38Z",
+  "generated_at": "2026-12-22T16:10:55Z",
   "latest_sample_game_date": "2026-12-21",
   "canonical_report": "https://propellerpicks.com/results/",
   "historical_database": {
@@ -1229,20 +1229,6 @@
       "bookmaker": "draftkings_pick6"
     },
     {
-      "result_id": "pr_337f02de42bbe17bdac7",
-      "sport": "nhl",
-      "player_name": "Aaron Ekblad",
-      "stat_type": "assists",
-      "line": 0.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 37.5,
-      "confidence_pct": 62.5,
-      "result": "loss",
-      "actual_value": 1.0,
-      "game_date": "2026-12-21",
-      "bookmaker": "draftkings"
-    },
-    {
       "result_id": "pr_a379ec25497ae9fc8569",
       "sport": "soccer",
       "player_name": "Malo Gusto",
@@ -1255,6 +1241,20 @@
       "actual_value": 0.0,
       "game_date": "2026-12-21",
       "bookmaker": "fanduel"
+    },
+    {
+      "result_id": "pr_337f02de42bbe17bdac7",
+      "sport": "nhl",
+      "player_name": "Aaron Ekblad",
+      "stat_type": "assists",
+      "line": 0.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 37.5,
+      "confidence_pct": 62.5,
+      "result": "loss",
+      "actual_value": 1.0,
+      "game_date": "2026-12-21",
+      "bookmaker": "draftkings"
     },
     {
       "result_id": "pr_ef7d800ac7a96a684da4",
@@ -1383,6 +1383,20 @@
       "bookmaker": "draftkings"
     },
     {
+      "result_id": "pr_6e7b1b34fb66d3000e41",
+      "sport": "nhl",
+      "player_name": "Kirill Marchenko",
+      "stat_type": "goals",
+      "line": 0.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 37.9,
+      "confidence_pct": 62.099998474121094,
+      "result": "win",
+      "actual_value": 0.0,
+      "game_date": "2026-12-21",
+      "bookmaker": "fanduel"
+    },
+    {
       "result_id": "pr_f3904445008ea58130ea",
       "sport": "soccer",
       "player_name": "Pedro Neto",
@@ -1401,20 +1415,6 @@
       "sport": "soccer",
       "player_name": "Maxence Lacroix",
       "stat_type": "assists",
-      "line": 0.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 37.9,
-      "confidence_pct": 62.099998474121094,
-      "result": "win",
-      "actual_value": 0.0,
-      "game_date": "2026-12-21",
-      "bookmaker": "fanduel"
-    },
-    {
-      "result_id": "pr_6e7b1b34fb66d3000e41",
-      "sport": "nhl",
-      "player_name": "Kirill Marchenko",
-      "stat_type": "goals",
       "line": 0.5,
       "predicted_direction": "UNDER",
       "predicted_score": 37.9,
