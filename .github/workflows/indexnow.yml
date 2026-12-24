@@ -1,0 +1,42 @@
+name: IndexNow
+
+# Tells Bing and the other IndexNow engines which public pages a push changed
+# (rules: scripts/README.md, "IndexNow"). GitHub Pages deploys separately, so
+# nothing here can block or break a site deploy. Pushes made by the SEO
+# maintenance and picks snapshot workflows use GITHUB_TOKEN and never start it.
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+    inputs:
+      base:
+        description: Commit before the change
+        required: true
+      head:
+        description: Commit after the change
+        required: true
+        default: master
+      dry_run:
+        description: Only list the URLs, do not submit them
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the push's previous commit is needed for comparison
+
+      - name: Submit changed public pages
+        env:
+          BASE: ${{ inputs.base || github.event.before }}
+          HEAD: ${{ inputs.head || github.sha }}
+          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python3 -u scripts/submit_indexnow.py --base "$BASE" --head "$HEAD" $DRY_RUN
