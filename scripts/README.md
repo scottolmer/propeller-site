@@ -144,6 +144,27 @@ All scripts are idempotent and safe to run repeatedly.
   by reviewed strategy guides and fails on unreachable, 404, 410, or server-error
   sources while reporting access-restricted responses separately.
 
+## IndexNow
+
+`submit_indexnow.py` runs from `.github/workflows/indexnow.yml` on every push to
+`master` and tells Bing and the other IndexNow engines which pages changed.
+
+- `index.html` is `https://propellerpicks.com/`, `<path>/index.html` is
+  `https://propellerpicks.com/<path>/`, and other `.html` files keep their name.
+- Only pages that qualify for `sitemap.xml` count. Noindex pages, aliases, and
+  internal folders are ignored.
+- Edits to code, data, shared navigation, or the footer do not count.
+- Commits from the daily content, SEO maintenance, and picks snapshot jobs are
+  ignored. When a daily job's commit message changes, update `DAILY_SUBJECT`.
+- Each page is submitted only after the change is on the live site.
+- More than 50 changed pages in one push are logged and not submitted.
+
+Preview a commit range without contacting IndexNow:
+
+```bash
+python3 scripts/submit_indexnow.py --base <old commit> --head <new commit> --dry-run
+```
+
 Verification:
 
 ```bash

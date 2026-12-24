@@ -37,6 +37,14 @@ def page_url(rel: pathlib.Path) -> str:
     return f"{BASE}/{rel.as_posix()}"
 
 
+def is_indexable(rel: pathlib.Path, source: str) -> bool:
+    """A public page: not internal, not noindex, and its own canonical."""
+    if rel.parts[0] in SKIP_DIRS or NOINDEX_RE.search(source):
+        return False
+    canonical = CANONICAL_RE.search(source)
+    return not canonical or canonical.group(1).rstrip("/") == page_url(rel).rstrip("/")
+
+
 def parse_dates(source: str) -> dict[str, str]:
     if not source:
         return {}
@@ -119,13 +127,9 @@ def current_entries() -> list[tuple[str, str, pathlib.Path, bool]]:
         if rel.parts[0] in SKIP_DIRS:
             continue
         source = path.read_text(encoding="utf-8", errors="ignore")
-        if NOINDEX_RE.search(source):
+        if not is_indexable(rel, source):
             continue
-        url = page_url(rel)
-        canonical = CANONICAL_RE.search(source)
-        if canonical and canonical.group(1).rstrip("/") != url.rstrip("/"):
-            continue
-        entries.append((url, rel.as_posix(), path, True))
+        entries.append((page_url(rel), rel.as_posix(), path, True))
     return entries
 
 
