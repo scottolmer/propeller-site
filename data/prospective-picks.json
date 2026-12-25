@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T16:02:55Z",
+  "generated_at": "2026-12-25T16:09:04Z",
   "publication_definition": "First observed in the Propeller public picks preview. Event-start ordering and outcome timing are not verified because the public preview does not expose event start time.",
   "before_event_start_verified": false,
   "records": [
@@ -591752,6 +591752,23 @@
       "direction": "OVER",
       "model_score": 55.9,
       "confidence": 56,
+      "status": "open",
+      "settled_at": null,
+      "actual_value": null,
+      "result_id": null
+    },
+    {
+      "publication_id": "pub_f0f9ac9f7cb9d41fdb21",
+      "published_at": "2026-12-25T16:09:02Z",
+      "captured_at": "2026-12-25T16:09:04Z",
+      "sport": "nfl",
+      "game_date": "2026-12-25",
+      "player_name": "Chris Brooks",
+      "stat_type": "player_reception_yds",
+      "line": 13.5,
+      "direction": "OVER",
+      "model_score": 65,
+      "confidence": 65,
       "status": "open",
       "settled_at": null,
       "actual_value": null,
