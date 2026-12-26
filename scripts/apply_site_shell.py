@@ -363,7 +363,7 @@ def migrate_html(original: str, path: Path, home: bool) -> str:
         page_styles += '<link rel="stylesheet" href="/assets/css/navigation-pages.css?v=20260918">\n  '
     if rel == "analyzer/index.html":
         page_styles += (
-            '<link rel="stylesheet" href="/assets/css/analyzer-desk.css?v=20261118a">\n  '
+            '<link rel="stylesheet" href="/assets/css/analyzer-desk.css?v=20261226">\n  '
             '<link rel="stylesheet" href="/assets/css/analyzer-desk-evidence.css?v=20261116b">\n  '
         )
     if landing_page:

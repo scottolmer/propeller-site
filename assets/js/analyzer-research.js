@@ -10,7 +10,8 @@
   // Public box-score history (values only). NFL history comes from the research response.
   var HISTORY_SPORTS = { nba: 1, nhl: 1, mlb: 1 };
   function has(map, key) { return Object.prototype.hasOwnProperty.call(map, key); }
-  var TIMEOUT_MS = 5000;
+  // A cold player lookup can take over five seconds; the instant preview covers the wait.
+  var TIMEOUT_MS = 15000;
   var DELAY_MS = 600;
 
   function normName(n) {
@@ -172,6 +173,7 @@
     var delay = opts.delay == null ? DELAY_MS : opts.delay;
     var counter = 0;
     var timer = null;
+    var previewed = false;
 
     function stale(id) { return id !== counter; }
 
@@ -206,11 +208,12 @@
             ui.mount(data, selectedIndex);
           }
         }
+        else if (previewed) { /* keep the answer built from the current public lines */ }
         else if (data && data.status === "no_current_prop") ui.message(noCurrentPropMessage(data.next_event_start, sport));
         else if (selection) ui.message(SELECTION_UNAVAILABLE);
         else ui.hide();
       } catch (e) {
-        if (!stale(id)) { if (selection) ui.message("Research is temporarily unavailable. Your result cards remain available; try opening the analysis again."); else ui.hide(); }
+        if (!stale(id)) { if (selection) ui.message("Research is temporarily unavailable. Your result cards remain available; try opening the analysis again."); else if (!previewed) ui.hide(); }
       } finally {
         clearTimeout(t);
       }
@@ -225,7 +228,14 @@
         ? selection.player : singlePlayer(state.sport, state.picks, state.query);
       ui.hide();
       if (selection && (!validSelection(selection) || selection.sport !== state.sport)) { ui.message(SELECTION_UNAVAILABLE); return; }
+      previewed = false;
       if (!player) return;
+      // Answer at once from the lines already on the page. The stored research
+      // replaces it when it arrives, and a slow or failed lookup leaves it in place.
+      if (!selection && has(RESEARCH_SPORTS, state.sport) && typeof opts.preview === "function") {
+        var first = opts.preview(state.sport, player);
+        if (first && first.status === "ok") { previewed = true; ui.mount(first); }
+      }
       if (state.immediate || !delay) { run(id, player, state.sport, selection); return; }
       timer = setTimeout(function () { timer = null; run(id, player, state.sport, selection); }, delay);
     }

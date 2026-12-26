@@ -292,3 +292,13 @@ body.pp-ai-sports-betting .asb-cta__policy { color: var(--pp-ink); font: 600 13p
   body.pp-ai-sports-betting .asb-flow { grid-template-columns: 1fr; }
   body.pp-ai-sports-betting .asb-flow__item--output { grid-column: auto; }
 }
+
+/* AI sports betting contrast. The shared shell recolours main p and main a, so
+   these outrank it: a deeper orange on paper, light copy on ink, ink on colour. */
+body.pp-ai-sports-betting { --pp-orange-dark: #b8300d; }
+body.pp-site-system.pp-ai-sports-betting main a.asb-button.asb-button--primary { color: #fff !important; }
+body.pp-site-system.pp-ai-sports-betting main .asb-loop .asb-loop__intro > p:first-child { color: var(--pp-lime) !important; }
+body.pp-site-system.pp-ai-sports-betting main .asb-loop .asb-loop__intro > p:last-child,
+body.pp-site-system.pp-ai-sports-betting main .asb-loop .asb-flow__item p { color: #c3cbc4 !important; }
+body.pp-site-system.pp-ai-sports-betting main .asb-loop .asb-flow__item:is(.asb-flow__item--market, .asb-flow__item--output) p { color: var(--pp-ink) !important; }
+body.pp-site-system.pp-ai-sports-betting main .asb-cta :is(p, h2 em, .asb-cta__policy) { color: var(--pp-ink) !important; }

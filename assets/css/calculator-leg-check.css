@@ -105,11 +105,14 @@ body.pp-site-system form.pp-leg-check button { color: #fff !important; }
 body.pp-site-system form.pp-leg-check .pp-leg-check__alt { color: #b8d3df !important; }
 body.pp-site-system form.pp-leg-check .pp-leg-check__alt a { color: #54c8ff !important; }
 
-body.pp-site-system.pp-replay-room .trial-invite h3 { color: #f7f1e7 !important; }
+body.pp-site-system.pp-replay-room .trial-invite h2 { color: #f7f1e7 !important; }
 body.pp-site-system.pp-replay-room .trial-invite p:not(.trial-invite__eyebrow) { color: #b8d3df !important; }
 body.pp-site-system.pp-replay-room .trial-invite .trial-invite__eyebrow { color: #54c8ff !important; }
-body.pp-site-system.pp-replay-room .trial-invite .trial-invite__primary { color: #fff !important; }
+body.pp-site-system.pp-replay-room .trial-invite .trial-invite__primary { color: #021522 !important; }
 body.pp-site-system.pp-replay-room .trial-invite .trial-invite__secondary { color: #54c8ff !important; }
+
+/* Dark text keeps the orange buttons readable on every calculator. */
+body.pp-site-system :is(.trial-invite .trial-invite__primary, a.cta-btn) { color: #021522 !important; }
 
 /* Light calculators (Pick6) keep the white-site theme: a paper panel with ink
    text instead of the Replay Night panel. */

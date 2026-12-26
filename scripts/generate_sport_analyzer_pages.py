@@ -26,7 +26,7 @@ except ModuleNotFoundError:
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://propellerpicks.com"
-ASSET_VERSION = "20261026"
+ASSET_VERSION = "20261226"
 
 CONFIDENCE_ANSWER = (
     "It is a 50-100 directional model-confidence score showing how strongly the available signals "

@@ -12,18 +12,18 @@
   gtag('set', 'linker', { domains: ['propellerpicks.com', 'app.propellerpicks.com'] });
 </script>
 <script src="/assets/js/analyzer-events.js?v=20260715" defer></script>
-<script src="/assets/js/analyzer-save-panel.js?v=20261026" defer></script>
-<script src="/assets/js/research-chat.js?v=20261122" defer></script>
+<script src="/assets/js/analyzer-save-panel.js?v=20261226" defer></script>
+<script src="/assets/js/research-chat.min.js?v=20261226" defer></script>
 <script src="/assets/js/analyzer-access.js?v=20261031a" defer></script>
-<script src="/assets/js/analyzer-research.js?v=20261118a" defer></script>
+<script src="/assets/js/analyzer-research.js?v=20261226" defer></script>
 <script src="/assets/js/analyzer-desk-evidence.js?v=20261118a" defer></script>
-<script src="/assets/js/analyzer-desk.js?v=20261118a" defer></script>
+<script src="/assets/js/analyzer-desk.js?v=20261226" defer></script>
 <link rel="stylesheet" href="/assets/css/research-chat.css?v=20261027">
-<link rel="stylesheet" href="/assets/css/analyzer-save-panel.css?v=20261026b">
+<link rel="stylesheet" href="/assets/css/analyzer-save-panel.css?v=20261226b">
 <script src="/assets/js/analyzer-webmcp.js?v=20260827" defer></script>
 
 <title>Free Player Prop Analyzer &amp; Research Tool | Propeller</title>
-<meta name="description" content="Free player prop research tool with no account needed. Search upcoming NFL props and current NBA, NHL, MLB, and soccer lines and see the AI's over or under lean and why.">
+<meta name="description" content="Free player prop research tool, no account needed. Search NFL, NBA, NHL, MLB and soccer lines and see which way the AI leans, over or under, and why.">
 <meta name="keywords" content="free AI player prop analyzer, AI player prop analyzer, player prop analyzer free, DFS prop analyzer, pick'em research tool, player prop research tool">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="canonical" href="https://propellerpicks.com/analyzer/">
@@ -32,7 +32,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://propellerpicks.com/analyzer/">
 <meta property="og:title" content="Free Player Prop Analyzer &amp; Research Tool | Propeller">
-<meta property="og:description" content="Free player prop research tool with no account needed. Search upcoming NFL props and current NBA, NHL, MLB, and soccer lines and see the AI's over or under lean and why.">
+<meta property="og:description" content="Free player prop research tool, no account needed. Search NFL, NBA, NHL, MLB and soccer lines and see which way the AI leans, over or under, and why.">
 <meta property="og:image" content="https://propellerpicks.com/images/og-image.png">
 <meta property="og:image:width" content="3000">
 <meta property="og:image:height" content="1000">
@@ -44,7 +44,7 @@
 <meta name="twitter:site" content="@propellerpicks">
 <meta name="twitter:creator" content="@propellerpicks">
 <meta name="twitter:title" content="Free Player Prop Analyzer &amp; Research Tool | Propeller">
-<meta name="twitter:description" content="Free player prop research tool with no account needed. Search upcoming NFL props and current NBA, NHL, MLB, and soccer lines and see the AI's over or under lean and why.">
+<meta name="twitter:description" content="Free player prop research tool, no account needed. Search NFL, NBA, NHL, MLB and soccer lines and see which way the AI leans, over or under, and why.">
 <meta name="twitter:image" content="https://propellerpicks.com/images/og-image.png">
 
 <!-- Additional SEO -->
@@ -66,7 +66,7 @@
   "@type": "WebPage",
   "name": "Free Player Prop Analyzer & Research Tool",
   "url": "https://propellerpicks.com/analyzer/",
-  "description": "Free player prop research tool with no account needed. Search upcoming NFL props and current NBA, NHL, MLB, and soccer lines and see the AI's over or under lean and why.",
+  "description": "Free player prop research tool, no account needed. Search NFL, NBA, NHL, MLB and soccer lines and see which way the AI leans, over or under, and why.",
   "publisher": {
     "@type": "Organization",
     "name": "Propeller Picks",
@@ -1714,7 +1714,16 @@ body.pp-site-system .next-step-panel a { color: inherit !important; }
 body.pp-site-system .next-step-panel a span { color: #fb923c !important; }
 
 @media (max-width: 520px) {
-  .hero { padding-top: 112px; }
+  .hero { padding: 84px 0 16px; }
+  .hero .breadcrumb { margin-bottom: 10px; }
+  .hero .live-badge { margin-bottom: 14px; }
+  .hero h1 { margin-bottom: 12px; }
+  .hero-ai-credit { margin-bottom: 0; }
+  .sport-tabs-wrap { margin-bottom: 14px; }
+  .sport-tabs { flex-wrap: nowrap; gap: 2px; max-width: 100%; }
+  .sport-tabs .sport-tab { padding: 10px 11px; }
+  .sport-tabs .sport-tab svg { display: none; }
+  .search-wrap { margin-bottom: 14px; }
   .hero h1 {
     width: 100%;
     max-width: 100%;
@@ -2143,7 +2152,8 @@ footer {
     padding: 10px 14px;
   }
 }
-#searchCard{scroll-margin-top:96px}
+#searchCard{scroll-margin-top:84px}
+#analyzerOutput{overflow-anchor:none}
 </style>
 <link rel="stylesheet" href="/assets/css/legacy-seo-nav.css?v=20260624-nav3">
 <style id="player-search-guide-styles">
@@ -2173,7 +2183,7 @@ footer {
   <meta name="theme-color" content="#031a2c">
   <link rel="stylesheet" href="/assets/css/site-system.css?v=20260712">
   <link rel="stylesheet" href="/assets/css/navigation-pages.css?v=20260918">
-  <link rel="stylesheet" href="/assets/css/analyzer-desk.css?v=20261118a">
+  <link rel="stylesheet" href="/assets/css/analyzer-desk.css?v=20261226">
   <link rel="stylesheet" href="/assets/css/analyzer-desk-evidence.css?v=20261116b">
   <script src="/assets/js/signup-attribution.js?v=20261124" defer></script>
   <!-- PP_SITE_HEAD_END -->
@@ -2212,6 +2222,7 @@ footer {
 </nav>
 <!-- PP_SITE_NAV_END -->
 
+<main id="main">
 <!-- Hero -->
 <section class="hero">
   <div class="container">
@@ -2235,17 +2246,7 @@ footer {
         Search a player to explore their lines, an AI breakdown, and supporting evidence.
       </p>
       <p class="hero-ai-credit fade-in delay-2">AI breakdowns written from <strong>Propeller's own data</strong></p>
-      <p class="hero-subtitle hero-definition fade-in delay-2" style="font-size:15px;margin-top:10px">Propeller Picks is a free player prop analyzer with AI-assisted, plain-language research for DFS and pick'em players. Search a player's current lines and see which way the research leans and why. No account is needed, and Propeller Picks never places entries.</p>
 
-      <details class="hero-evidence fade-in delay-2" aria-label="Propeller Picks analyzer evidence and permanent URL">
-        <summary>Sources & methodology</summary><div class="hero-evidence-links">
-        <a href="/guides/how-ai-sports-betting-works/">How analysis works</a>
-        <a href="/data/methodology-version.json">Current methodology version</a>
-        <a href="/results/">Public results and limitations</a>
-        <a href="/research/">Public research library</a>
-        <a href="/research/prospective-record/">Forward publication record</a>
-        <a href="https://propellerpicks.com/analyzer/">Permanent analyzer URL</a>
-      </div></details>
 
     </div>
   </div>
@@ -2306,47 +2307,6 @@ footer {
     </div>
 
     <p id="searchScope" class="confidence-note" style="text-align:center;margin:0 0 12px" aria-live="polite"></p>
-    <p style="text-align:center;margin:0 0 24px"><a class="search-help-jump" href="#find-player">Help finding a player</a></p>
-    <p class="analyzer-sport-pages">Sport pages with matchup notes: <a href="/analyzer/nfl/">NFL prop analyzer</a> <a href="/analyzer/nba/">NBA prop analyzer</a></p>
-
-<!-- picks-snapshot:start -->
-<div id="picksSnapshot" data-slate-date="2026-12-26" data-captured-at="2026-12-26T16:50:46Z" data-row-count="6" data-keep-live="true" style="margin:0 0 28px;">
-<h2 style="font-size:clamp(20px,3vw,26px);margin:0 0 10px;color:var(--text-primary);">Top player prop research for Saturday, December 26, 2026</h2>
-<p style="font-size:14px;color:var(--text-secondary);margin:0 0 16px;"><strong>6 free research rows for Saturday, December 26, 2026</strong> (NFL, NBA). Snapshot captured December 26, 2026 at 11:50 AM ET. Search above to see any player&#x27;s current lines. Each row shows which way the research leans and a 50 to 100 confidence score, which is not a win probability. Lines move, so confirm the player, stat, and current line before you act.</p>
-<div style="overflow-x:auto;margin:0 0 20px;">
-<table style="width:100%;border-collapse:collapse;font-size:15px;">
-<caption style="text-align:left;font-weight:600;padding:0 0 8px;color:var(--text-primary);">NFL Week 16 player prop research, Saturday, December 26, 2026</caption>
-<thead><tr><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Player</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Game</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Stat</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Line</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Lean</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Confidence (50 to 100)</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Why</th></tr></thead>
-<tbody>
-<tr><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;"><a href="/analyzer/?sport=nfl&amp;q=Bryce%20Young" style="color:var(--accent);font-weight:600;text-decoration:none;">Bryce Young</a></td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">CAR vs PIT</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Player Rush Yds</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">3.5</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Less (Under)</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">65/100</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Leans this way on recent results, advanced player stats and how the opposing defense has played.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;"><a href="/analyzer/?sport=nfl&amp;q=Darnell%20Washington" style="color:var(--accent);font-weight:600;text-decoration:none;">Darnell Washington</a></td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">PIT vs CAR</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Receptions</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">1.5</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Less (Under)</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">65/100</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Leans this way on recent results, expected workload and injury news.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;"><a href="/analyzer/?sport=nfl&amp;q=Jaylen%20Warren" style="color:var(--accent);font-weight:600;text-decoration:none;">Jaylen Warren</a></td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">PIT vs CAR</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Player Rush Reception Yds</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">76.5</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Less (Under)</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">65/100</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Leans this way on recent results.</td></tr>
-</tbody>
-</table>
-</div>
-<div style="overflow-x:auto;margin:0 0 20px;">
-<table style="width:100%;border-collapse:collapse;font-size:15px;">
-<caption style="text-align:left;font-weight:600;padding:0 0 8px;color:var(--text-primary);">NBA player prop research, Saturday, December 26, 2026</caption>
-<thead><tr><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Player</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Stat</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Line</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Lean</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Confidence (50 to 100)</th></tr></thead>
-<tbody>
-<tr><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;"><a href="/analyzer/?sport=nba&amp;q=Brandon%20Ingram" style="color:var(--accent);font-weight:600;text-decoration:none;">Brandon Ingram</a></td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Points</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">19.5</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Less (Under)</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">64/100</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;"><a href="/analyzer/?sport=nba&amp;q=Derik%20Queen" style="color:var(--accent);font-weight:600;text-decoration:none;">Derik Queen</a></td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Points + Rebounds</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">16.5</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Less (Under)</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">63/100</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;"><a href="/analyzer/?sport=nba&amp;q=Donovan%20Clingan" style="color:var(--accent);font-weight:600;text-decoration:none;">Donovan Clingan</a></td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Rebounds</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">11.5</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Less (Under)</td><td style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">62/100</td></tr>
-</tbody>
-</table>
-</div>
-</div>
-<!-- picks-snapshot:end -->
-    <!-- Results Controls -->
-    <div class="results-controls fade-in delay-2" id="resultsControls" style="display:none;">
-      <div class="results-meta" id="resultsMeta" aria-live="polite"></div>
-      <div class="sort-controls" role="group" aria-label="Sort picks">
-        <span class="sort-label">Sort:</span>
-        <button class="sort-btn active" data-sort="confidence" aria-pressed="true">Confidence</button>
-        <button class="sort-btn" data-sort="player" aria-pressed="false">Player Name</button>
-        <button class="sort-btn" data-sort="stat" aria-pressed="false">Stat Type</button>
-      </div>
-    </div>
 
     <!-- Skeleton / Results -->
     <div id="analyzerOutput">
@@ -2396,8 +2356,63 @@ footer {
         <div id="researchChatMount"></div>
       </section>
 
+    <!-- Results Controls -->
+    <div class="results-controls fade-in delay-2" id="resultsControls" style="display:none;">
+      <div class="results-meta" id="resultsMeta" aria-live="polite"></div>
+      <div class="sort-controls" role="group" aria-label="Sort picks">
+        <span class="sort-label">Sort:</span>
+        <button class="sort-btn active" data-sort="confidence" aria-pressed="true">Confidence</button>
+        <button class="sort-btn" data-sort="player" aria-pressed="false">Player Name</button>
+        <button class="sort-btn" data-sort="stat" aria-pressed="false">Stat Type</button>
+      </div>
+    </div>
+
       <div class="results-grid" id="picksGrid" style="display:none;" aria-live="polite" aria-label="Player prop results"></div>
     </div>
+
+    <p style="text-align:center;margin:0 0 24px"><a class="search-help-jump" href="#find-player">Help finding a player</a></p>
+    <p class="analyzer-sport-pages">Sport pages with matchup notes: <a href="/analyzer/nfl/">NFL prop analyzer</a> <a href="/analyzer/nba/">NBA prop analyzer</a></p>
+
+    <!-- Daily research table: stays below the search answer -->
+<!-- picks-snapshot:start -->
+<div id="picksSnapshot" data-slate-date="2026-12-26" data-captured-at="2026-12-26T17:45:04Z" data-row-count="6" data-keep-live="true" style="margin:0 0 28px;">
+<h2 style="font-size:clamp(20px,3vw,26px);margin:0 0 10px;color:var(--text-primary);">Top player prop research for Saturday, December 26, 2026</h2>
+<p style="font-size:14px;color:var(--text-secondary);margin:0 0 16px;"><strong>6 free research rows for Saturday, December 26, 2026</strong> (NFL, NBA). Snapshot captured December 26, 2026 at 12:45 PM ET. Search above to see any player&#x27;s current lines. Each row shows which way the research leans and a 50 to 100 confidence score, which is not a win probability. Lines move, so confirm the player, stat, and current line before you act.</p>
+<style>@media (max-width:640px){.pp-snap,.pp-snap caption,.pp-snap tbody,.pp-snap tr{display:block;width:100%}.pp-snap thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.pp-snap tr{padding:10px 0;border-bottom:1px solid rgba(84,200,255,.28)}.pp-snap td{display:flex;gap:12px;justify-content:space-between;padding:3px 0!important;border:0!important;text-align:right!important}.pp-snap td:empty{display:none}.pp-snap td::before{content:attr(data-label);flex:none;max-width:45%;text-align:left;color:var(--text-tertiary);font-size:13px}.pp-snap td:first-child{font-size:17px}.pp-snap td:first-child::before{display:none}}</style>
+<div style="overflow-x:auto;margin:0 0 20px;">
+<table class="pp-snap" style="width:100%;border-collapse:collapse;font-size:15px;">
+<caption style="text-align:left;font-weight:600;padding:0 0 8px;color:var(--text-primary);">NFL Week 16 player prop research, Saturday, December 26, 2026</caption>
+<thead><tr><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Player</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Game</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Stat</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Line</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Lean</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Confidence (50 to 100)</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Why</th></tr></thead>
+<tbody>
+<tr><td data-label="Player" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;"><a href="/analyzer/?sport=nfl&amp;q=Bryce%20Young" style="color:var(--accent);font-weight:600;text-decoration:none;">Bryce Young</a></td><td data-label="Game" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">CAR vs PIT</td><td data-label="Stat" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Player Rush Yds</td><td data-label="Line" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">3.5</td><td data-label="Lean" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Less (Under)</td><td data-label="Confidence (50 to 100)" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">65/100</td><td data-label="Why" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Leans this way on recent results, advanced player stats and how the opposing defense has played.</td></tr>
+<tr><td data-label="Player" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;"><a href="/analyzer/?sport=nfl&amp;q=Darnell%20Washington" style="color:var(--accent);font-weight:600;text-decoration:none;">Darnell Washington</a></td><td data-label="Game" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">PIT vs CAR</td><td data-label="Stat" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Receptions</td><td data-label="Line" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">1.5</td><td data-label="Lean" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Less (Under)</td><td data-label="Confidence (50 to 100)" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">65/100</td><td data-label="Why" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Leans this way on recent results, expected workload and injury news.</td></tr>
+<tr><td data-label="Player" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;"><a href="/analyzer/?sport=nfl&amp;q=Jalen%20Coker" style="color:var(--accent);font-weight:600;text-decoration:none;">Jalen Coker</a></td><td data-label="Game" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">CAR vs PIT</td><td data-label="Stat" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Player Reception Yds</td><td data-label="Line" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">45.5</td><td data-label="Lean" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Less (Under)</td><td data-label="Confidence (50 to 100)" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">65/100</td><td data-label="Why" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Leans this way on recent results, injury news and how the opposing defense has played.</td></tr>
+</tbody>
+</table>
+</div>
+<div style="overflow-x:auto;margin:0 0 20px;">
+<table class="pp-snap" style="width:100%;border-collapse:collapse;font-size:15px;">
+<caption style="text-align:left;font-weight:600;padding:0 0 8px;color:var(--text-primary);">NBA player prop research, Saturday, December 26, 2026</caption>
+<thead><tr><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Player</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Stat</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Line</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Lean</th><th scope="col" style="padding:8px 12px;border-bottom:1px solid var(--glass-border-active, rgba(84,200,255,.4));text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;">Confidence (50 to 100)</th></tr></thead>
+<tbody>
+<tr><td data-label="Player" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;"><a href="/analyzer/?sport=nba&amp;q=Brandon%20Ingram" style="color:var(--accent);font-weight:600;text-decoration:none;">Brandon Ingram</a></td><td data-label="Stat" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Points</td><td data-label="Line" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">19.5</td><td data-label="Lean" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Less (Under)</td><td data-label="Confidence (50 to 100)" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">64/100</td></tr>
+<tr><td data-label="Player" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;"><a href="/analyzer/?sport=nba&amp;q=Derik%20Queen" style="color:var(--accent);font-weight:600;text-decoration:none;">Derik Queen</a></td><td data-label="Stat" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Points + Rebounds</td><td data-label="Line" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">16.5</td><td data-label="Lean" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Less (Under)</td><td data-label="Confidence (50 to 100)" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">63/100</td></tr>
+<tr><td data-label="Player" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;"><a href="/analyzer/?sport=nba&amp;q=Donovan%20Clingan" style="color:var(--accent);font-weight:600;text-decoration:none;">Donovan Clingan</a></td><td data-label="Stat" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Rebounds</td><td data-label="Line" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">11.5</td><td data-label="Lean" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">Less (Under)</td><td data-label="Confidence (50 to 100)" style="padding:10px 12px;border-bottom:1px solid var(--glass-border, rgba(84,200,255,.18));text-align:left;vertical-align:top;">62/100</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- picks-snapshot:end -->
+      <p class="hero-subtitle hero-definition" style="font-size:15px;margin-top:28px">Propeller Picks is a free player prop analyzer with AI-assisted, plain-language research for DFS and pick'em players. Search a player's current lines and see which way the research leans and why. No account is needed, and Propeller Picks never places entries.</p>
+      <details class="hero-evidence" aria-label="Propeller Picks analyzer evidence and permanent URL">
+        <summary>Sources & methodology</summary><div class="hero-evidence-links">
+        <a href="/guides/how-ai-sports-betting-works/">How analysis works</a>
+        <a href="/data/methodology-version.json">Current methodology version</a>
+        <a href="/results/">Public results and limitations</a>
+        <a href="/research/">Public research library</a>
+        <a href="/research/prospective-record/">Forward publication record</a>
+        <a href="https://propellerpicks.com/analyzer/">Permanent analyzer URL</a>
+      </div></details>
 
   </div>
 </section>
@@ -2777,6 +2792,7 @@ footer {
   </div>
 </section>
 <!-- popular-players:end -->
+</main>
 <!-- PP_SITE_FOOTER_START -->
 <footer class="pp-site-footer">
   <div class="pp-site-footer__inner">
@@ -3209,6 +3225,7 @@ function renderPicks(picks) {
       shownCount: openCount,
       lockedCount: sorted.length - openCount,
       topScore: Math.max(...sorted.map(calcConfidence)),
+      gameDate: sorted[0].game_date,
       surface: 'analyzer'
     };
     cards.splice(openCount, 0, window.ppAnalyzerSavePanel.html(panelOptions));
@@ -3480,6 +3497,7 @@ function researchLookup(immediate) {
   if (!api || !chat) return;
   if (!researchController) {
     researchController = api.createController({
+      preview: (sport, player) => api.feedLookup(sport, player, searchQuery ? filteredPicks : []),
       feedLookup: (sport, player) => api.feedLookup(sport, player, cache[sport] || (sport === activeSport ? allPicks : [])),
       claim: async (lookup, index, sport) => {
         const access = window.ppAnalyzerAccess;
@@ -3498,10 +3516,18 @@ function researchLookup(immediate) {
           document.getElementById('researchChat').hidden = false;
         },
         mount: (lookup, propIndex) => {
+          // Keep the line the visitor picked when stored research replaces the preview.
+          const picked = !Number.isInteger(propIndex) && researchChatHandle ? researchChatHandle.getSelectedProp() : null;
+          const keptIndex = picked ? (lookup.props || []).findIndex((p) => p.stat_type === picked.stat_type && Number(p.line) === Number(picked.line) && p.direction === picked.direction) : -1;
           researchHide();
           const mount = document.getElementById('researchChatMount');
           researchChatHandle = chat.mountResearchChat(mount, {
-            lookup, propIndex, sport: activeSport, surface: 'analyzer', fixture: !!api.fixtureMode(window.location),
+            lookup, propIndex: keptIndex >= 0 ? keptIndex : propIndex, sport: activeSport, surface: 'analyzer',
+            saveAction: (prop) => window.ppAnalyzerSavePanel?.quick({
+              sport: lookup.sport || activeSport, surface: 'analyzer',
+              players: [lookup.player && (lookup.player.player_name || lookup.player.name)],
+              gameDate: prop?.event_start ? new Date(prop.event_start).toLocaleDateString('en-CA', {timeZone: 'America/New_York'}) : ''
+            }) || '', fixture: !!api.fixtureMode(window.location),
             savedBrief: api.localPreviewBase(window.location) ? lookup.savedBrief : null,
             evidenceSources: api.localPreviewBase(window.location) ? lookup.evidenceSources : [],
             requestClaim: (lookup.sport || activeSport) === 'nfl' && !api.fixtureMode(window.location) && !api.localPreviewBase(window.location) ? async (selectedProp) => {
@@ -3554,6 +3580,17 @@ function researchLookup(immediate) {
   researchController.update({ sport: activeSport, picks: searchQuery ? filteredPicks : [], query: searchQuery, selection: researchSelection, immediate: !!immediate });
 }
 
+// On a phone the hero and keyboard can leave the answer off screen. Bring the
+// search box to the top so the answer directly under it is visible. Only moves
+// down to the box, so it never pulls back someone already reading results.
+function revealAnswerOnPhone(query) {
+  if (query.length < 3 || !window.matchMedia?.('(max-width: 767px)').matches) return;
+  const card = document.getElementById('searchCard');
+  if (card.getBoundingClientRect().top <= 120) return;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  card.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+}
+
 async function runPlayerSearch() {
   const q = document.getElementById('searchInput').value.toLowerCase().trim().slice(0, 80);
   const sport = activeSport;
@@ -3585,6 +3622,7 @@ async function runPlayerSearch() {
   }
   renderPicks(filteredPicks);
   researchLookup(researchImmediateOnce);
+  revealAnswerOnPhone(q);
   researchImmediateOnce = false;
 }
 const handleSearch = debounce(runPlayerSearch, 200);
@@ -3802,7 +3840,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 </script>
   <script src="/assets/js/analytics-events.js?v=20260817" defer></script>
-<script src="/assets/js/picks-snapshot.js?v=20261124"></script>
+<script src="/assets/js/picks-snapshot.js?v=20261124" defer></script>
   <script src="/assets/js/site-nav.js?v=20260712" defer></script>
 </body>
 </html>

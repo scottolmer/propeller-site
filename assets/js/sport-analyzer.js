@@ -124,10 +124,12 @@
       shownCount: open,
       lockedCount: matches.length - open,
       topScore: confidence(matches[0]),
+      gameDate: matches[0].game_date,
       surface: "analyzer_" + sport
     };
     if (window.ppAnalyzerSavePanel) {
       cards.splice(open, 0, window.ppAnalyzerSavePanel.html(panelOptions));
+      cards.unshift(window.ppAnalyzerSavePanel.quick(panelOptions));
       window.ppAnalyzerSavePanel.trackView(panelOptions);
     }
     meta.textContent = matches.length + " " + sportLabel + " " + (matches.length === 1 ? "line matches" : "lines match") + " “" + query.trim() + "”. The top " + open + " by confidence are open here.";

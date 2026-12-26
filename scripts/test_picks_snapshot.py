@@ -116,7 +116,16 @@ class PicksSnapshot(unittest.TestCase):
         once = snap.apply(page, block, '<div id="picksOutput"')
         self.assertEqual(snap.apply(once, block, '<div id="picksOutput"'), once)
         self.assertEqual(once.count("picks-snapshot.js"), 1)
+        self.assertIn('picks-snapshot.js?v=20261124" defer></script>', once)
         self.assertLess(once.index(snap.START), once.index('<div id="picksOutput"'))
+        undeferred = once.replace('20261124" defer>', '20261124">')
+        self.assertEqual(snap.apply(undeferred, block, '<div id="picksOutput"'), once)
+
+    def test_rows_stack_on_phones_with_a_label_per_value(self):
+        block = snap.render_block(snap.PAGES["picks/nba/index.html"], feeds(), DAY, CAPTURED)
+        self.assertIn("@media (max-width:640px)", block)
+        for label in ("Player", "Stat", "Line", "Lean"):
+            self.assertIn(f'<td data-label="{label}"', block)
 
     def test_prizepicks_hero_time_matches_its_snapshot(self):
         source = (ROOT / "picks/prizepicks/index.html").read_text()

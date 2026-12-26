@@ -43,6 +43,20 @@ test("names the single searched player and counts the locked lines", () => {
   assert.match(html, /Card required\. Cancel anytime before day 7 and you won't be charged\./);
 });
 
+test("offers a free, card-free save for one player and keeps the trial separate", () => {
+  const { api } = load();
+  const options = { sport: "nfl", sportLabel: "NFL", players: ["Ja'Marr Chase"], gameDate: "2026-12-27", shownCount: 5, lockedCount: 2, surface: "analyzer" };
+  const target = "/app/props?sport=nfl&player=Ja'Marr%20Chase&date=2026-12-27&conf=50";
+  for (const markup of [api.quick(options), api.html(options)]) {
+    const href = markup.match(/href="(https:\/\/app\.propellerpicks\.com\/signup\?returnTo=[^"]+)"/)[1];
+    assert.equal(new URL(href).searchParams.get("returnTo"), target);
+    assert.match(markup, /Save Ja'Marr Chase free/);
+    assert.match(markup, /no card needed/);
+  }
+  assert.match(api.html(options), /href="https:\/\/app\.propellerpicks\.com\/signup"[^>]*>Start the 7-day Pro trial/);
+  assert.equal(api.quick({ ...options, players: ["A", "B"] }), "");
+});
+
 test("falls back to the visitor's query and escapes it", () => {
   const { api } = load();
   const html = api.html({

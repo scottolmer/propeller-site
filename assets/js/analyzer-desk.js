@@ -293,6 +293,8 @@
         var access=window.ppAnalyzerAccess;
         if(result)result.insertAdjacentHTML('afterend','<div class="pp-desk-claim" aria-live="polite">'+(claimState && claimState!=='loading'?'<p>'+esc(access?access.message(claimState):'Complete analysis is unavailable.')+'</p>':'')+(claimState==='allowance_exhausted'||claimState==='session_unavailable'?'<a href="https://app.propellerpicks.com/login">Sign in</a> · <a href="https://app.propellerpicks.com/signup">Start your 7-day free trial</a>':'<button type="button" data-desk-claim'+(claimState==='loading'?' disabled':'')+'>'+(claimState==='loading'?'Opening analysis…':'Open complete analysis')+'</button>')+'</div>');
       }
+      var lean=m && typeof opts.saveAction==='function'?container.querySelector('.pp-desk-lean'):null;
+      if(lean)lean.insertAdjacentHTML('afterend',opts.saveAction(lookup.props[index]));
       opened.forEach(function(selector){var node=container.querySelector(selector);if(node)node.open=true;});
       var chart=container.querySelector('.pp-desk-chart-scroll');
       if(chart){

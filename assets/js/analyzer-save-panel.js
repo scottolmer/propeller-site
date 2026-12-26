@@ -38,6 +38,26 @@
     return "Keep this research in one place.";
   }
 
+  // The free account opens this player on the board, where any line can go on
+  // the Watchlist. A return path keeps this out of the card-required trial flow.
+  function saveHref(options, player) {
+    var path = "/app/props?sport=" + encodeURIComponent(String(options.sport || "").toLowerCase()) +
+      "&player=" + encodeURIComponent(player);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(String(options.gameDate || ""))) path += "&date=" + options.gameDate;
+    return "https://app.propellerpicks.com/signup?returnTo=" + encodeURIComponent(path + "&conf=50");
+  }
+
+  // One slim step for a single looked-up player, shown right beside the answer.
+  function quick(options) {
+    options = options || {};
+    var subject = subjectFor(options);
+    if (!subject.single) return "";
+    return '<div class="pp-save-quick">' +
+      '<a class="pp-save-quick__btn" href="' + esc(saveHref(options, subject.name)) + '" data-analytics-event="signup_click" data-cta-id="analyzer-quick-save" data-cta-surface="' + cleanSurface(options.surface) + '_quick_save" data-cta-destination="signup">Save ' + esc(subject.name) + ' free</a>' +
+      '<span class="pp-save-quick__note">Free account, no card needed. Add any line to your Watchlist.</span>' +
+    '</div>';
+  }
+
   function html(options) {
     options = options || {};
     var subject = subjectFor(options);
@@ -56,11 +76,14 @@
           '<h3 class="pp-save-panel__heading" id="ppSavePanelHeading">' + headline(options, subject) + '</h3>' +
           '<p class="pp-save-panel__body">See every line scored for this search and the reasons behind each lean, on the web or in the iPhone and Android apps.</p>' +
           '<div class="pp-save-panel__actions">' +
-            '<a class="pp-save-panel__primary" href="https://app.propellerpicks.com/signup" data-analytics-event="signup_click" data-cta-id="analyzer-save-panel-signup" data-cta-surface="' + surface + '_save_panel" data-cta-destination="signup">Save this research</a>' +
+            (subject.single
+              ? '<a class="pp-save-panel__primary" href="' + esc(saveHref(options, subject.name)) + '" data-analytics-event="signup_click" data-cta-id="analyzer-save-panel-free" data-cta-surface="' + surface + '_save_panel" data-cta-destination="signup">Save ' + esc(subject.name) + ' free</a>'
+              : '') +
+            '<a class="' + (subject.single ? 'pp-save-panel__store' : 'pp-save-panel__primary') + '" href="https://app.propellerpicks.com/signup" data-analytics-event="signup_click" data-cta-id="analyzer-save-panel-signup" data-cta-surface="' + surface + '_save_panel" data-cta-destination="signup">' + (subject.single ? 'Start the 7-day Pro trial' : 'Save this research') + '</a>' +
             '<a class="pp-save-panel__store" href="' + appStoreUrl + '" rel="noopener" data-cta-id="analyzer-save-panel-ios" data-cta-surface="' + surface + '_save_panel">iPhone app</a>' +
             '<a class="pp-save-panel__store" href="' + playStoreUrl + '" rel="noopener" data-cta-id="analyzer-save-panel-android" data-cta-surface="' + surface + '_save_panel">Android app</a>' +
           '</div>' +
-          '<p class="pp-save-panel__terms">Card required. Cancel anytime before day 7 and you won\'t be charged.</p>' +
+          '<p class="pp-save-panel__terms">' + (subject.single ? 'Saving is free with an account, no card needed. Pro trial: 7 days free, then $15/mo. ' : '') + 'Card required. Cancel anytime before day 7 and you won\'t be charged.</p>' +
         '</div>' +
         '<div class="pp-save-panel__ticket" aria-label="Summary of this search">' +
           '<p class="pp-save-panel__ticket-title">' + ticketTitle + (sportLabel ? ' <span>' + sportLabel + '</span>' : '') + '</p>' +
@@ -121,5 +144,5 @@
     return sent;
   }
 
-  window.ppAnalyzerSavePanel = { html: html, trackView: trackView };
+  window.ppAnalyzerSavePanel = { html: html, quick: quick, trackView: trackView };
 })(window);
