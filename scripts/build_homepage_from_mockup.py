@@ -195,7 +195,7 @@ def head() -> str:
   </script>
   <link rel="preload" href="/assets/fonts/familjen-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/images/mobile-props-board-phone.jpg" as="image" type="image/jpeg" fetchpriority="high">
+  <link rel="preload" href="/images/home-board-phone-1028.webp" as="image" type="image/webp" imagesrcset="/images/home-board-phone-640.webp 640w, /images/home-board-phone-1028.webp 1028w" imagesizes="(max-width: 600px) 300px, 356px" fetchpriority="high">
   <link rel="stylesheet" href="/assets/css/home-lookup.css?v={CSS_VERSION}">
 </head>"""
 

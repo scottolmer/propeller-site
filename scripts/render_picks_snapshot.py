@@ -43,7 +43,7 @@ ET = ZoneInfo("America/New_York")
 START = "<!-- picks-snapshot:start -->"
 END = "<!-- picks-snapshot:end -->"
 BLOCK_RE = re.compile(re.escape(START) + r".*?" + re.escape(END) + r"\n?", re.S)
-SCRIPT_TAG = '<script src="/assets/js/picks-snapshot.js?v=20261124"></script>'
+SCRIPT_TAG = '<script src="/assets/js/picks-snapshot.js?v=20261124" defer></script>'
 ROW_LIMIT = 5
 # Ask the feed for more rows than we show, so one row per player can still fill the table.
 FETCH_LIMIT = 25
@@ -78,7 +78,7 @@ PAGES = {
     # block stays visible beside live search (keep_live) and is hidden only
     # when its slate date is not today.
     "analyzer/index.html": {
-        "feeds": ["nfl", "nba", "nhl", "mlb"], "anchor": "<!-- Results Controls -->",
+        "feeds": ["nfl", "nba", "nhl", "mlb"], "anchor": "<!-- Daily research table",
         "words": ("More", "Less"), "platform": None,
         "per_sport": 3, "keep_live": True,
         "heading": "Top player prop research for {date}",
@@ -256,6 +256,20 @@ HEAD = ('style="padding:8px 12px;border-bottom:1px solid var(--glass-border-acti
         'font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-tertiary);font-weight:600;"')
 
 
+# Phones: each row becomes a small stacked card, so nothing is cut off sideways.
+# The !important flags beat the inline cell styles used at wider sizes.
+STACK_STYLE = (
+    '<style>@media (max-width:640px){'
+    '.pp-snap,.pp-snap caption,.pp-snap tbody,.pp-snap tr{display:block;width:100%}'
+    '.pp-snap thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}'
+    '.pp-snap tr{padding:10px 0;border-bottom:1px solid rgba(84,200,255,.28)}'
+    '.pp-snap td{display:flex;gap:12px;justify-content:space-between;padding:3px 0!important;border:0!important;text-align:right!important}'
+    '.pp-snap td:empty{display:none}'
+    '.pp-snap td::before{content:attr(data-label);flex:none;max-width:45%;text-align:left;color:var(--text-tertiary);font-size:13px}'
+    '.pp-snap td:first-child{font-size:17px}.pp-snap td:first-child::before{display:none}'
+    '}</style>')
+
+
 def page_rows(config: dict, feed: dict) -> list:
     """The rows one page shows from a shared feed (per_sport caps it below ROW_LIMIT)."""
     return feed["rows"][: config.get("per_sport", ROW_LIMIT)]
@@ -272,7 +286,7 @@ def table(sport: str, feed: dict, words, long_date: str, rows=None) -> str:
         head.append("Why")
     lines = [
         '<div style="overflow-x:auto;margin:0 0 20px;">',
-        '<table style="width:100%;border-collapse:collapse;font-size:15px;">',
+        '<table class="pp-snap" style="width:100%;border-collapse:collapse;font-size:15px;">',
         f'<caption style="text-align:left;font-weight:600;padding:0 0 8px;color:var(--text-primary);">'
         f'{esc(scope)} player prop research, {esc(long_date)}</caption>',
         "<thead><tr>" + "".join(f"<th scope=\"col\" {HEAD}>{esc(h)}</th>" for h in head) + "</tr></thead>",
@@ -292,7 +306,8 @@ def table(sport: str, feed: dict, words, long_date: str, rows=None) -> str:
         cells += [esc(stat_label(row["stat_type"])), esc(f"{line:g}"), esc(lean), f"{confidence(row)}/100"]
         if is_nfl:
             cells.append(esc(nfl_reasons(row)))
-        lines.append("<tr>" + "".join(f"<td {CELL}>{cell}</td>" for cell in cells) + "</tr>")
+        lines.append("<tr>" + "".join(f'<td data-label="{esc(label_)}" {CELL}>{cell}</td>'
+                                      for label_, cell in zip(head, cells)) + "</tr>")
     lines += ["</tbody>", "</table>", "</div>"]
     return "\n".join(lines)
 
@@ -359,6 +374,7 @@ def render_block(config: dict, feeds: dict, slate_date: str, captured: datetime.
             f'({esc(sports)}). Snapshot captured {esc(captured_label_text)}. {esc(refresh)} '
             f'Each row shows which way the research leans and a 50 to 100 confidence score, which is not a win probability. '
             f'{esc(check)}</p>')
+        parts.append(STACK_STYLE)
         for sport in with_rows:
             parts.append(table(sport, feeds[sport], config["words"], long_date, page_rows(config, feeds[sport])))
     else:
@@ -482,7 +498,7 @@ def apply(page: str, block: str, anchor: str) -> str:
         line_start = page.rfind("\n", 0, index) + 1
         page = page[:line_start] + block + page[line_start:]
     if SCRIPT_TAG not in page:
-        page = re.sub(r'<script src="/assets/js/picks-snapshot\.js[^"]*"></script>\n?', "", page)
+        page = re.sub(r'<script src="/assets/js/picks-snapshot\.js[^"]*"(?: defer)?></script>\n?', "", page)
         # apply_site_shell.py keeps site-nav.js as the last script before </body>.
         nav = re.search(r'[ \t]*<script src="/assets/js/site-nav\.js[^>]*></script>\n(?=</body>)', page)
         at = nav.start() if nav else page.find("</body>")

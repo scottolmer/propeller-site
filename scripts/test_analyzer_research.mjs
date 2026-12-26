@@ -118,8 +118,8 @@ test("no current prop shows next slate", async () => {
 });
 
 test("analyzer page wires research assets and mount point", () => {
-  assert.match(html, /analyzer-research\.js\?v=20261118a/);
-  assert.match(html, /research-chat\.js\?v=20261122/);
+  assert.match(html, /analyzer-research\.js\?v=20261226/);
+  assert.match(html, /research-chat\.min\.js\?v=20261226/);
   assert.match(html, /research-chat\.css\?v=20261027/);
   assert.ok(html.indexOf('id="researchChat"') < html.indexOf('id="picksGrid"'));
   assert.match(html, /<section id="researchChat" hidden>/);
@@ -178,4 +178,28 @@ test('only an explicit exact selection claims, and stale claims cannot mount', a
   ctl.update({sport:'nfl',picks:[],query:''});
   pending[0]({...data,claim_id:'a'.repeat(64)});await tick();
   assert.equal(mounted.length,1);
+});
+
+test("a preview answers at once, then research replaces it and a failure keeps it", async () => {
+  const api = load();
+  const run = async (fetchImpl) => {
+    const mounted = [];
+    let hidden = 0;
+    const ctl = api.createController({
+      fetch: fetchImpl, delay: 0,
+      preview: (sport, player) => api.feedLookup(sport, player, [brissett({ final_direction: "OVER", confidence: 60 })]),
+      ui: { hide: () => { hidden += 1; }, mount: (lookup) => mounted.push(lookup), message: () => {} },
+    });
+    ctl.update({ sport: "nfl", picks: [brissett()], query: "brissett" });
+    assert.equal(mounted.length, 1);
+    assert.equal(mounted[0].source, "public-picks-feed");
+    await tick();
+    return { mounted, hidden };
+  };
+  const ok = await run(async () => ({ ok: true, json: async () => ({ status: "ok", source: "research", player: { name: "Jacoby Brissett" }, props: [] }) }));
+  assert.equal(ok.mounted.length, 2);
+  assert.equal(ok.mounted[1].source, "research");
+  const failed = await run(async () => { throw new Error("slow"); });
+  assert.equal(failed.mounted.length, 1);
+  assert.equal(failed.hidden, 1);
 });

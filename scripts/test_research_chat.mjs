@@ -513,3 +513,17 @@ test("showcase fixture hook: ignored on production, honored on localhost, down h
   assert.equal(n, 0);
   assert.equal(section.hidden, true);
 });
+
+test("the minified file that pages load matches the readable source", () => {
+  const minified = readFileSync(new URL("../assets/js/research-chat.min.js", import.meta.url), "utf8");
+  const window = {};
+  vm.runInNewContext(minified, { window, Number, String, Array, Math, Object, JSON, RegExp, Error });
+  assert.deepEqual(Object.keys(window.ppResearchChat), Object.keys(api));
+  for (const research of [full(), summary()]) {
+    assert.equal(
+      JSON.stringify(window.ppResearchChat.buildConversations(research)),
+      JSON.stringify(api.buildConversations(research)),
+    );
+  }
+  assert.ok(minified.length < source.length * 0.7);
+});
