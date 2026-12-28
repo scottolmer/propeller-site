@@ -5,11 +5,44 @@ import copy
 import datetime as dt
 import pathlib
 import sys
+import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import update_prospective_record as ledger
+import refresh_performance_snapshot as snapshots
 import refresh_player_cards as cards
+
+
+class LlmsSnapshotTests(unittest.TestCase):
+    """The daily refresh must keep updating the figures AI assistants quote."""
+
+    SNAPSHOT = {
+        "generated_at": "2026-12-28T12:00:00Z",
+        "historical_database": {"total": 9876543},
+        "deduplicated_public_ledger": {"total": 1234567, "raw_to_ledger_ratio": 8.0},
+    }
+
+    def refresh(self, source):
+        with tempfile.TemporaryDirectory() as folder:
+            path = pathlib.Path(folder) / "llms.txt"
+            path.write_text(source, encoding="utf-8")
+            with mock.patch.object(snapshots, "ROOT", pathlib.Path(folder)):
+                snapshots.update_llms(self.SNAPSHOT)
+            return path.read_text(encoding="utf-8")
+
+    def test_refresh_updates_the_published_file(self):
+        source = (snapshots.ROOT / "llms.txt").read_text(encoding="utf-8")
+        updated = self.refresh(source)
+        self.assertIn("9,876,543 raw graded analysis rows", updated)
+        self.assertIn("1,234,567 prop-result entries", updated)
+        self.assertEqual(updated.count("## Current Historical Data Snapshot"), 1)
+        self.assertEqual(updated.count("## Safe Public Data Feeds"), 1)
+
+    def test_a_missing_section_fails_loudly(self):
+        with self.assertRaises(RuntimeError):
+            self.refresh("# Propeller Picks\n")
 
 
 class ProspectiveLedgerTests(unittest.TestCase):
