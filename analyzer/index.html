@@ -3304,6 +3304,16 @@ function isValidCurrentProp(prop) {
     && ['OVER', 'UNDER'].includes(String(prop.final_direction || '').toUpperCase());
 }
 
+// "rj barrett", "R.J. Barrett", "jamarr" and "jokic" all find the stored spelling.
+function nameKey(value) {
+  return String(value || '').normalize('NFD').replace(/[\u0300-\u036f.'\u2018\u2019]/g, '')
+    .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+}
+function nameMatches(name, query) {
+  const wanted = nameKey(query);
+  return wanted !== '' && nameKey(name).includes(wanted);
+}
+
 async function fetchSportFeed(sport, player = '') {
   const params = new URLSearchParams({ limit: sport === 'nfl' ? '200' : '100' });
   if (sport === 'nfl') {
@@ -3425,7 +3435,7 @@ async function loadSport(sport) {
     updateSearchScope();
     if (sport === 'nfl' && searchQuery && loadSearchVersion !== searchInteractionVersion) return;
     activeGeneratedAt = generatedAtBySport[sport];
-    filteredPicks = searchQuery ? allPicks.filter(p => p.player_name.toLowerCase().includes(searchQuery)) : allPicks;
+    filteredPicks = searchQuery ? allPicks.filter(p => nameMatches(p.player_name, searchQuery)) : allPicks;
   } catch (err) {
     console.warn('Fetch error:', err);
     delete cache[sport];
@@ -3626,7 +3636,7 @@ async function runPlayerSearch() {
     }
     hideSkeleton();
   } else {
-    filteredPicks = q ? allPicks.filter(p => (p.player_name || '').toLowerCase().includes(q)) : allPicks;
+    filteredPicks = q ? allPicks.filter(p => nameMatches(p.player_name, q)) : allPicks;
     hideSkeleton();
   }
   renderPicks(filteredPicks);

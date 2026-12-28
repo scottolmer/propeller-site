@@ -86,3 +86,13 @@ test('an empty or failed follow-up search clears previous matching metadata',asy
   assert.match(node('picksGrid').innerHTML,/Search unavailable/);
   assert.equal(node('resultsMeta').textContent,'');
 });
+test('player search ignores dots, apostrophes, hyphens and accents',async()=>{
+  const names=['R.J. Barrett',"Ja'Kobe Walter",'Collin Murray-Boyles','Nikola Jokić'];
+  const {api}=harness(async()=>({ok:true,json:async()=>payload(names.map(player_name=>({...future,player_name})))}));
+  api.stubUI();await api.loadSport('nba');
+  for(const [typed,found] of [['RJ Barrett',names[0]],['r.j. barrett',names[0]],['jakobe',names[1]],['Ja’Kobe',names[1]],['murray boyles',names[2]],['jokic',names[3]]]){
+    api.input(typed);await api.runPlayerSearch();
+    assert.deepEqual([...api.state().picks].map(p=>p.player_name),[found],typed);
+  }
+  api.input('...');await api.runPlayerSearch();assert.equal(api.state().picks.length,0);
+});
