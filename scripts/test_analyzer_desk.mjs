@@ -162,3 +162,15 @@ test('summary-only records still offer the complete-analysis claim inside the ch
   api.mountResearchChat(c,{lookup:data,...options,requestClaim:async()=>({status:'unavailable'})});
   assert.match(nodes.claim||'',/Open complete analysis/);
 });
+
+test('details the feed does not have are left out instead of shown as unknown',()=>{
+  const api=load(),data=boundFixture();
+  data.props.forEach(p=>{p.platform='unknown';p.period='unknown';p.variant='unknown';});
+  const html=api.render(api.buildModel(data,0,options),0,'all','all','');
+  assert.doesNotMatch(html,/unknown/i);
+  assert.doesNotMatch(html,/App \/ period|Lines on 1 app/);
+  Object.assign(data.props[0],{platform:'PrizePicks',period:'full_game',variant:'standard'});
+  const named=api.render(api.buildModel(data,0,options),0,'all','all','');
+  assert.match(named,/App: PrizePicks\. Period: full_game\. Line type: standard\./);
+  assert.match(named,/<dt>App \/ period<\/dt><dd>PrizePicks \/ full_game<\/dd>/);
+});

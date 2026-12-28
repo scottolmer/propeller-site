@@ -418,14 +418,16 @@ These historical records include repeated analysis snapshots and legacy retrospe
 """
     path = ROOT / "llms.txt"
     source = path.read_text(encoding="utf-8")
-    source = re.sub(
-        r"## Current Public Record Snapshot\n.*?(?=\n## Safe Public Data Feeds)",
+    source, replaced = re.subn(
+        r"## Current Historical Data Snapshot\n.*?(?=\n## Safe Public Data Feeds)",
         block.rstrip() + "\n",
         source,
         count=1,
         flags=re.DOTALL,
     )
-    source = source.replace("Last verified: 2026-07-07", f"Last verified: {snapshot['generated_at'][:10]}")
+    if replaced != 1:
+        # A renamed heading once froze these figures for months without an error.
+        raise RuntimeError("llms.txt snapshot section not found; figures were not refreshed")
     path.write_text(source, encoding="utf-8")
 
 
