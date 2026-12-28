@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T11:23:11Z",
+  "generated_at": "2026-12-28T15:22:48Z",
   "latest_sample_game_date": "2026-12-27",
   "canonical_report": "https://propellerpicks.com/results/",
   "historical_database": {
     "unit": "raw graded analysis rows",
-    "total": 4683325,
-    "wins": 2970307,
-    "losses": 1710389,
+    "total": 4687351,
+    "wins": 2972872,
+    "losses": 1711850,
     "pushes": 2629,
     "historical_outcome_rate": 63.5,
     "rate_formula": "wins / (wins + losses); pushes excluded",
@@ -15,9 +15,9 @@
   },
   "deduplicated_public_ledger": {
     "unit": "prop-result entries after the current public API collapse rules",
-    "total": 615833,
-    "wins": 398496,
-    "losses": 217103,
+    "total": 616833,
+    "wins": 399184,
+    "losses": 217415,
     "pushes": 234,
     "historical_outcome_rate": 64.7,
     "rate_formula": "wins / (wins + losses); pushes excluded",
@@ -41,7 +41,7 @@
       "MLS"
     ],
     "top_raw_bucket": "MLB",
-    "top_raw_bucket_share": 69.4
+    "top_raw_bucket_share": 69.3
   },
   "raw_sport_buckets": [
     {
@@ -57,11 +57,11 @@
     {
       "key": "nba",
       "label": "NBA",
-      "total": 128670,
-      "wins": 70618,
-      "losses": 58052,
+      "total": 131322,
+      "wins": 72010,
+      "losses": 59312,
       "pushes": 0,
-      "win_rate": 54.9,
+      "win_rate": 54.8,
       "published": true
     },
     {
@@ -87,9 +87,9 @@
     {
       "key": "epl",
       "label": "EPL",
-      "total": 46515,
-      "wins": 40211,
-      "losses": 6304,
+      "total": 47889,
+      "wins": 41384,
+      "losses": 6505,
       "pushes": 0,
       "win_rate": 86.4,
       "published": true
@@ -141,9 +141,9 @@
       "min": 65,
       "max": 74,
       "all": {
-        "total": 1055778,
+        "total": 1055780,
         "wins": 811460,
-        "losses": 244111,
+        "losses": 244113,
         "pushes": 207,
         "win_rate": 76.9
       },
@@ -155,9 +155,9 @@
         "win_rate": 58.6
       },
       "under": {
-        "total": 1014585,
+        "total": 1014587,
         "wins": 787346,
-        "losses": 227058,
+        "losses": 227060,
         "pushes": 181,
         "win_rate": 77.6
       }
@@ -169,23 +169,23 @@
       "min": 55,
       "max": 64,
       "all": {
-        "total": 2134351,
-        "wins": 1291207,
-        "losses": 841768,
+        "total": 2137937,
+        "wins": 1293452,
+        "losses": 843109,
         "pushes": 1376,
         "win_rate": 60.5
       },
       "over": {
-        "total": 539919,
-        "wins": 291790,
-        "losses": 247617,
+        "total": 540091,
+        "wins": 291862,
+        "losses": 247717,
         "pushes": 512,
         "win_rate": 54.1
       },
       "under": {
-        "total": 1594432,
-        "wins": 999417,
-        "losses": 594151,
+        "total": 1597846,
+        "wins": 1001590,
+        "losses": 595392,
         "pushes": 864,
         "win_rate": 62.7
       }
@@ -197,25 +197,25 @@
       "min": null,
       "max": 54,
       "all": {
-        "total": 1260314,
-        "wins": 660296,
-        "losses": 598982,
+        "total": 1260752,
+        "wins": 660616,
+        "losses": 599100,
         "pushes": 1036,
         "win_rate": 52.4
       },
       "over": {
-        "total": 573961,
-        "wins": 280024,
-        "losses": 293355,
+        "total": 574071,
+        "wins": 280049,
+        "losses": 293440,
         "pushes": 582,
         "win_rate": 48.8
       },
       "under": {
-        "total": 686353,
-        "wins": 380272,
-        "losses": 305627,
+        "total": 686681,
+        "wins": 380567,
+        "losses": 305660,
         "pushes": 454,
-        "win_rate": 55.4
+        "win_rate": 55.5
       }
     }
   ],
