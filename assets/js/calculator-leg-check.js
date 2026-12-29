@@ -65,6 +65,19 @@
     });
   }
 
+  // On phones the payout opens at the bottom of the screen. After a tap on
+  // Calculate, bring the payout and its research card into view together.
+  function showResult(event) {
+    if (!event.target.closest || !event.target.closest(".calc-btn")) return;
+    if (!window.matchMedia("(max-width: 600px)").matches) return;
+    var results = document.getElementById("results");
+    var card = results && results.querySelector(".pp-board-cta");
+    if (!card || !results.classList.contains("show")) return;
+    var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    results.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
+  }
+
   Array.prototype.forEach.call(document.querySelectorAll("form.pp-leg-check"), init);
+  if (document.addEventListener) document.addEventListener("click", showResult);
   window.ppCalculatorLegCheck = { destination: destination, headingFor: headingFor };
 })(window, document);

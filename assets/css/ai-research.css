@@ -255,7 +255,7 @@ body.pp-ai-sports-betting .asb-cta__policy { color: var(--pp-ink); font: 600 13p
 @media (prefers-reduced-motion: no-preference) {
   body.pp-ai-sports-betting .asb-hero__copy, body.pp-ai-sports-betting .asb-board { animation: asb-rise .6s both cubic-bezier(.2,.8,.2,1); }
   body.pp-ai-sports-betting .asb-board { animation-delay: .12s; }
-  @keyframes asb-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes asb-rise { from { transform: translateY(18px); } to { transform: translateY(0); } }
 }
 @media (max-width: 940px) {
   body.pp-ai-sports-betting .asb-hero__grid, body.pp-ai-sports-betting .asb-answer__grid, body.pp-ai-sports-betting .asb-evidence__grid, body.pp-ai-sports-betting .asb-faq__grid { grid-template-columns: 1fr; }

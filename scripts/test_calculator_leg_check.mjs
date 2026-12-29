@@ -101,3 +101,47 @@ test("calculator readers who skip Calculate still get a tracked analyzer route",
     assert.match(chart, new RegExp(`class="pp-chart-next-step"[^\\n]*href="/analyzer/" data-cta-id="calculator-${name}-chart-analyzer"[^\\n]*>free player prop analyzer</a>`), name);
   }
 });
+
+test("the research card sits directly under the payout tiles with the right links", () => {
+  const board = { prizepicks: "/picks/prizepicks/", underdog: "/analyzer/", pick6: "/picks/pick6/" };
+  for (const { name, html } of calculators) {
+    const card = html.match(/id="resultGrid"><\/div>\s*<aside class="pp-board-cta"[\s\S]*?<\/aside>/)?.[0];
+    assert.ok(card, `${name}: card must follow the payout tiles`);
+    assert.match(card, new RegExp(`class="pp-board-cta__primary" href="${board[name]}"`), name);
+    assert.match(card, /class="pp-board-cta__secondary" href="\/tools\/check-my-slip\/"/, name);
+  }
+});
+
+test("calculator headings never skip a level", () => {
+  for (const { name, html } of calculators) {
+    let previous = 0;
+    for (const [, level] of html.matchAll(/<h([1-6])[\s>]/g)) {
+      assert.ok(Number(level) <= previous + 1, `${name}: h${previous} to h${level}`);
+      previous = Number(level);
+    }
+  }
+});
+
+test("tapping Calculate on a phone brings the payout and research card into view", () => {
+  function tap({ phone, selector = ".calc-btn" }) {
+    let click;
+    const scrolled = [];
+    const results = {
+      classList: { contains: () => true },
+      querySelector: () => ({}),
+      scrollIntoView: (options) => scrolled.push(options),
+    };
+    const document = {
+      getElementById: () => results,
+      querySelectorAll: () => [],
+      addEventListener: (_type, fn) => { click = fn; },
+    };
+    const window = { matchMedia: (query) => ({ matches: query.includes("max-width") && phone }) };
+    vm.runInNewContext(source, { window, document, URLSearchParams, Array, Math, Number, String });
+    click({ target: { closest: (wanted) => (wanted === selector ? {} : null) } });
+    return scrolled.length;
+  }
+  assert.equal(tap({ phone: true }), 1);
+  assert.equal(tap({ phone: false }), 0);
+  assert.equal(tap({ phone: true, selector: ".pill" }), 0);
+});
