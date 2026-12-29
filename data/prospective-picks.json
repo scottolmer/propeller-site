@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T15:28:14Z",
+  "generated_at": "2026-12-29T16:04:06Z",
   "publication_definition": "First observed in the Propeller public picks preview. Event-start ordering and outcome timing are not verified because the public preview does not expose event start time.",
   "before_event_start_verified": false,
   "records": [
@@ -614770,6 +614770,23 @@
       "direction": "UNDER",
       "model_score": 38.2,
       "confidence": 62,
+      "status": "open",
+      "settled_at": null,
+      "actual_value": null,
+      "result_id": null
+    },
+    {
+      "publication_id": "pub_78da6424915ca28e6da5",
+      "published_at": "2026-12-29T16:04:06Z",
+      "captured_at": "2026-12-29T16:04:06Z",
+      "sport": "soccer",
+      "game_date": "2026-12-29",
+      "player_name": "Christos Mouzakitis",
+      "stat_type": "shots_on_target",
+      "line": 0.5,
+      "direction": "UNDER",
+      "model_score": 38.9,
+      "confidence": 61,
       "status": "open",
       "settled_at": null,
       "actual_value": null,
