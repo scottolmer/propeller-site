@@ -1,7 +1,7 @@
 {
   "entries": {
     "https://propellerpicks.com/": {
-      "fingerprint": "38156d6b977719a564dcb25c68ee17f9b6ef14d97c63889a9ccce4d9a40b2591",
+      "fingerprint": "a61adb9febced425599c50662961fb909ddf69d6195db208958941568d8c6b89",
       "lastmod": "2026-12-28",
       "source": "index.html"
     },
@@ -16,24 +16,29 @@
       "source": "ai-sports-betting/index.html"
     },
     "https://propellerpicks.com/analyzer/": {
-      "fingerprint": "1f959c17226cef8b940a37fba8d2b21821e8a7acd19491fd056c6713973caa78",
+      "fingerprint": "e7f8629f79396d1e99d28abf2c7bcc352762e3eac779bbdbee92b4263362af3d",
       "lastmod": "2026-12-28",
       "source": "analyzer/index.html"
     },
     "https://propellerpicks.com/analyzer/nba/": {
-      "fingerprint": "dc03b4719457496ebc0836b88b8e43a0a36339af5321c2a891018d124cea1c63",
+      "fingerprint": "d69b907b58043d99b229dd129781a84e24d53f463470835b28ad0a963b565491",
       "lastmod": "2026-12-28",
       "source": "analyzer/nba/index.html"
     },
     "https://propellerpicks.com/analyzer/nfl/": {
-      "fingerprint": "f67e8efbc6b5eb5b383e9277b8e7e8c9182e824bf1a091cafe591f58d8092007",
+      "fingerprint": "bf006b21ccedb5c90fbe9ea940fbacf6e5ad315545ebc4e0fc6952701ef9b0fd",
       "lastmod": "2026-12-28",
       "source": "analyzer/nfl/index.html"
     },
     "https://propellerpicks.com/analyzer/nfl/isaac-teslaa/": {
-      "fingerprint": "393759b5e6d04c0e9513c6e2034a96616dc8e00dd0d275be29a623ef127186f1",
+      "fingerprint": "5dbe63e8a0b6eb2b58f639a2985efdaf7bf2965d03d751aeed78fca962c5230c",
       "lastmod": "2026-12-28",
       "source": "analyzer/nfl/isaac-teslaa/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nfl/sione-vaki/": {
+      "fingerprint": "39424bdb0adff45bb8db43d0eaaed7d3d331a65c483bb5d08fa538cb165c6972",
+      "lastmod": "2026-12-28",
+      "source": "analyzer/nfl/sione-vaki/index.html"
     },
     "https://propellerpicks.com/blog/": {
       "fingerprint": "e3578827ea49191664004c238779f4f2ba052dfd5821c9c4cffb62b819d773d0",
@@ -226,8 +231,8 @@
       "source": "guides/underdog-streaks-champions-payouts/index.html"
     },
     "https://propellerpicks.com/guides/what-does-pra-mean/": {
-      "fingerprint": "68acb3811ccbf51c1c4f958c8fa31b04f0a198f139c81dd4b197ac4fa9f748c5",
-      "lastmod": "2026-12-25",
+      "fingerprint": "ace159fb65354fb58bffa574913e864fb4b06e6f56bf990de39e6bca8e6ef954",
+      "lastmod": "2026-12-28",
       "source": "guides/what-does-pra-mean/index.html"
     },
     "https://propellerpicks.com/guides/what-is-a-double-double/": {
@@ -351,12 +356,12 @@
       "source": "picks/mlb/index.html"
     },
     "https://propellerpicks.com/picks/nba/": {
-      "fingerprint": "c16fbad9789fcc33389f33b6a1f8d4cbddbebe7c3804ea07b203fea0f82cdd84",
+      "fingerprint": "80dafccd7c62971cb9c6b6ee176c6b4be11197068aa5e8366129b3047c254a46",
       "lastmod": "2026-12-28",
       "source": "picks/nba/index.html"
     },
     "https://propellerpicks.com/picks/nfl/": {
-      "fingerprint": "fa7f1badd53fbd96c021a4d9731b40df47c785ef42fa575a63de9be4b9d9390a",
+      "fingerprint": "b821c53a08f75fcb3b9f70ecc645a83280dbfc7bc59ddf1d66fa73702df50424",
       "lastmod": "2026-12-28",
       "source": "picks/nfl/index.html"
     },
@@ -366,12 +371,12 @@
       "source": "picks/nhl/index.html"
     },
     "https://propellerpicks.com/picks/pick6/": {
-      "fingerprint": "001c2685c8b055b2b9dfbbf80ea60f6304699f20e538a3d2218f2236975dc7db",
+      "fingerprint": "75fb5778606f14bc12444e44a84ae40408e30226c6377e37bb69b838f9c50ec9",
       "lastmod": "2026-12-28",
       "source": "picks/pick6/index.html"
     },
     "https://propellerpicks.com/picks/prizepicks/": {
-      "fingerprint": "77d204474d899d75f6aeb837c6e7d8972b55cac7c7b6e42b802a34d7686c0908",
+      "fingerprint": "32f41e8b4e2fc7c351da33d0a05722737fbc0338c560e9e361947bbddcd76694",
       "lastmod": "2026-12-28",
       "source": "picks/prizepicks/index.html"
     },
@@ -381,7 +386,7 @@
       "source": "picks/soccer/index.html"
     },
     "https://propellerpicks.com/picks/underdog/": {
-      "fingerprint": "af4a0ea866cbcaf16879a2615b9315b96b05414966e0b162bea3f3d64df59623",
+      "fingerprint": "3b4dcf7f2c05092fcfd07d6c85e174ca7183d944a5fe85b6224a509a5e92b9c2",
       "lastmod": "2026-12-28",
       "source": "picks/underdog/index.html"
     },
@@ -416,7 +421,7 @@
       "source": "research/prospective-record/index.html"
     },
     "https://propellerpicks.com/results/": {
-      "fingerprint": "0480fbfe450f5eae928d24a9ef0c6ed9038f46499f5caeed30bc3841d4483c97",
+      "fingerprint": "509391b721bcc467685920f6668b3dc7af010215337f72828ca9642cee7c77e2",
       "lastmod": "2026-12-28",
       "source": "results/index.html"
     },
@@ -446,13 +451,13 @@
       "source": "tools/check-my-slip/index.html"
     },
     "https://propellerpicks.com/tools/pick6-payout-calculator/": {
-      "fingerprint": "991ebd048d97dc5d0167060cc3e3cdd8e95c47af1b146427bebcdfe6088f23c9",
-      "lastmod": "2026-12-26",
+      "fingerprint": "5418149db73ba1e096bec5ee030b107d7c82087446c5dc711e5b5cf1365a331d",
+      "lastmod": "2026-12-28",
       "source": "tools/pick6-payout-calculator/index.html"
     },
     "https://propellerpicks.com/tools/prizepicks-payout-calculator/": {
-      "fingerprint": "a3872a1035e3b5423613ad3fa22b9a9804e8c1d355ccca479661a61a44c5bfe8",
-      "lastmod": "2026-12-26",
+      "fingerprint": "33d72c7ece7272f70b47e05c118158ae6ca0ef62b6fe068322a5823a6f177ad7",
+      "lastmod": "2026-12-28",
       "source": "tools/prizepicks-payout-calculator/index.html"
     },
     "https://propellerpicks.com/tools/research-my-pick/": {
@@ -461,12 +466,12 @@
       "source": "tools/research-my-pick/index.html"
     },
     "https://propellerpicks.com/tools/underdog-payout-calculator/": {
-      "fingerprint": "0552cb45ca97dd221f0b65b03c02577095b95d52a9451740792c4498fff21ede",
-      "lastmod": "2026-12-26",
+      "fingerprint": "3ae18dc1ca5cc599b3d6f056a6659962e769d3f88194c8420a83388b3aacfb0b",
+      "lastmod": "2026-12-28",
       "source": "tools/underdog-payout-calculator/index.html"
     },
     "https://propellerpicks.com/track-record/": {
-      "fingerprint": "6969399bf92c8c025ee806ae630ac01873f1093bc499a5d53ce9d0649c1a8daf",
+      "fingerprint": "bcdee9acbd58335c01edb73ac4b82ca4dc0c821fca0fd9efd7b3f5d100cf2a1f",
       "lastmod": "2026-12-28",
       "source": "track-record/index.html"
     }
