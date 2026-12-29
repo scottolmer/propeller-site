@@ -335,8 +335,8 @@ footer .container { display: flex; justify-content: space-between; align-items: 
 footer a, footer span { font-size: 13px; color: var(--text-3); }
 footer a:hover { color: var(--text-2); }
 </style>
-<link rel="stylesheet" href="/assets/css/calculator-leg-check.css?v=20261226">
-<script src="/assets/js/calculator-leg-check.js?v=20261026" defer></script>
+<link rel="stylesheet" href="/assets/css/calculator-leg-check.css?v=20261228">
+<script src="/assets/js/calculator-leg-check.js?v=20261228" defer></script>
 <style>
 body.pp-replay-room main .payout-by-result h3 {
   color: #f7f1e7 !important;
@@ -447,19 +447,14 @@ body.pp-replay-room main .payout-by-result li {
 
     <div class="results" id="results" aria-live="polite">
       <div class="result-grid" id="resultGrid"></div>
+      <aside class="pp-board-cta" aria-label="Research your picks">
+        <a class="pp-board-cta__primary" href="/picks/prizepicks/" data-cta-id="calculator-prizepicks-result-picks-board" data-cta-surface="calculator_result" data-cta-destination="picks_hub">Research your picks on today's free board</a>
+        <a class="pp-board-cta__secondary" href="/tools/check-my-slip/" data-cta-id="calculator-prizepicks-result-board-check-my-slip" data-cta-surface="calculator_result" data-cta-destination="check_my_slip">Spot the weakest leg with Check My Slip (1 free daily)</a>
+        <p>See each player's 50 to 100 directional confidence score, hit rates and matchup notes before you lock your slip.</p>
+      </aside>
       <div id="flexBreakdown"></div>
       <div class="prob-bar" id="probBar"></div>
       <p class="scenario-note">Scenario probabilities and expected returns use only the hit rate you entered. They are mathematical illustrations, not Propeller predictions.</p>
-      <aside class="trial-invite pp-board-cta" aria-labelledby="boardCtaHeading">
-        <p class="trial-invite__eyebrow">Free, no account needed</p>
-        <h2 id="boardCtaHeading">Research your picks on today's free board</h2>
-        <p>See the PrizePicks lines with research today, or look up any player to see which way it leans and why.</p>
-        <div class="trial-invite__actions">
-          <a class="trial-invite__primary" href="/picks/prizepicks/" data-cta-id="calculator-prizepicks-result-picks-board" data-cta-surface="calculator_result" data-cta-destination="picks_hub">Open today's PrizePicks research</a>
-          <a class="trial-invite__secondary" href="/analyzer/" data-cta-id="calculator-prizepicks-result-board-analyzer" data-cta-surface="calculator_result" data-cta-destination="analyzer">Look up a player</a>
-          <a class="trial-invite__secondary" href="/tools/check-my-slip/" data-cta-id="calculator-prizepicks-result-board-check-my-slip" data-cta-surface="calculator_result" data-cta-destination="check_my_slip">Check My Slip</a>
-        </div>
-      </aside>
       <p class="pp-slip-cta" data-slip-cta style="margin:18px 0 0;padding:14px 16px;border:1px solid rgba(84,200,255,.45);border-radius:12px;font-weight:600;line-height:1.5">Have your 2–6 picks ready? <a href="/tools/check-my-slip/" data-cta-id="calculator-prizepicks-result-check-my-slip" data-cta-surface="calculator_result" data-cta-destination="check_my_slip">Run 1 free Check My Slip daily →</a> <span aria-hidden="true">·</span> <a href="https://app.propellerpicks.com/app/props" rel="noopener" data-analytics-event="web_app_click" data-cta-id="calculator-prizepicks-result-slip-board" data-cta-surface="calculator_result" data-cta-destination="web_app">Compare live PrizePicks lines on the free board</a> <span aria-hidden="true">·</span> <a href="/guides/compare-player-prop-lines/">How to compare prop lines</a></p>
       <form class="pp-leg-check" data-calculator="prizepicks" action="/analyzer/" method="get" aria-labelledby="legCheckHeading">
         <h2 class="pp-leg-check__heading" id="legCheckHeading" data-leg-check-heading>Check the players in this entry.</h2>

@@ -180,8 +180,8 @@ select,input[type="number"]{background:var(--surface-2);border:1px solid var(--b
 .cta-box{text-align:center;padding:48px 24px;background:var(--surface);border:1px solid var(--border);border-radius:20px;margin:48px 0}.cta-box h2{margin-bottom:12px}.cta-box p{max-width:480px;margin:0 auto 24px}.cta-btn{display:inline-flex;align-items:center;gap:8px;padding:16px 32px;background:linear-gradient(135deg,#F97316,#EA580C);color:#000;font-weight:800;font-size:16px;border-radius:12px;transition:transform .2s,box-shadow .2s}.cta-btn:hover{transform:translateY(-1px);box-shadow:0 8px 24px var(--accent-glow);opacity:1}
 footer{border-top:1px solid var(--border);padding:32px 0}footer .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}footer a,footer span{font-size:13px;color:var(--text-3)}footer a:hover{color:var(--text-2)}
 </style>
-<link rel="stylesheet" href="/assets/css/calculator-leg-check.css?v=20261226">
-<script src="/assets/js/calculator-leg-check.js?v=20261026" defer></script>
+<link rel="stylesheet" href="/assets/css/calculator-leg-check.css?v=20261228">
+<script src="/assets/js/calculator-leg-check.js?v=20261228" defer></script>
   <script src="/assets/js/analytics-loader.js?v=20260915"></script>
   <!-- PP_SITE_HEAD_START -->
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -285,19 +285,14 @@ footer{border-top:1px solid var(--border);padding:32px 0}footer .container{displ
 
     <div class="results" id="results" aria-live="polite" tabindex="-1">
       <div class="result-grid" id="resultGrid"></div>
+      <aside class="pp-board-cta" aria-label="Research your picks">
+        <a class="pp-board-cta__primary" href="/analyzer/" data-cta-id="calculator-underdog-result-board-analyzer" data-cta-surface="calculator_result" data-cta-destination="analyzer">Research your picks on today's free board</a>
+        <a class="pp-board-cta__secondary" href="/tools/check-my-slip/" data-cta-id="calculator-underdog-result-board-check-my-slip" data-cta-surface="calculator_result" data-cta-destination="check_my_slip">Spot the weakest leg with Check My Slip (1 free daily)</a>
+        <p>See each player's 50 to 100 directional confidence score, hit rates and matchup notes before you lock your slip.</p>
+      </aside>
       <div id="flexBreakdown"></div>
       <div id="scenarioNote"></div>
       <p class="result-sub" style="margin-top:16px;text-align:center">Base-table estimate only. Confirm the final multiplier and grading in Underdog.</p>
-      <aside class="trial-invite pp-board-cta" aria-labelledby="boardCtaHeading">
-        <p class="trial-invite__eyebrow">Free, no account needed</p>
-        <h2 id="boardCtaHeading">Research your picks on today's free board</h2>
-        <p>See the Underdog lines with research today, or look up any player to see which way it leans and why.</p>
-        <div class="trial-invite__actions">
-          <a class="trial-invite__primary" href="/picks/underdog/" data-cta-id="calculator-underdog-result-picks-board" data-cta-surface="calculator_result" data-cta-destination="picks_hub">Open today's Underdog research</a>
-          <a class="trial-invite__secondary" href="/analyzer/" data-cta-id="calculator-underdog-result-board-analyzer" data-cta-surface="calculator_result" data-cta-destination="analyzer">Look up a player</a>
-          <a class="trial-invite__secondary" href="/tools/check-my-slip/" data-cta-id="calculator-underdog-result-board-check-my-slip" data-cta-surface="calculator_result" data-cta-destination="check_my_slip">Check My Slip</a>
-        </div>
-      </aside>
       <p class="pp-slip-cta" data-slip-cta style="margin:18px 0 0;padding:14px 16px;border:1px solid rgba(84,200,255,.45);border-radius:12px;font-weight:600;line-height:1.5">Have your 2–6 picks ready? <a href="/tools/check-my-slip/" data-cta-id="calculator-underdog-result-check-my-slip" data-cta-surface="calculator_result" data-cta-destination="check_my_slip">Run 1 free Check My Slip daily →</a> <span aria-hidden="true">·</span> <a href="https://app.propellerpicks.com/app/props" rel="noopener" data-analytics-event="web_app_click" data-cta-id="calculator-underdog-result-slip-board" data-cta-surface="calculator_result" data-cta-destination="web_app">Compare live Underdog lines on the free board</a> <span aria-hidden="true">·</span> <a href="/guides/compare-player-prop-lines/">How to compare prop lines</a></p>
       <form class="pp-leg-check" data-calculator="underdog" action="/analyzer/" method="get" aria-labelledby="legCheckHeading">
         <h2 class="pp-leg-check__heading" id="legCheckHeading" data-leg-check-heading>Check the players in this entry.</h2>

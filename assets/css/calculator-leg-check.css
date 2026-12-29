@@ -130,3 +130,51 @@ body.pp-site-system:not(.pp-replay-room) form.pp-leg-check :is(select, input) {
 body.pp-site-system:not(.pp-replay-room) form.pp-leg-check input::placeholder { color: #6b7c88; }
 body.pp-site-system:not(.pp-replay-room) form.pp-leg-check .pp-leg-check__alt { color: #3d4f5c !important; }
 body.pp-site-system:not(.pp-replay-room) form.pp-leg-check .pp-leg-check__alt a { color: #b93a0c !important; }
+
+/* Research card directly under the payout tiles. */
+.pp-board-cta {
+  margin: 0 0 20px;
+  padding: 16px;
+  border: 1px solid rgba(84, 200, 255, 0.72);
+  border-radius: 14px;
+  background: rgba(2, 21, 34, 0.72);
+  text-align: center;
+}
+.pp-board-cta__primary {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: #ff5b23;
+  font: 700 17px/1.2 var(--pp-display, "Familjen Grotesk", sans-serif);
+  text-decoration: none;
+}
+.pp-board-cta__secondary {
+  display: inline-block;
+  padding: 12px 0 8px;
+  font: 700 14px/1.4 var(--pp-body, "IBM Plex Sans", sans-serif);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.pp-board-cta p { margin: 0; font: 400 14px/1.45 var(--pp-body, "IBM Plex Sans", sans-serif); }
+.pp-board-cta a:focus-visible { outline: 3px solid #54c8ff; outline-offset: 2px; }
+body.pp-site-system .pp-board-cta .pp-board-cta__primary { color: #021522 !important; }
+body.pp-site-system .pp-board-cta .pp-board-cta__secondary { color: #54c8ff !important; }
+body.pp-site-system.pp-replay-room .pp-board-cta p:last-child { color: #b8d3df !important; }
+body.pp-site-system.pp-replay-room .pp-slip-cta[data-slip-cta] { color: #f7f1e7 !important; }
+body.pp-site-system.pp-replay-room .pp-slip-cta[data-slip-cta] a { color: #54c8ff !important; }
+body.pp-site-system:not(.pp-replay-room) .pp-board-cta { background: #fff; border-color: rgba(3, 26, 44, 0.18); }
+body.pp-site-system:not(.pp-replay-room) .pp-board-cta .pp-board-cta__secondary { color: #b93a0c !important; }
+body.pp-site-system:not(.pp-replay-room) .pp-board-cta p { color: #3d4f5c !important; }
+
+/* Compact payout tiles on phones, so the card shares the first screen. */
+@media (max-width: 600px) {
+  #results { scroll-margin-top: 76px; padding-top: 12px; }
+  #results .result-grid { grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+  #results .result-cell { padding: 12px 8px; }
+  #results .result-cell:only-child { grid-column: 1 / -1; }
+  #results .result-label { margin-bottom: 6px; letter-spacing: 0.04em; }
+  #results .result-value { font-size: 26px; }
+}
