@@ -220,6 +220,435 @@
         {"q":"Do Props Optimizer or Propeller place bets or accept wagers?", "a":"No. Propeller does not accept wagers or place DFS entries. Props Optimizer's terms say it does not accept, place, facilitate, or process wagers. Any handoff to a third-party app remains separate from the research service."},
         {"q":"Can I use Props Optimizer on the web, iPhone, and Android?", "a":"Native iOS and Android apps are verified. Props Optimizer also publishes web-based research and tool pages, but a full interactive browser app matching the mobile product was not verified. Propeller provides web and mobile access plus a public browser-based analyzer."}
       ]
+    },
+    {
+      "slug": "propfinder",
+      "competitor": "PropFinder",
+      "title": "Propeller vs PropFinder: Prop Research Compared (2027)",
+      "description": "Propeller vs PropFinder for player props: free plans, prices, sports, line comparison, and how each tool explains a pick. Checked January 2027.",
+      "hub_summary": "Plain-English reasons and a free live board versus a stat dashboard with PF Ratings, more leagues, and odds from 18+ sportsbooks.",
+      "checked_date": "January 1, 2027",
+      "date_published": "2027-01-01",
+      "date_modified": "2027-01-01",
+      "headline": "Propeller vs PropFinder",
+      "slip_check_cta": true,
+      "accent": "Reasons spelled out, or a stat dashboard?",
+      "deck": "Both tools help you research player props, and they cost about the same each month. Propeller explains why a line leans one way in plain English. PropFinder gives you a dashboard of trends, matchups, game logs, and ratings to work through yourself.",
+      "verdict": "Choose Propeller if you want the reasons behind a player line spelled out and a live board you can open without an account. Choose PropFinder if you like reading the stats yourself, want college sports or the WNBA, or want odds from more sportsbooks in one place.",
+      "verdict_note": "PropFinder costs one cent less a month, and its annual plan costs less than 12 months of Propeller Pro. Price alone shouldn't decide this one.",
+      "competitor_best": "Trends, matchups, and game logs across seven leagues, with odds from 18+ sportsbooks.",
+      "competitor_summary": "PropFinder is a player-prop research dashboard. It brings together trends, matchup data, game logs, injury reports, filters, and side-by-side odds from sportsbooks and DFS pick'em sites. Paid plans open every game and add PF Ratings, cheatsheets, and all prop markets, including alternates.",
+      "propeller_summary": "Propeller was designed to be used with DFS and pick'em platforms. Look up a player line and it shows which way the research leans, the reasons in plain English, and a 50–100 directional confidence score. The score is a research signal, not a win probability.",
+      "jargon_callout": "Propeller does not use confusing betting jargon in its core workflow. PropFinder is also approachable, but it shows you data and ratings and leaves the conclusion to you.",
+      "rows": [
+        {
+          "label": "Core job",
+          "propeller": "Explains which way a player line leans, and why, for DFS and pick'em decisions.",
+          "competitor": "A stat dashboard for finding props through trends, matchups, and game logs."
+        },
+        {
+          "label": "How it explains a prop",
+          "propeller": "Plain-English reasons for each lean: matchup, role, injuries, recent form, and line context.",
+          "competitor": "Player dashboards, hit rates, and PF Ratings. You put the story together yourself.",
+          "propeller_tag": "Reasons included"
+        },
+        {
+          "label": "Rating",
+          "propeller": "A 50–100 directional confidence score shows how strongly the signals agree. It is not a win probability.",
+          "competitor": "PF Ratings, available on paid plans."
+        },
+        {
+          "label": "Free option",
+          "propeller": "A live prop board covering five sports, free on the web without an account or card. A free account adds one Check My Slip review a day.",
+          "competitor": "A $0 plan with one game per league and limited props. No card needed.",
+          "propeller_tag": "More to see for free"
+        },
+        {
+          "label": "Price",
+          "propeller": "Pro is $15/month, tax included, after a 7-day free trial. The trial needs a card; cancel before it ends and you won't be charged.",
+          "competitor": "$14.99 a month or $149.99 a year.",
+          "competitor_tag": "Lower annual price"
+        },
+        {
+          "label": "Line comparison",
+          "propeller": "Compare Apps shows the same line across DraftKings, FanDuel, BetMGM, Caesars, PrizePicks, Underdog, and Pick6, where each one lists it.",
+          "competitor": "Side-by-side odds from 18+ sportsbooks and DFS pick'em sites.",
+          "competitor_tag": "More books"
+        },
+        {
+          "label": "Slip review",
+          "propeller": "Check My Slip reviews an entry leg by leg. One review a day with a free account; unlimited with Pro.",
+          "competitor": "We didn't see an equivalent slip review in the official sources we checked."
+        },
+        {
+          "label": "Sports",
+          "propeller": "NFL, NBA, MLB, NHL, and soccer; availability varies by season, slate, and data.",
+          "competitor": "NFL, NBA, MLB, NHL, WNBA, college football, and college basketball.",
+          "competitor_tag": "More US leagues"
+        },
+        {
+          "label": "Where it runs",
+          "propeller": "Web, iOS, and Android, plus MCP access for compatible AI assistants with Pro.",
+          "competitor": "Web, iOS, and Android."
+        },
+        {
+          "label": "Wager placement",
+          "propeller": "Research only; does not accept wagers or place DFS entries.",
+          "competitor": "A research tool. You place any bet separately, in your own sportsbook or DFS app."
+        }
+      ],
+      "propeller_wins": [
+        "Plain-English reasons for each lean",
+        "A free live board with no account needed",
+        "Check My Slip for reviewing a full entry",
+        "Soccer coverage",
+        "MCP access for compatible AI assistants with Pro"
+      ],
+      "competitor_wins": [
+        "Odds from 18+ sportsbooks and DFS pick'em sites",
+        "College football, college basketball, and the WNBA",
+        "PF Ratings, cheatsheets, and alternate markets on paid plans",
+        "An annual plan that costs less than 12 months of Propeller Pro",
+        "A free plan that doesn't expire"
+      ],
+      "sources": [
+        {
+          "label": "PropFinder official site",
+          "url": "https://propfinder.app/"
+        },
+        {
+          "label": "PropFinder official pricing",
+          "url": "https://propfinder.app/pricing"
+        },
+        {
+          "label": "PropFinder official iOS listing",
+          "url": "https://apps.apple.com/us/app/propfinder-prop-research/id6773949831"
+        },
+        {
+          "label": "PropFinder official Android listing",
+          "url": "https://play.google.com/store/apps/details?id=app.propfinder.prod"
+        },
+        {
+          "label": "Propeller canonical product facts",
+          "url": "/data/product-facts.json"
+        },
+        {
+          "label": "Propeller model card",
+          "url": "/guides/how-ai-sports-betting-works/"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the difference between Propeller Picks and PropFinder?",
+          "a": "Propeller explains which way a player line leans and gives the reasons in plain English, with a 50–100 directional confidence score. PropFinder is a stat dashboard with trends, matchups, game logs, odds, and PF Ratings that you read yourself."
+        },
+        {
+          "q": "Is PropFinder free?",
+          "a": "PropFinder has a $0 plan with one game per league and limited props. Full access was $14.99 a month or $149.99 a year when we checked on January 1, 2027. Propeller's live prop board is free on the web without an account or card."
+        },
+        {
+          "q": "Is Propeller or PropFinder cheaper?",
+          "a": "They are almost the same by the month: Propeller Pro is $15, tax included, and PropFinder is $14.99. PropFinder also has a $149.99 annual plan, which is less than 12 months of Propeller Pro."
+        },
+        {
+          "q": "Which tool covers more sports?",
+          "a": "PropFinder lists more US leagues, including college football, college basketball, and the WNBA. Propeller covers NFL, NBA, MLB, NHL, and soccer. Coverage in both depends on the season and the slate."
+        },
+        {
+          "q": "Is Propeller's confidence score a win probability?",
+          "a": "No. It is a 50–100 directional research score that shows how strongly the available signals agree. It does not tell you how likely a prop is to win, and it is not a guarantee."
+        }
+      ]
+    },
+    {
+      "slug": "pickfinder",
+      "competitor": "PickFinder",
+      "title": "Propeller vs PickFinder: Prop Research Compared (2027)",
+      "description": "Propeller vs PickFinder for player props: free access, monthly and annual prices, sports, books, and EV tools. Official plans checked January 2027.",
+      "hub_summary": "A free live board with plain-English reasons versus a paid board with more sports, esports, and betting-math tools.",
+      "checked_date": "January 1, 2027",
+      "date_published": "2027-01-01",
+      "date_modified": "2027-01-01",
+      "headline": "Propeller vs PickFinder",
+      "slip_check_cta": true,
+      "accent": "Plain-English reasons, or a wider paid board?",
+      "deck": "Propeller keeps its live prop board free and explains each lean in plain English. PickFinder puts its full board behind a paid plan, and in return covers more sports, esports, and sportsbooks, with arbitrage and EV tools on its top tier.",
+      "verdict": "Choose Propeller if you want to open a live prop board for free and see the reasons behind a line without learning betting math. Choose PickFinder if you play esports, tennis, or college sports, want odds from more sportsbooks, or plan to use arbitrage and EV tools.",
+      "verdict_note": "Propeller Pro costs less month to month. PickFinder Premium costs less if you pay for a full year on its website.",
+      "competitor_best": "Broad sports and esports coverage, 25+ sportsbooks and apps, and EV tools for people who use them.",
+      "competitor_summary": "PickFinder is a paid prop research board with hit rates, projections, odds comparison, line movement, and alerts. Its Pro plan adds Arbitrage, Middles, and EV+ boards. Several research pages, live top picks, and betting calculators are free, but the full board is not.",
+      "propeller_summary": "Propeller was designed to be used with DFS and pick'em platforms. Look up a player line and it shows which way the research leans, the reasons in plain English, and a 50–100 directional confidence score. The score is a research signal, not a win probability.",
+      "jargon_callout": "Propeller does not use confusing betting jargon in its core workflow. PickFinder's Pro tools are built around terms like arbitrage, middles, and EV, which suit experienced bettors more than beginners.",
+      "rows": [
+        {
+          "label": "Core job",
+          "propeller": "Explains which way a player line leans, and why, for DFS and pick'em decisions.",
+          "competitor": "A prop board for scanning stats, projections, odds, and line movement."
+        },
+        {
+          "label": "How it explains a prop",
+          "propeller": "Plain-English reasons for each lean: matchup, role, injuries, recent form, and line context.",
+          "competitor": "Hit rates, charts, projections, and odds data. You put the story together yourself.",
+          "propeller_tag": "Reasons included"
+        },
+        {
+          "label": "Rating",
+          "propeller": "A 50–100 directional confidence score shows how strongly the signals agree. It is not a win probability.",
+          "competitor": "Projections and +EV calculations, which need some comfort with betting math."
+        },
+        {
+          "label": "Free option",
+          "propeller": "A live prop board covering five sports, free on the web without an account or card. A free account adds one Check My Slip review a day.",
+          "competitor": "No free plan for the full board. Research pages, live top picks, and betting calculators are free.",
+          "propeller_tag": "Free live board"
+        },
+        {
+          "label": "Price",
+          "propeller": "Pro is $15/month, tax included, after a 7-day free trial. The trial needs a card; cancel before it ends and you won't be charged.",
+          "competitor": "On its website: Premium is $19.99 a month or $149.99 a year. Pro is $49.99 a month or $299.99 a year. App-store prices can differ.",
+          "propeller_tag": "Lower monthly price",
+          "competitor_tag": "Lower annual price"
+        },
+        {
+          "label": "Trial",
+          "propeller": "7 days, card required.",
+          "competitor": "No Premium trial. Its FAQ describes refunds within 3 days of a first purchase, and a one-time 3-day Pro trial for Premium members."
+        },
+        {
+          "label": "Line comparison",
+          "propeller": "Compare Apps shows the same line across DraftKings, FanDuel, BetMGM, Caesars, PrizePicks, Underdog, and Pick6, where each one lists it.",
+          "competitor": "Odds comparison across 25+ sportsbooks and apps, with line movement and alerts.",
+          "competitor_tag": "More books"
+        },
+        {
+          "label": "Arbitrage and EV tools",
+          "propeller": "None. Propeller sticks to research on the player line.",
+          "competitor": "Premium includes +EV calculations. Pro adds Arbitrage, Middles, and EV+ boards.",
+          "competitor_tag": "PickFinder strength"
+        },
+        {
+          "label": "Slip review",
+          "propeller": "Check My Slip reviews an entry leg by leg. One review a day with a free account; unlimited with Pro.",
+          "competitor": "We didn't see an equivalent slip review in the official sources we checked."
+        },
+        {
+          "label": "Sports",
+          "propeller": "NFL, NBA, MLB, NHL, and soccer; availability varies by season, slate, and data.",
+          "competitor": "14 sports and esports, including the WNBA, college football and basketball, tennis, CS2, and League of Legends.",
+          "competitor_tag": "More sports"
+        },
+        {
+          "label": "Where it runs",
+          "propeller": "Web, iOS, and Android, plus MCP access for compatible AI assistants with Pro.",
+          "competitor": "Web and iOS. Its FAQ points Android users to the mobile website."
+        },
+        {
+          "label": "Wager placement",
+          "propeller": "Research only; does not accept wagers or place DFS entries.",
+          "competitor": "Research only; it says it does not accept wagers."
+        }
+      ],
+      "propeller_wins": [
+        "A free live board with no account needed",
+        "Plain-English reasons for each lean",
+        "A lower month-to-month price",
+        "Check My Slip for reviewing a full entry",
+        "An Android app, plus MCP access with Pro"
+      ],
+      "competitor_wins": [
+        "14 sports and esports",
+        "Odds from 25+ sportsbooks and apps",
+        "Line movement and alerts",
+        "Arbitrage, Middles, and EV+ boards on Pro",
+        "A Premium annual plan that costs less than 12 months of Propeller Pro"
+      ],
+      "sources": [
+        {
+          "label": "PickFinder official site and FAQ",
+          "url": "https://www.pickfinder.app/"
+        },
+        {
+          "label": "PickFinder official pricing",
+          "url": "https://www.pickfinder.app/pricing"
+        },
+        {
+          "label": "PickFinder official iOS listing",
+          "url": "https://apps.apple.com/us/app/pickfinder-betting-research/id6751739938"
+        },
+        {
+          "label": "Propeller canonical product facts",
+          "url": "/data/product-facts.json"
+        },
+        {
+          "label": "Propeller model card",
+          "url": "/guides/how-ai-sports-betting-works/"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the difference between Propeller Picks and PickFinder?",
+          "a": "Propeller explains which way a player line leans in plain English and keeps its live prop board free. PickFinder is a paid board with more sports, esports, and sportsbooks, plus arbitrage and EV tools on its Pro plan."
+        },
+        {
+          "q": "Is PickFinder free?",
+          "a": "Not the full board. PickFinder says its research pages, live top picks, and betting calculators are free, and the full board needs a paid plan. Propeller's live prop board is free on the web without an account or card."
+        },
+        {
+          "q": "How much does PickFinder cost compared with Propeller?",
+          "a": "When we checked on January 1, 2027, PickFinder's website listed Premium at $19.99 a month or $149.99 a year and Pro at $49.99 a month or $299.99 a year. Propeller Pro is $15 a month, tax included. Propeller costs less by the month; PickFinder Premium costs less if you pay for a year."
+        },
+        {
+          "q": "Does Propeller have arbitrage or EV tools?",
+          "a": "No. Propeller focuses on the reasons behind a player line. If you want arbitrage, middles, or an EV board, PickFinder Pro lists all three."
+        },
+        {
+          "q": "Does PickFinder have an Android app?",
+          "a": "Its FAQ offers an iOS app and tells Android users to use the mobile website. Propeller has iOS and Android apps as well as the web version."
+        }
+      ]
+    },
+    {
+      "slug": "linemate",
+      "competitor": "Linemate",
+      "title": "Propeller vs Linemate: Prop Research Compared (2027)",
+      "description": "Propeller vs Linemate for player props: free access, trends, parlay tools, line comparison, and prices. Official plans checked January 2027.",
+      "hub_summary": "Plain-English reasons and a free live board versus trend cards, a parlay builder, and a low-cost annual plan.",
+      "checked_date": "January 1, 2027",
+      "date_published": "2027-01-01",
+      "date_modified": "2027-01-01",
+      "headline": "Propeller vs Linemate",
+      "slip_check_cta": true,
+      "accent": "Reasons behind the line, or trends and parlays?",
+      "deck": "Linemate is built around trends: how often a player or team has hit, and how to combine those trends into a parlay. Propeller starts with one player line and explains, in plain English, which way the research leans and why.",
+      "verdict": "Choose Propeller if you want the reasons behind a player line, a named seven-app line comparison, and a check on your full entry. Choose Linemate if you like browsing trends, build same-game parlays, or want the lowest annual price of the two.",
+      "verdict_note": "Linemate's annual plan is $59.99, far less than 12 months of Propeller Pro. Month to month, the two are a cent apart.",
+      "competitor_best": "Browsing hit-rate trends, building same-game parlays, and keeping the annual cost low.",
+      "competitor_summary": "Linemate is a trends and research app for player props, team bets, and parlays. Free users see daily trending plays, hit rates, and game logs. Paid plans add full analysis, starting lineups, injury impact, opponent rank, weather, every parlay, and advanced filters.",
+      "propeller_summary": "Propeller was designed to be used with DFS and pick'em platforms. Look up a player line and it shows which way the research leans, the reasons in plain English, and a 50–100 directional confidence score. The score is a research signal, not a win probability.",
+      "jargon_callout": "Propeller does not use confusing betting jargon in its core workflow. Linemate is easy to browse too, but a trend tells you what happened before, not why this line might be different.",
+      "rows": [
+        {
+          "label": "Core job",
+          "propeller": "Explains which way a player line leans, and why, for DFS and pick'em decisions.",
+          "competitor": "Finds betting trends for players and teams, and builds parlays from them."
+        },
+        {
+          "label": "How it explains a prop",
+          "propeller": "Plain-English reasons for each lean: matchup, role, injuries, recent form, and line context.",
+          "competitor": "Trend cards, hit rates, and game logs, with injury impact and opponent rank on paid plans.",
+          "propeller_tag": "Reasons included"
+        },
+        {
+          "label": "Rating",
+          "propeller": "A 50–100 directional confidence score shows how strongly the signals agree. It is not a win probability.",
+          "competitor": "Hit rates and trends, which describe past results."
+        },
+        {
+          "label": "Free option",
+          "propeller": "A live prop board covering five sports, free on the web without an account or card. A free account adds one Check My Slip review a day.",
+          "competitor": "A $0 plan with daily trending plays, team and player hit rates, and game logs."
+        },
+        {
+          "label": "Price",
+          "propeller": "Pro is $15/month, tax included, after a 7-day free trial. The trial needs a card; cancel before it ends and you won't be charged.",
+          "competitor": "$14.99 a month or $59.99 a year, with a 7-day free trial.",
+          "competitor_tag": "Much lower annual price"
+        },
+        {
+          "label": "Line comparison",
+          "propeller": "Compare Apps shows the same line across DraftKings, FanDuel, BetMGM, Caesars, PrizePicks, Underdog, and Pick6, where each one lists it.",
+          "competitor": "A price-comparison panel on trends. The signed-out trends page we checked showed up to five prices per trend, including prediction markets.",
+          "propeller_tag": "Seven named apps"
+        },
+        {
+          "label": "Parlay tools",
+          "propeller": "Check My Slip reviews an entry you already have, leg by leg. One review a day with a free account; unlimited with Pro.",
+          "competitor": "A parlay builder, same-game parlay trends, and cheatsheets.",
+          "competitor_tag": "Linemate strength"
+        },
+        {
+          "label": "Sports",
+          "propeller": "NFL, NBA, MLB, NHL, and soccer; availability varies by season, slate, and data.",
+          "competitor": "NFL, NBA, MLB, NHL, WNBA, college football and basketball, soccer, AFL, and NRL.",
+          "competitor_tag": "More leagues"
+        },
+        {
+          "label": "Where it runs",
+          "propeller": "Web, iOS, and Android, plus MCP access for compatible AI assistants with Pro.",
+          "competitor": "Web, iOS, and Android."
+        },
+        {
+          "label": "Wager placement",
+          "propeller": "Research only; does not accept wagers or place DFS entries.",
+          "competitor": "A research tool that says it does not accept wagers."
+        }
+      ],
+      "propeller_wins": [
+        "Plain-English reasons for each lean",
+        "A free live board with no account needed",
+        "One line compared across seven named sportsbooks and pick'em apps",
+        "Check My Slip for reviewing a full entry",
+        "MCP access for compatible AI assistants with Pro"
+      ],
+      "competitor_wins": [
+        "A $59.99 annual plan",
+        "A parlay builder and same-game parlay trends",
+        "Team trends as well as player props",
+        "More leagues, including the WNBA, college sports, AFL, and NRL",
+        "Prediction-market prices shown on its trends"
+      ],
+      "sources": [
+        {
+          "label": "Linemate official site",
+          "url": "https://linemate.io/"
+        },
+        {
+          "label": "Linemate official pricing",
+          "url": "https://linemate.io/pricing"
+        },
+        {
+          "label": "Linemate official trends page",
+          "url": "https://linemate.io/nfl/trends"
+        },
+        {
+          "label": "Linemate official iOS listing",
+          "url": "https://apps.apple.com/us/app/linemate-find-your-next-bet/id1635246793"
+        },
+        {
+          "label": "Linemate official Android listing",
+          "url": "https://play.google.com/store/apps/details?id=com.linemate"
+        },
+        {
+          "label": "Propeller canonical product facts",
+          "url": "/data/product-facts.json"
+        },
+        {
+          "label": "Propeller model card",
+          "url": "/guides/how-ai-sports-betting-works/"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the difference between Propeller Picks and Linemate?",
+          "a": "Propeller explains which way a player line leans and why, in plain English. Linemate focuses on trends, hit rates, and building parlays. Both offer free access and a paid plan."
+        },
+        {
+          "q": "Is Linemate free?",
+          "a": "Linemate has a $0 plan with daily trending plays, hit rates, and game logs. Full access was $14.99 a month or $59.99 a year when we checked on January 1, 2027, with a 7-day free trial. Propeller's live prop board is free on the web without an account or card."
+        },
+        {
+          "q": "Is Linemate or Propeller cheaper?",
+          "a": "By the month they are almost the same: Linemate is $14.99 and Propeller Pro is $15, tax included. Linemate is much cheaper by the year at $59.99."
+        },
+        {
+          "q": "Can I compare lines across apps in both tools?",
+          "a": "Yes, in different ways. Linemate shows a price-comparison panel on its trends. Propeller's Compare Apps puts one player line side by side across DraftKings, FanDuel, BetMGM, Caesars, PrizePicks, Underdog, and Pick6, where each one lists it."
+        },
+        {
+          "q": "Which is better for parlays?",
+          "a": "Linemate is the better fit for building one, with a parlay builder and same-game parlay trends. Propeller's Check My Slip is for reviewing an entry you already have, leg by leg. Neither can guarantee a result, and every added leg adds risk."
+        }
+      ]
     }
   ]
 }

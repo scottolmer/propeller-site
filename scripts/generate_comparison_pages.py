@@ -118,6 +118,13 @@ def render(page: dict[str, object], checked_date: str) -> str:
         for item in faqs
     )
     style = reference_style()
+    # Opt-in per page so reviewed copy on older comparisons stays unchanged.
+    slip_button = (
+        '<a href="/tools/check-my-slip/" class="btn btn-secondary">Check My Slip</a>'
+        if page.get("slip_check_cta")
+        else ""
+    )
+    slip_link = '<a href="/tools/check-my-slip/">Check My Slip</a>' if page.get("slip_check_cta") else ""
 
     return f'''<!doctype html>
 <html lang="en-US">
@@ -170,7 +177,7 @@ def render(page: dict[str, object], checked_date: str) -> str:
     <nav aria-label="Breadcrumb" class="breadcrumb fade-in"><a href="/">Home</a><svg class="breadcrumb-sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg><a href="/compare/">Compare</a><svg class="breadcrumb-sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg><span>Propeller vs {esc(competitor)}</span></nav>
     <h1 class="fade-in delay-1"><span>Propeller</span> vs {esc(competitor)}</h1>
     <p class="fade-in delay-2">{esc(page["deck"])}</p>
-    <div class="hero-buttons fade-in delay-3"><a href="/analyzer/" class="btn btn-primary">Try the Free Analyzer</a><a href="#comparison" class="btn btn-secondary">See Full Comparison</a></div>
+    <div class="hero-buttons fade-in delay-3"><a href="/analyzer/" class="btn btn-primary">Try the Free Analyzer</a>{slip_button}<a href="#comparison" class="btn btn-secondary">See Full Comparison</a></div>
   </div></div></section>
 
   <section class="section compare-section" id="comparison" aria-labelledby="compare-heading"><div class="container">
@@ -186,7 +193,7 @@ def render(page: dict[str, object], checked_date: str) -> str:
       <div class="card explainer-card fade-in"><span class="explainer-label explainer-label-propedge">PROPELLER</span><h3>Built for DFS and Pick'em</h3><p>{esc(page["propeller_summary"])}</p><p>{esc(page["jargon_callout"])}</p><ul>{propeller_wins}</ul></div>
       <div class="card explainer-card fade-in delay-1"><span class="explainer-label explainer-label-other">{esc(competitor).upper()}</span><h3>Best for a Different Research Job</h3><p><strong>{esc(page["competitor_best"])}</strong></p><p>{esc(page["competitor_summary"])}</p><ul>{competitor_wins}</ul></div>
     </div>
-    <div class="internal-links fade-in"><a href="/analyzer/">Try the Prop Analyzer</a><a href="/picks/prizepicks/">PrizePicks Research</a><a href="/picks/underdog/">Underdog Research</a><a href="/picks/pick6/">Pick6 Research</a></div>
+    <div class="internal-links fade-in"><a href="/analyzer/">Try the Prop Analyzer</a><a href="/picks/prizepicks/">PrizePicks Research</a><a href="/picks/underdog/">Underdog Research</a><a href="/picks/pick6/">Pick6 Research</a>{slip_link}</div>
   </div></section>
 
   <section class="section why-section" id="verdict" aria-labelledby="verdict-heading"><div class="container">
@@ -197,7 +204,7 @@ def render(page: dict[str, object], checked_date: str) -> str:
 
   <section class="section" id="faq" aria-labelledby="faq-heading"><div class="container"><p class="label section-label fade-in">Common Questions</p><h2 class="section-title fade-in" id="faq-heading">Frequently Asked Questions</h2><div class="faq-list">{faq_html}</div></div></section>
 
-  <section class="final-cta" id="get-started" aria-labelledby="cta-heading"><div class="container"><div class="fade-in"><p class="label section-label" style="margin-bottom:16px">Public research tools</p><h2 id="cta-heading">Player-prop research<br><span>without the jargon.</span></h2><p>Propeller was designed to be used with DFS and pick'em platforms. Inspect the evidence behind available player lines, then make your own decision.</p><div class="cta-actions"><a href="/analyzer/" class="btn btn-primary">Try the Free Analyzer</a><p style="font-size:14px;color:var(--text-tertiary);margin:0">Independent research tool. No wager placement or platform affiliation.</p></div></div></div></section>
+  <section class="final-cta" id="get-started" aria-labelledby="cta-heading"><div class="container"><div class="fade-in"><p class="label section-label" style="margin-bottom:16px">Public research tools</p><h2 id="cta-heading">Player-prop research<br><span>without the jargon.</span></h2><p>Propeller was designed to be used with DFS and pick'em platforms. Inspect the evidence behind available player lines, then make your own decision.</p><div class="cta-actions"><a href="/analyzer/" class="btn btn-primary">Try the Free Analyzer</a>{slip_button}<p style="font-size:14px;color:var(--text-tertiary);margin:0">Independent research tool. No wager placement or platform affiliation.</p></div></div></div></section>
 </main>
 {FOOTER}
 <script>
