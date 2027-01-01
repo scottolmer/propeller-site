@@ -7,6 +7,15 @@
     "source", "medium", "campaign", "term", "content", "page",
     "referrer", "click_id", "click_id_type", "captured_at"
   ];
+  // Shared with app.propellerpicks.com; keep in step with the app's
+  // web/lib/signup-attribution.ts.
+  var cookieName = "pp_attribution";
+  var cookieMaxChars = 3500;
+  var ownHosts = ["propellerpicks.com", "www.propellerpicks.com", "app.propellerpicks.com"];
+  // Sign-in and payment pages sit in the middle of a visit and never start one.
+  var passThroughHosts = ownHosts.concat([
+    "accounts.google.com", "appleid.apple.com", "checkout.stripe.com", "billing.stripe.com"
+  ]);
   var initialized = false;
 
   function paramValue(params, key) {
@@ -24,18 +33,83 @@
     }
   }
 
-  function readStoredAttribution() {
+  function capturedMs(touch) {
+    return Date.parse(touch.captured_at || "");
+  }
+
+  function liveAttribution(stored) {
+    if (!stored || !stored.first_touch || !stored.last_touch) return null;
+    var age = Date.now() - capturedMs(stored.last_touch);
+    return Number.isFinite(age) && age <= ttlMs ? stored : null;
+  }
+
+  function readLocalAttribution() {
     try {
-      var stored = JSON.parse(window.localStorage.getItem(storageKey) || "null");
-      if (!stored || !stored.first_touch || !stored.last_touch) return null;
-      var capturedAt = Date.parse(stored.last_touch.captured_at || "");
-      if (!Number.isFinite(capturedAt) || Date.now() - capturedAt > ttlMs) {
-        window.localStorage.removeItem(storageKey);
-        return null;
-      }
+      var stored = liveAttribution(JSON.parse(window.localStorage.getItem(storageKey) || "null"));
+      if (!stored) window.localStorage.removeItem(storageKey);
       return stored;
     } catch (error) {
       return null;
+    }
+  }
+
+  function readSharedAttribution() {
+    try {
+      var raw = (document.cookie || "").split(";").map(function (part) {
+        return part.trim();
+      }).find(function (part) { return part.indexOf(cookieName + "=") === 0; });
+      return raw ? liveAttribution(JSON.parse(decodeURIComponent(raw.slice(cookieName.length + 1)))) : null;
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function isSelfReferral(touch) {
+    return ownHosts.includes(String(touch.source || "").toLowerCase());
+  }
+
+  // Earliest first touch, and latest last touch that names a real source, from
+  // what this domain and the app each remember.
+  function readStoredAttribution() {
+    var records = [readLocalAttribution(), readSharedAttribution()].filter(Boolean);
+    function real(touch) { return !isSelfReferral(touch) && Number.isFinite(capturedMs(touch)); }
+    var firsts = records.map(function (item) { return item.first_touch; }).filter(real)
+      .sort(function (a, b) { return capturedMs(a) - capturedMs(b); });
+    var lasts = records.map(function (item) { return item.last_touch; }).filter(real)
+      .sort(function (a, b) {
+        return Number(a.source === "(direct)") - Number(b.source === "(direct)") || capturedMs(b) - capturedMs(a);
+      });
+    var first = firsts[0] || lasts[0];
+    var last = lasts[0] || firsts[0];
+    return first && last ? { first_touch: first, last_touch: last } : null;
+  }
+
+  function writeSharedAttribution(attribution) {
+    try {
+      var hostname = window.location.hostname || "";
+      if (hostname !== "propellerpicks.com" && !/\.propellerpicks\.com$/.test(hostname)) return;
+      var remaining = capturedMs(attribution.last_touch) + ttlMs - Date.now();
+      if (!Number.isFinite(remaining) || remaining <= 0) return;
+      // Labels and paths only: ad click ids and referrers stay out of the cookie.
+      var encode = function (names) {
+        var copy = function (touch) {
+          var output = {};
+          names.forEach(function (name) {
+            if (touch[name]) output[name] = String(touch[name]).slice(0, name === "page" ? 200 : 100);
+          });
+          return output;
+        };
+        return encodeURIComponent(JSON.stringify({
+          first_touch: copy(attribution.first_touch), last_touch: copy(attribution.last_touch)
+        }));
+      };
+      var encoded = encode(["source", "medium", "campaign", "term", "content", "page", "captured_at"]);
+      if (encoded.length > cookieMaxChars) encoded = encode(["source", "medium", "campaign", "page", "captured_at"]);
+      if (encoded.length > cookieMaxChars) return;
+      document.cookie = cookieName + "=" + encoded + "; Domain=.propellerpicks.com; Path=/; Max-Age=" +
+        Math.floor(remaining / 1000) + "; SameSite=Lax; Secure";
+    } catch (error) {
+      // Signup links still carry attribution when cookies are blocked.
     }
   }
 
@@ -54,6 +128,7 @@
     if (referrer) {
       try {
         var hostname = new URL(referrer).hostname.toLowerCase();
+        if (passThroughHosts.includes(hostname)) return { source: "(direct)", medium: "(none)" };
         if (/(^|\.)google\./.test(hostname)) return { source: "google", medium: "organic" };
         if (/(^|\.)bing\.com$/.test(hostname)) return { source: "bing", medium: "organic" };
         if (/(^|\.)search\.yahoo\.com$/.test(hostname)) return { source: "yahoo", medium: "organic" };
@@ -93,7 +168,7 @@
     if (!referrer) return "direct";
     try {
       var hostname = new URL(referrer).hostname.toLowerCase();
-      if (["propellerpicks.com", "www.propellerpicks.com", "app.propellerpicks.com"].includes(hostname)) {
+      if (passThroughHosts.includes(hostname)) {
         return "first_party";
       }
       return "external";
@@ -154,6 +229,7 @@
     } catch (error) {
       // Continue with in-memory attribution when storage is blocked.
     }
+    writeSharedAttribution(attribution);
     return attribution;
   }
 

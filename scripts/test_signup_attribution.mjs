@@ -17,7 +17,7 @@ function storage(initial = {}) {
   };
 }
 
-function visit({ store, now, href, referrer = "" }) {
+function visit({ store, now, href, referrer = "", cookies }) {
   const url = new URL(href);
   class TestDate extends Date {
     constructor(value) { super(value === undefined ? now : value); }
@@ -31,8 +31,14 @@ function visit({ store, now, href, referrer = "" }) {
     querySelectorAll() { return links; },
     addEventListener() {},
   };
+  if (cookies) {
+    Object.defineProperty(document, "cookie", {
+      get() { return cookies.length ? cookies.at(-1).split(";")[0] : ""; },
+      set(value) { cookies.push(value); },
+    });
+  }
   const window = {
-    location: { href: url.href, origin: url.origin, pathname: url.pathname, search: url.search },
+    location: { href: url.href, origin: url.origin, hostname: url.hostname, pathname: url.pathname, search: url.search },
     localStorage: store,
   };
   vm.runInNewContext(source, { window, document, URL, URLSearchParams, Date: TestDate, Number, JSON });
@@ -268,4 +274,47 @@ test("page load leaves signup hrefs clean; click, middle-click and context menu 
   listeners.contextmenu[0]({ target: link });
   assert.equal(new URL(link.href).searchParams.get("pp_lt_campaign"), "campaign-a");
   assert.equal(new URL(link.href).searchParams.get("offer"), "free");
+});
+
+test("the shared cookie carries the campaign to the other domain without click ids", () => {
+  const cookies = [];
+  const now = Date.UTC(2026, 9, 15);
+  visit({
+    store: storage(), cookies, now,
+    href: "https://propellerpicks.com/calculator/?utm_source=meta&utm_medium=paid_social&utm_campaign=campaign-a&fbclid=secret-click",
+    referrer: "https://l.facebook.com/l.php",
+  });
+  assert.match(cookies.at(-1), /; Domain=\.propellerpicks\.com; Path=\/; Max-Age=7776000; SameSite=Lax; Secure$/);
+  assert.equal(cookies.at(-1).includes("secret-click"), false);
+  assert.equal(cookies.at(-1).includes("facebook"), false);
+
+  // Separate localStorage, as on another origin.
+  const elsewhere = visit({
+    store: storage(), cookies, now: now + day,
+    href: "https://www.propellerpicks.com/pricing/",
+    referrer: "https://app.propellerpicks.com/login",
+  }).attribution;
+  assert.equal(elsewhere.first_touch.campaign, "campaign-a");
+  assert.equal(elsewhere.first_touch.page, "/calculator/");
+  assert.equal(elsewhere.last_touch.source, "meta");
+});
+
+test("our own domains, sign-in and Stripe never become a source", () => {
+  for (const host of ["app.propellerpicks.com", "www.propellerpicks.com", "accounts.google.com", "checkout.stripe.com"]) {
+    const { first_touch } = visit({
+      store: storage(), cookies: [], now: Date.UTC(2026, 9, 15),
+      href: "https://propellerpicks.com/", referrer: `https://${host}/login`,
+    }).attribution;
+    assert.equal(first_touch.source, "(direct)", host);
+  }
+});
+
+test("a self-referral stored by the old script is replaced, and a broken cookie is ignored", () => {
+  const touch = { source: "propellerpicks.com", medium: "referral", page: "/", captured_at: "2026-10-14T00:00:00.000Z" };
+  const { first_touch } = visit({
+    store: storage({ [storageKey]: JSON.stringify({ first_touch: touch, last_touch: touch }) }),
+    cookies: ["pp_attribution=%7Bbroken"], now: Date.UTC(2026, 9, 15),
+    href: "https://propellerpicks.com/", referrer: "https://www.google.com/",
+  }).attribution;
+  assert.equal(first_touch.source, "google");
 });
