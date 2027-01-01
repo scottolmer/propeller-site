@@ -50,6 +50,11 @@ FETCH_LIMIT = 25
 
 SPORT_LABELS = {"nba": "NBA", "mlb": "MLB", "nhl": "NHL", "nfl": "NFL", "soccer": "Soccer"}
 
+# Months (Eastern) a sport can have a slate. Outside them a missing feed is
+# expected and is not reported as "no rows yet".
+IN_SEASON = {"mlb": range(3, 12), "nhl": (1, 2, 3, 4, 5, 6, 9, 10, 11, 12),
+             "nba": (1, 2, 3, 4, 5, 6, 10, 11, 12), "nfl": (1, 2, 8, 9, 10, 11, 12)}
+
 # rel path -> feeds, the anchor the block is inserted before, direction words,
 # and the platform named in the "check the line" note.
 PAGES = {
@@ -275,11 +280,50 @@ def page_rows(config: dict, feed: dict) -> list:
     return feed["rows"][: config.get("per_sport", ROW_LIMIT)]
 
 
+def short_date(iso: str) -> str:
+    day = datetime.date.fromisoformat(iso)
+    return f"{day.strftime('%B')} {day.day}"
+
+
+def nfl_games_label(rows, long_date: str) -> str:
+    """NFL research covers a whole week, so name the kickoff dates of the rows.
+
+    Dating the table with the capture day would pass a Sunday game off as
+    today's. Without usable game dates the capture-day label stays.
+    """
+    dates = set()
+    for row in rows:
+        try:
+            dates.add(datetime.date.fromisoformat(row.get("game_date") or "").isoformat())
+        except (TypeError, ValueError):
+            return long_date
+    if not dates:
+        return long_date
+    first, last = min(dates), max(dates)
+    if first == last:
+        return f"games on {short_date(first)}"
+    return f"games {short_date(first)} to {short_date(last)}"
+
+
+def missing_note(config: dict, feeds: dict, slate_date: str) -> str:
+    """Say plainly which in-season sports have no rows for this date yet."""
+    month = datetime.date.fromisoformat(slate_date).month
+    missing = [SPORT_LABELS[s] for s in config["feeds"]
+               if feeds[s]["status"] != "ok" and month in IN_SEASON.get(s, range(1, 13))]
+    if not missing:
+        return ""
+    names = missing[0] if len(missing) == 1 else ", ".join(missing[:-1]) + " or " + missing[-1]
+    return (f" No {names} rows were available for {short_date(slate_date)} at that time, "
+            "and earlier picks are not shown in their place.")
+
+
 def table(sport: str, feed: dict, words, long_date: str, rows=None) -> str:
     label = SPORT_LABELS[sport]
     over_word, under_word = words
     is_nfl = sport == "nfl"
     scope = f"{label} {feed['note']}".strip() if is_nfl else label
+    shown = feed["rows"] if rows is None else rows
+    when = nfl_games_label(shown, long_date) if is_nfl else long_date
     head = ["Player", "Stat", "Line", "Lean", "Confidence (50 to 100)"]
     if is_nfl:
         head.insert(1, "Game")
@@ -288,11 +332,11 @@ def table(sport: str, feed: dict, words, long_date: str, rows=None) -> str:
         '<div style="overflow-x:auto;margin:0 0 20px;">',
         '<table class="pp-snap" style="width:100%;border-collapse:collapse;font-size:15px;">',
         f'<caption style="text-align:left;font-weight:600;padding:0 0 8px;color:var(--text-primary);">'
-        f'{esc(scope)} player prop research, {esc(long_date)}</caption>',
+        f'{esc(scope)} player prop research, {esc(when)}</caption>',
         "<thead><tr>" + "".join(f"<th scope=\"col\" {HEAD}>{esc(h)}</th>" for h in head) + "</tr></thead>",
         "<tbody>",
     ]
-    for row in feed["rows"] if rows is None else rows:
+    for row in shown:
         name = row["player_name"].strip()
         href = f"/analyzer/?sport={sport}&q={urllib.parse.quote(name)}"
         over = row["final_direction"] == "OVER"
@@ -371,7 +415,7 @@ def render_block(config: dict, feeds: dict, slate_date: str, captured: datetime.
         sports = ", ".join(SPORT_LABELS[s] for s in with_rows)
         parts.append(
             f'<p {note_style}><strong>{total} free research {"row" if total == 1 else "rows"} for {esc(long_date)}</strong> '
-            f'({esc(sports)}). Snapshot captured {esc(captured_label_text)}. {esc(refresh)} '
+            f'({esc(sports)}). Snapshot captured {esc(captured_label_text)}.{esc(missing_note(config, feeds, slate_date))} {esc(refresh)} '
             f'Each row shows which way the research leans and a 50 to 100 confidence score, which is not a win probability. '
             f'{esc(check)}</p>')
         parts.append(STACK_STYLE)
