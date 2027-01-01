@@ -36,6 +36,32 @@ class PicksSnapshot(unittest.TestCase):
         self.assertNotIn("<table", block)
         self.assertIn("No older slate is shown as current", block)
 
+    def test_missing_sports_are_named_and_offseason_sports_are_not(self):
+        early = {
+            "nfl": {"status": "ok", "note": "Week 17", "rows": [
+                {"player_name": "Bo Nix", "stat_type": "player_rush_yds", "line": 6.5, "final_score": 35,
+                 "final_direction": "UNDER", "game_date": "2027-01-03"}]},
+            "nba": {"status": "empty", "note": "", "rows": []},
+            "nhl": {"status": "unavailable", "note": "", "rows": []},
+            "mlb": {"status": "empty", "note": "", "rows": []},
+        }
+        block = snap.render_block(snap.PAGES["picks/prizepicks/index.html"], early, "2027-01-02", CAPTURED)
+        self.assertIn("No NBA or NHL rows were available for January 2 at that time", block)
+        self.assertIn("earlier picks are not shown in their place", block)
+        self.assertNotIn("MLB", block)
+
+    def test_nfl_table_names_the_game_dates_not_the_capture_day(self):
+        rows = [{"game_date": "2027-01-03"}, {"game_date": "2027-01-04"}]
+        self.assertEqual(snap.nfl_games_label(rows, "today"), "games January 3 to January 4")
+        self.assertEqual(snap.nfl_games_label(rows[:1], "today"), "games on January 3")
+        self.assertEqual(snap.nfl_games_label([{}], "today"), "today")
+
+    def test_refresh_workflow_stamps_dates_with_the_rows(self):
+        workflow = (ROOT / ".github/workflows/picks-snapshot.yml").read_text()
+        self.assertIn("types: [picks-boards-ready]", workflow)
+        self.assertLess(workflow.index("python3 scripts/update_picks_freshness.py"),
+                        workflow.index("python3 scripts/render_picks_snapshot.py\n"))
+
     def test_nfl_rows_are_deduplicated_validated_and_escaped(self):
         nfl = feeds()["nfl"]
         self.assertEqual([row["line"] for row in nfl["rows"]], [231.5])
