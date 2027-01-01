@@ -13,6 +13,7 @@
     if (value >= 1000) return `${Math.round(value / 1000)}K`;
     return formatNumber.format(value);
   };
+  const formatScore = (value) => Number.isFinite(Number(value)) ? Number(value).toFixed(1) : "--";
   const formatPercent = (value) => Number.isFinite(Number(value)) ? `${Number(value).toFixed(1)}%` : "--";
   const formatLine = (value) => Number.isFinite(Number(value)) ? Number(value).toFixed(Number(value) % 1 === 0 ? 0 : 1) : "--";
   const setText = (selector, value) => document.querySelectorAll(selector).forEach((node) => { node.textContent = value; });
@@ -84,7 +85,7 @@
       buckets.forEach((bucket) => {
         const card = document.createElement("article");
         card.className = "confidence-card";
-        card.innerHTML = `<div><h3>${escapeHtml(bucket.label)}</h3><span>${escapeHtml(bucket.range)}</span></div><strong>${formatPercent(bucket.all?.win_rate)}</strong><p>${formatShort(bucket.all?.total)} raw rows · ${formatPercent(bucket.under?.win_rate)} UNDER · ${formatPercent(bucket.over?.win_rate)} OVER</p>`;
+        card.innerHTML = `<div><h3>${escapeHtml(bucket.label)}</h3><span>${escapeHtml(bucket.range)}</span></div><strong>${formatPercent(bucket.under?.win_rate)} UNDER · ${formatPercent(bucket.over?.win_rate)} OVER</strong><p>${formatPercent(bucket.all?.win_rate)} combined · ${formatShort(bucket.all?.total)} raw rows</p>`;
         strip.appendChild(card);
       });
       const total = buckets.reduce((sum, bucket) => sum + Number(bucket.all?.total || 0), 0);
@@ -96,7 +97,7 @@
   const createRow = (item) => {
     const row = document.createElement("tr");
     const result = String(item.result || "push").toUpperCase();
-    row.innerHTML = `<td class="num">${escapeHtml(item.game_date || "--")}</td><td><span class="sport-code">${escapeHtml(item.sport || "--")}</span></td><td class="player-cell">${escapeHtml(item.player_name || "--")}</td><td>${escapeHtml(`${titleCase(item.stat_type)} ${String(item.predicted_direction || "").toUpperCase()}`)}</td><td class="num">${formatLine(item.line)}</td><td class="num">${formatPercent(item.confidence_pct || item.predicted_score)}</td><td class="num">${formatLine(item.actual_value)}</td><td><span class="result-pill ${resultClass(result)}">${escapeHtml(result)}</span></td><td>${escapeHtml(titleCase(item.bookmaker))}</td>`;
+    row.innerHTML = `<td class="num">${escapeHtml(item.game_date || "--")}</td><td><span class="sport-code">${escapeHtml(item.sport || "--")}</span></td><td class="player-cell">${escapeHtml(item.player_name || "--")}</td><td>${escapeHtml(`${titleCase(item.stat_type)} ${String(item.predicted_direction || "").toUpperCase()}`)}</td><td class="num">${formatLine(item.line)}</td><td class="num">${formatScore(item.confidence_pct || item.predicted_score)}</td><td class="num">${formatLine(item.actual_value)}</td><td><span class="result-pill ${resultClass(result)}">${escapeHtml(result)}</span></td><td>${escapeHtml(titleCase(item.bookmaker))}</td>`;
     return row;
   };
 
