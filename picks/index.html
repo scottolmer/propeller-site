@@ -1034,8 +1034,12 @@ nav .btn { padding: 10px 20px; font-size: 14px; flex-shrink: 0; }
   gap: 20px;
 }
 
+@media (max-width: 639px) {
+  .stats-grid .stat-card:last-child { grid-column: 1 / -1; }
+}
+
 @media (min-width: 640px) {
-  .stats-grid { grid-template-columns: repeat(4, 1fr); }
+  .stats-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
 .stat-card {
@@ -1448,8 +1452,8 @@ footer {
       </a>
 
       <!-- Placeholder sixth card: links to results -->
-      <a href="/results/" class="sport-card fade-in delay-2" role="listitem" aria-label="View Verified Results">
-        <div class="sport-card-icon" aria-hidden="true" style="font-size:20px;">57%</div>
+      <a href="/results/" class="sport-card fade-in delay-2" role="listitem" aria-label="View the historical results archive">
+        <div class="sport-card-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg></div>
         <div class="sport-card-name">Historical Results Archive</div>
         <p class="sport-card-desc">Inspect dated raw-row and collapsed-ledger totals, source APIs, grading rules, and the limits of legacy retrospective data.</p>
         <span class="sport-card-cta">View Record <span class="sport-card-arrow" aria-hidden="true">&#8594;</span></span>
@@ -1485,7 +1489,7 @@ footer {
       <a href="/picks/underdog/" class="platform-card fade-in delay-2" role="listitem" aria-label="Underdog Picks">
         <div class="platform-card-label">Pick&rsquo;em Platform</div>
         <div class="platform-card-name">Underdog Picks</div>
-        <p class="platform-card-desc">Underdog Fantasy offers unique over/under lines that can diverge from the consensus. Spot the best edges with Propeller&rsquo;s no-vig analysis.</p>
+        <p class="platform-card-desc">Underdog Fantasy offers unique over/under lines that can diverge from the consensus. Compare the line with other apps before you decide.</p>
         <span class="platform-card-link">See Underdog Picks <span aria-hidden="true">&#8594;</span></span>
       </a>
 
@@ -1542,14 +1546,14 @@ footer {
         <a href="/compare/" class="pathway-card fade-in delay-1">
           <p class="pathway-card-label">Choose the right setup</p>
           <h3>Compare platforms and tools</h3>
-          <p>If the question is whether to use Pick6, PrizePicks, Propeller, OddsJam, or BettingPros, route into the comparison pages.</p>
+          <p>Not sure which app or research tool fits you? Compare them side by side.</p>
           <span>View comparisons <i data-lucide="arrow-right" style="width:15px;height:15px;"></i></span>
         </a>
 
         <a href="/results/" class="pathway-card fade-in delay-2">
           <p class="pathway-card-label">Check the proof</p>
-          <h3>Review verified results</h3>
-          <p>Keep the public record close to the picks hub so users and crawlers see the trust pages as part of the main flow.</p>
+          <h3>Read the results archive</h3>
+          <p>See what we record, how it is counted, and what the numbers can't tell you.</p>
           <span>See results <i data-lucide="arrow-right" style="width:15px;height:15px;"></i></span>
         </a>
       </div>
@@ -1586,7 +1590,7 @@ footer {
 
       <div class="how-step fade-in delay-3">
         <span class="how-step-num">04</span>
-        <div class="how-step-title">Graded &amp; Tracked</div>
+        <div class="how-step-title">Recorded in the archive</div>
         <p class="how-step-desc">After events finish, stored historical analysis rows are graded against actual results and added to the archive. The Results page explains repeats, retrospective data, and both counting units.</p>
       </div>
 
@@ -1607,17 +1611,13 @@ footer {
     <div class="stats-grid">
       <div class="stat-card fade-in">
         <span class="stat-card-value">Public</span>
-        <span class="stat-card-label">Transparent grading across supported sports</span>
+        <span class="stat-card-label">Results archive, with its limits explained</span>
       </div>
       <div class="stat-card fade-in delay-1">
         <span class="stat-card-value">Multi</span>
         <span class="stat-card-label">Sport-Specific Signals scoring listed props</span>
       </div>
       <div class="stat-card fade-in delay-2">
-        <span class="stat-card-value">17K+</span>
-        <span class="stat-card-label">Graded prop legs across all sports this season</span>
-      </div>
-      <div class="stat-card fade-in delay-3">
         <span class="stat-card-value">5</span>
         <span class="stat-card-label">Sports covered &mdash; NBA, NHL, MLB, NFL, Soccer</span>
       </div>

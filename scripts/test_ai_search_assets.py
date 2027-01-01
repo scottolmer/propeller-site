@@ -45,6 +45,24 @@ class LlmsSnapshotTests(unittest.TestCase):
             self.refresh("# Propeller Picks\n")
 
 
+class ResultsSnapshotWordingTests(unittest.TestCase):
+    """Win rates and scores must not read as a chance of winning after a refresh."""
+
+    def test_confidence_cards_lead_with_the_under_over_split(self):
+        side = lambda total, rate: {"total": total, "win_rate": rate}
+        bucket = {"key": "high", "label": "High Confidence", "range": "75+",
+                  "all": side(232882, 89.0), "under": side(230484, 89.3), "over": side(2398, 63.3)}
+        card = snapshots.confidence_cards({"raw_confidence_buckets": [bucket]})
+        self.assertIn("<strong>89.3% UNDER · 63.3% OVER</strong>", card)
+        self.assertIn("<p>89.0% combined · 233K raw rows</p>", card)
+
+    def test_ledger_scores_are_not_percentages(self):
+        row = {"player_name": "Test Player", "game_date": "2026-12-30", "result": "win", "confidence_pct": 63.7}
+        rows = snapshots.ledger_rows({"recent_ledger_sample": [row]})
+        self.assertIn('<td class="num">63.7</td>', rows)
+        self.assertNotIn("63.7%", rows)
+
+
 class ProspectiveLedgerTests(unittest.TestCase):
     def pick(self, **overrides):
         value = {"player_name": "Test Player", "stat_type": "hits", "line": 1.5, "final_direction": "OVER", "final_score": 22.5, "confidence": 77}

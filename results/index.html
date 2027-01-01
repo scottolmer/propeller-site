@@ -100,7 +100,7 @@
 
 
 <link rel="stylesheet" href="/assets/css/home-redesign.css?v=20260624-nav3">
-  <link rel="stylesheet" href="/assets/css/results-redesign.css">
+  <link rel="stylesheet" href="/assets/css/results-redesign.css?v=20270101">
   <script src="/assets/js/analytics-loader.js?v=20260915"></script>
   <!-- PP_SITE_HEAD_START -->
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -239,21 +239,22 @@
           <div class="confidence-strip" data-confidence-strip>
             <article class="confidence-card">
               <div><h3>High Confidence</h3><span>75+</span></div>
-              <strong>89.0%</strong>
-              <p>233K raw rows · 89.3% UNDER · 63.3% OVER</p>
+              <strong>89.3% UNDER · 63.3% OVER</strong>
+              <p>89.0% combined · 233K raw rows</p>
             </article>
             <article class="confidence-card">
               <div><h3>Medium Confidence</h3><span>65-74</span></div>
-              <strong>76.8%</strong>
-              <p>1.06M raw rows · 77.6% UNDER · 58.6% OVER</p>
+              <strong>77.6% UNDER · 58.6% OVER</strong>
+              <p>76.8% combined · 1.06M raw rows</p>
             </article>
             <article class="confidence-card">
               <div><h3>Slight Confidence</h3><span>55-64</span></div>
-              <strong>60.6%</strong>
-              <p>2.16M raw rows · 62.7% UNDER · 54.1% OVER</p>
+              <strong>62.7% UNDER · 54.1% OVER</strong>
+              <p>60.6% combined · 2.16M raw rows</p>
             </article>
           </div>
 <!-- PP_CONFIDENCE_SNAPSHOT_END -->
+          <p class="confidence-caveat">Most of these rows are UNDERs, and many are repeated snapshots. These rates are not your chance of winning.</p>
           <div class="confidence-footer">
             <span data-confidence-note>4,729,090 raw historical rows; descriptive outcome rates, not ROI.</span>
             <a href="/track-record/">How confidence is calculated</a>
@@ -265,7 +266,7 @@
         <div class="results-container ledger-section">
           <div class="section-head">
             <h2>Recent ledger sample.</h2>
-            <p>A sample of rows retained after the current API collapse rules, including line, signal score, actual result, and book. This feed does not prove pre-event publication.</p>
+            <p>A sample of rows retained after the current API collapse rules, including line, signal score, actual result, and book. The confidence score is not a win chance. This feed does not prove pre-event publication.</p>
           </div>
           <div class="ledger-toolbar">
             <span data-ledger-summary>One recent row per player from 622,832 collapsed ledger entries (wins and losses)</span>
@@ -280,7 +281,7 @@
                   <th>Player</th>
                   <th>Market</th>
                   <th>Line</th>
-                  <th>Conf</th>
+                  <th>Confidence score</th>
                   <th>Actual</th>
                   <th>Result</th>
                   <th>Book</th>
@@ -294,7 +295,7 @@
                   <td class="player-cell">Mike Gesicki</td>
                   <td>Reception Yds UNDER</td>
                   <td class="num">20.5</td>
-                  <td class="num">65.0%</td>
+                  <td class="num">65.0</td>
                   <td class="num">25.0</td>
                   <td><span class="result-pill result-loss">LOSS</span></td>
                   <td>Betmgm</td>
@@ -305,7 +306,7 @@
                   <td class="player-cell">Justice Hill</td>
                   <td>Rush Rec Yds OVER</td>
                   <td class="num">62.5</td>
-                  <td class="num">65.0%</td>
+                  <td class="num">65.0</td>
                   <td class="num">90.0</td>
                   <td><span class="result-pill result-win">WIN</span></td>
                   <td>Draftkings Pick6</td>
@@ -316,7 +317,7 @@
                   <td class="player-cell">Andrei Iosivas</td>
                   <td>Reception Yds UNDER</td>
                   <td class="num">9.5</td>
-                  <td class="num">65.0%</td>
+                  <td class="num">65.0</td>
                   <td class="num">15.0</td>
                   <td><span class="result-pill result-loss">LOSS</span></td>
                   <td>Draftkings</td>
@@ -327,7 +328,7 @@
                   <td class="player-cell">Joe Burrow</td>
                   <td>Rush Yds OVER</td>
                   <td class="num">6.5</td>
-                  <td class="num">65.0%</td>
+                  <td class="num">65.0</td>
                   <td class="num">2.0</td>
                   <td><span class="result-pill result-loss">LOSS</span></td>
                   <td>Betmgm</td>
@@ -338,7 +339,7 @@
                   <td class="player-cell">Derrick Henry</td>
                   <td>Rush Rec Yds UNDER</td>
                   <td class="num">64.5</td>
-                  <td class="num">65.0%</td>
+                  <td class="num">65.0</td>
                   <td class="num">117.0</td>
                   <td><span class="result-pill result-loss">LOSS</span></td>
                   <td>Underdog</td>
@@ -349,7 +350,7 @@
                   <td class="player-cell">Elijah Sarratt</td>
                   <td>Rec Yds UNDER</td>
                   <td class="num">1.5</td>
-                  <td class="num">65.0%</td>
+                  <td class="num">65.0</td>
                   <td class="num">0.0</td>
                   <td><span class="result-pill result-win">WIN</span></td>
                   <td>Prizepicks</td>
@@ -360,7 +361,7 @@
                   <td class="player-cell">Chase Brown</td>
                   <td>Rush Reception Yds OVER</td>
                   <td class="num">66.5</td>
-                  <td class="num">65.0%</td>
+                  <td class="num">65.0</td>
                   <td class="num">42.0</td>
                   <td><span class="result-pill result-loss">LOSS</span></td>
                   <td>Draftkings</td>
@@ -371,7 +372,7 @@
                   <td class="player-cell">Drew Sample</td>
                   <td>Rec Yds UNDER</td>
                   <td class="num">11.5</td>
-                  <td class="num">65.0%</td>
+                  <td class="num">65.0</td>
                   <td class="num">14.0</td>
                   <td><span class="result-pill result-loss">LOSS</span></td>
                   <td>Prizepicks</td>
@@ -382,7 +383,7 @@
                   <td class="player-cell">Colbie Young</td>
                   <td>Rec Yds UNDER</td>
                   <td class="num">8.5</td>
-                  <td class="num">65.0%</td>
+                  <td class="num">65.0</td>
                   <td class="num">12.0</td>
                   <td><span class="result-pill result-loss">LOSS</span></td>
                   <td>Prizepicks</td>
@@ -393,7 +394,7 @@
                   <td class="player-cell">Dohnte Meyers</td>
                   <td>Rec Yds UNDER</td>
                   <td class="num">7.5</td>
-                  <td class="num">65.0%</td>
+                  <td class="num">65.0</td>
                   <td class="num">10.0</td>
                   <td><span class="result-pill result-loss">LOSS</span></td>
                   <td>Draftkings Pick6</td>
@@ -516,7 +517,7 @@
 <!-- PP_SITE_FOOTER_END -->
   </div>
   <script src="/assets/js/mobile-nav.js?v=20260624-nav3" defer></script>
-  <script src="/assets/js/results-ledger.js" defer></script>
+  <script src="/assets/js/results-ledger.js?v=20270101" defer></script>
   <script src="/assets/js/analytics-events.js?v=20260817" defer></script>
   <script src="/assets/js/site-nav.js?v=20260712" defer></script>
 </body>

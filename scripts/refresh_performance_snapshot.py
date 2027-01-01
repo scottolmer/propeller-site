@@ -158,6 +158,11 @@ def format_percent(value: float) -> str:
     return f"{float(value):.1f}%"
 
 
+def format_score(value: float | None) -> str:
+    """Confidence is a research score, so it is never shown as a percentage."""
+    return f"{float(value or 0):.1f}"
+
+
 def human_date(value: str) -> str:
     parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
     return parsed.strftime("%B %-d, %Y")
@@ -206,8 +211,8 @@ def confidence_cards(snapshot: dict) -> str:
         cards.append(
             f'''            <article class="confidence-card">
               <div><h3>{html.escape(str(bucket['label']))}</h3><span>{html.escape(str(bucket['range']))}</span></div>
-              <strong>{format_percent(bucket['all']['win_rate'])}</strong>
-              <p>{format_short(bucket['all']['total'])} raw rows · {format_percent(bucket['under']['win_rate'])} UNDER · {format_percent(bucket['over']['win_rate'])} OVER</p>
+              <strong>{format_percent(bucket['under']['win_rate'])} UNDER · {format_percent(bucket['over']['win_rate'])} OVER</strong>
+              <p>{format_percent(bucket['all']['win_rate'])} combined · {format_short(bucket['all']['total'])} raw rows</p>
             </article>'''
         )
     return '''          <div class="confidence-strip" data-confidence-strip>
@@ -291,7 +296,7 @@ def ledger_rows(snapshot: dict) -> str:
                   <td class="player-cell">{html.escape(str(row.get('player_name') or '--'))}</td>
                   <td>{html.escape(f'{market} {direction}')}</td>
                   <td class="num">{html.escape(str(row.get('line') if row.get('line') is not None else '--'))}</td>
-                  <td class="num">{format_percent(row.get('confidence_pct') or 0)}</td>
+                  <td class="num">{format_score(row.get('confidence_pct'))}</td>
                   <td class="num">{html.escape(str(row.get('actual_value') if row.get('actual_value') is not None else '--'))}</td>
                   <td><span class="result-pill {result_class}">{html.escape(result.upper())}</span></td>
                   <td>{html.escape(bookmaker)}</td>
