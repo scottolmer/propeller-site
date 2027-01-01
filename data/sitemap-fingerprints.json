@@ -1,8 +1,8 @@
 {
   "entries": {
     "https://propellerpicks.com/": {
-      "fingerprint": "3d0a97c51c82e841634332171c3d552b2d4881f671729ee4577bdfd76dd3761c",
-      "lastmod": "2026-12-31",
+      "fingerprint": "3b9f182a62e8c5e64378352f074b179224e08c51462e1be2b24f075136454417",
+      "lastmod": "2027-01-01",
       "source": "index.html"
     },
     "https://propellerpicks.com/about/": {
@@ -16,17 +16,32 @@
       "source": "ai-sports-betting/index.html"
     },
     "https://propellerpicks.com/analyzer/": {
-      "fingerprint": "85a6cb1a0ad50393e3b1df9e889f6fd9d5882315e735696f84367f972a79ccc0",
+      "fingerprint": "e462d60968d89c68c02d9b079969632cde0cb5cf26efb2e654c46f633e883706",
       "lastmod": "2027-01-01",
       "source": "analyzer/index.html"
     },
     "https://propellerpicks.com/analyzer/nba/": {
-      "fingerprint": "47bac3769684fbb98ec12a756e9c5ff324d77d902bac1aad6611a547c65d845c",
+      "fingerprint": "2a6e32aeece6e97d19f1ac3cc703b5e6cd9699a4164ecbf5f3485ea09e15aeda",
       "lastmod": "2027-01-01",
       "source": "analyzer/nba/index.html"
     },
+    "https://propellerpicks.com/analyzer/nba/josh-okogie/": {
+      "fingerprint": "fd1a0de69d170c182ab97196181cd468acdeb0cd986a3d595820f4adc71131d4",
+      "lastmod": "2027-01-01",
+      "source": "analyzer/nba/josh-okogie/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/max-christie/": {
+      "fingerprint": "d1b0d1b954eb47e608d88382b6707085a583e0d9be2a81364c6a29c81dbd2fc4",
+      "lastmod": "2027-01-01",
+      "source": "analyzer/nba/max-christie/index.html"
+    },
+    "https://propellerpicks.com/analyzer/nba/tre-johnson/": {
+      "fingerprint": "3f332377709ee0c69141f2b2f39bbf880686e722cd2161b4024b0c006f2e1b4b",
+      "lastmod": "2027-01-01",
+      "source": "analyzer/nba/tre-johnson/index.html"
+    },
     "https://propellerpicks.com/analyzer/nfl/": {
-      "fingerprint": "b5a0c76e9c8a993e9d1ee18f3e864f619706bbadc07b14841df528def0b61ce5",
+      "fingerprint": "820730a29fd6538630ba270d2e8937254428ba6124231af465394badb7f52bf5",
       "lastmod": "2027-01-01",
       "source": "analyzer/nfl/index.html"
     },
@@ -336,8 +351,8 @@
       "source": "mcp/index.html"
     },
     "https://propellerpicks.com/picks/": {
-      "fingerprint": "ce9f945a7b8a15cf78d13f706b12d9ede7ec9c8eec8dece98f3ea318c7a0782c",
-      "lastmod": "2026-12-31",
+      "fingerprint": "733409e680b7b93054179e43734f7e06e724e162e11766452000e5b2130e1a59",
+      "lastmod": "2027-01-01",
       "source": "picks/index.html"
     },
     "https://propellerpicks.com/picks/betmgm/": {
@@ -366,37 +381,37 @@
       "source": "picks/mlb/index.html"
     },
     "https://propellerpicks.com/picks/nba/": {
-      "fingerprint": "37e4cfc2abaf03fc29969ebf28bc5731bf2b471f71ff75a4cb3433b35de5b135",
+      "fingerprint": "a73db70391b5ae388dee7e682924555f106683c77fdff3e9c3da4167186f8025",
       "lastmod": "2027-01-01",
       "source": "picks/nba/index.html"
     },
     "https://propellerpicks.com/picks/nfl/": {
-      "fingerprint": "f65182ed3e721a6843f0e168dc88519f225ae2260cfdbc23742af25e0fd395b4",
+      "fingerprint": "d8bdb75b0b834a3a672bddad39225290fb2d8c66e7a3e469d7b82d8bce142e24",
       "lastmod": "2027-01-01",
       "source": "picks/nfl/index.html"
     },
     "https://propellerpicks.com/picks/nhl/": {
-      "fingerprint": "1f81251bffa22f0048cfeba9b1f2b6b6a1eaf3bbb25e04f3781491355d40b61e",
-      "lastmod": "2026-12-31",
+      "fingerprint": "1d7979ce2d8bf66811698d44bd20ebea0c58cf3d2f7ab578be9f2032f4a97975",
+      "lastmod": "2027-01-01",
       "source": "picks/nhl/index.html"
     },
     "https://propellerpicks.com/picks/pick6/": {
-      "fingerprint": "aa7a997a912f97c05989fb180cde652710df1f6ae1720f42005cdf95c2309095",
+      "fingerprint": "809a369be2875c739458a1a4d94fd354ab3eb7cb64fa5d8f4d6369d332ed856e",
       "lastmod": "2027-01-01",
       "source": "picks/pick6/index.html"
     },
     "https://propellerpicks.com/picks/prizepicks/": {
-      "fingerprint": "420fbbc9b211cf88b0d7f75459bd9bf749a67cba380f101264a7ab69347da1ec",
+      "fingerprint": "f043f6773907091f4b12b2342a6299644b5266f13922cb81dc075639c18b01ef",
       "lastmod": "2027-01-01",
       "source": "picks/prizepicks/index.html"
     },
     "https://propellerpicks.com/picks/soccer/": {
-      "fingerprint": "ab7418ed728cb34932e4c216776d95ef7c698b2e0a97c1960636f7196dbe6d11",
-      "lastmod": "2026-12-31",
+      "fingerprint": "6cedc2609af6aa4b0a78536433b833391efc0b300db5d14568fa0a1074566d79",
+      "lastmod": "2027-01-01",
       "source": "picks/soccer/index.html"
     },
     "https://propellerpicks.com/picks/underdog/": {
-      "fingerprint": "14ff73b6c90612bcb0e179136eb1e1c4b0863ffcdbfd7d22e191cdc7638beb7e",
+      "fingerprint": "342d51cf3dedc630b8a29b5b24230ae7fd541c23f0f7d0a4dc945997f2bf4291",
       "lastmod": "2027-01-01",
       "source": "picks/underdog/index.html"
     },
@@ -431,8 +446,8 @@
       "source": "research/prospective-record/index.html"
     },
     "https://propellerpicks.com/results/": {
-      "fingerprint": "b5b59e2ff265162031782caa49c79138611166643c9558bc0fbea968074b12aa",
-      "lastmod": "2026-12-31",
+      "fingerprint": "81629e8fd5f15090293fabcf1e7c1b2f9d950142a060092ef1a971772177ab92",
+      "lastmod": "2027-01-01",
       "source": "results/index.html"
     },
     "https://propellerpicks.com/results/mlb-2026-season/": {
@@ -481,8 +496,8 @@
       "source": "tools/underdog-payout-calculator/index.html"
     },
     "https://propellerpicks.com/track-record/": {
-      "fingerprint": "b31b6f87c102bf77fbc7e6cc8d6bcf6e77692b2681e7926f5b58faa8bf2213e6",
-      "lastmod": "2026-12-31",
+      "fingerprint": "d191aa74407efa1c0c311f66a827023b93beb918c2e4db27573ba397a1f34949",
+      "lastmod": "2027-01-01",
       "source": "track-record/index.html"
     }
   },
