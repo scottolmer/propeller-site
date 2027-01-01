@@ -930,16 +930,6 @@ nav .btn { padding: 10px 20px; font-size: 14px; flex-shrink: 0; }
   margin-top: 14px;
 }
 
-.confidence-bar-label {
-  display: flex;
-  justify-content: space-between;
-  font-size: 11px;
-  color: var(--text-tertiary);
-  margin-bottom: 5px;
-  text-transform: uppercase;
-  letter-spacing: 0.4px;
-}
-
 .confidence-bar-track {
   height: 4px;
   background: rgba(255,255,255,0.06);
@@ -2292,7 +2282,7 @@ function buildPickCard(pick, index, blurred) {
         ${team ? `<div class="pick-team">${escHtml(team)}</div>` : ''}
       </div>
       <div style="text-align:right;">
-        <div class="pick-confidence">${conf !== null ? conf + '%' : '--'}</div>
+        <div class="pick-confidence">${conf !== null ? conf : '--'}</div>
         <div class="pick-confidence-label">Confidence</div>
       </div>
     </div>
@@ -2309,11 +2299,7 @@ function buildPickCard(pick, index, blurred) {
       </span>
     </div>
 
-    <div class="confidence-bar-wrap">
-      <div class="confidence-bar-label">
-        <span>Edge</span>
-        <span>${conf !== null ? conf + '%' : '--'}</span>
-      </div>
+    <div class="confidence-bar-wrap" aria-hidden="true">
       <div class="confidence-bar-track">
         <div class="confidence-bar-fill" style="width:${barWidth}%;"></div>
       </div>
