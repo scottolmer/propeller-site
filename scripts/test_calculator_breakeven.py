@@ -181,14 +181,14 @@ class BreakEvenTables(unittest.TestCase):
         checks = (
             (
                 PAGES["PrizePicks"],
-                "September 9, 2026",
-                "At the standard rates checked September 9, 2026, a 6-pick PrizePicks "
+                "January 1, 2027",
+                "At the standard rates checked January 1, 2027, a 6-pick PrizePicks "
                 "Power Play needs each pick to hit about 54.7% of the time to break even.",
             ),
             (
                 PAGES["Underdog"],
-                "November 14, 2026",
-                "At the standard rates checked November 14, 2026, a 6-pick Underdog "
+                "January 1, 2027",
+                "At the standard rates checked January 1, 2027, a 6-pick Underdog "
                 "Standard entry needs each pick to hit about 55.3% of the time to break even.",
             ),
         )

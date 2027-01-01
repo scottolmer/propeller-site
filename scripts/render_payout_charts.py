@@ -36,28 +36,28 @@ FONT = "Helvetica, Arial, sans-serif"
 CHARTS = [
     {
         "page": "tools/prizepicks-payout-calculator/index.html",
-        "image": "images/charts/prizepicks-payout-chart-2026.svg",
-        "title": "PrizePicks Payout Chart 2026",
+        "image": "images/charts/prizepicks-payout-chart-2027.svg",
+        "title": "PrizePicks Payout Chart 2027",
         "tables": [
             ("PrizePicks Power Play payout chart", "Power Play (all picks must hit)"),
             ("PrizePicks Flex Play payout chart", "Flex Play (partial wins)"),
         ],
         "footnote": "Standard Player Pick rates. Promotions and special projections can change the payout; "
                     "confirm the final screen in the PrizePicks app.",
-        "alt": "PrizePicks payout chart for 2026. Power Play pays {power}. "
+        "alt": "PrizePicks payout chart for 2027. Power Play pays {power}. "
                "Flex Play pays partial wins too, for example {flex}.",
     },
     {
         "page": "tools/underdog-payout-calculator/index.html",
-        "image": "images/charts/underdog-payout-chart-2026.svg",
-        "title": "Underdog Payout Chart 2026",
+        "image": "images/charts/underdog-payout-chart-2027.svg",
+        "title": "Underdog Payout Chart 2027",
         "tables": [
             ("Underdog Standard payout chart", "Standard (all picks must hit)"),
             ("Underdog Flex payout chart", "Flex (partial wins)"),
         ],
         "footnote": "Published base payouts. Modifiers, promotions and entry terms can change the amount; "
                     "confirm the final screen in the Underdog app.",
-        "alt": "Underdog payout chart for 2026. Standard entries pay {power}. "
+        "alt": "Underdog payout chart for 2027. Standard entries pay {power}. "
                "Flex entries pay partial wins too, for example {flex}.",
     },
 ]
