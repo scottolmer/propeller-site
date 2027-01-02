@@ -16,199 +16,19 @@
       "source": "ai-sports-betting/index.html"
     },
     "https://propellerpicks.com/analyzer/": {
-      "fingerprint": "05a3f17c9fa5249cb0b4811e74af172a5f2a2bbf3242e7678828290e85af9351",
+      "fingerprint": "c52c3f22bf2a737fa132cb009b84174c49236b6a9b26935e34c257cca25fde10",
       "lastmod": "2027-01-02",
       "source": "analyzer/index.html"
     },
     "https://propellerpicks.com/analyzer/nba/": {
-      "fingerprint": "5a5126bbfde903b9e8ce2259dbb449f535268f882d7f7cd5fd1dc505972def09",
+      "fingerprint": "620153bc03636ee7d85f1b05df65cb0d95995d434ad7bbed22462bff05ea2395",
       "lastmod": "2027-01-02",
       "source": "analyzer/nba/index.html"
     },
-    "https://propellerpicks.com/analyzer/nba/nikola-jokic/": {
-      "fingerprint": "2b84e77302d0771c75c70dc4858fb3f88fa5ffa1ef8b8b9e6bc4db97687bb48c",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nba/nikola-jokic/index.html"
-    },
     "https://propellerpicks.com/analyzer/nfl/": {
-      "fingerprint": "e67027d2321cf36596509550c9edbc41db9f399c4fcd5c71a6cd4692252bf158",
+      "fingerprint": "49fee65590a3395491e34dd82e1a33d4ef03525b24fec99dce1267240ffd3d02",
       "lastmod": "2027-01-02",
       "source": "analyzer/nfl/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/antonio-williams/": {
-      "fingerprint": "fef9d327c15df8450198871c6fd50ec90608b3469d1b310ad5359ed2f3a6e7af",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/antonio-williams/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/austin-ekeler/": {
-      "fingerprint": "6e91d44e3dc457a5c9133a49559807761c8f0faa0ca0edfa787cd79cfd54f51b",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/austin-ekeler/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/bhayshul-tuten/": {
-      "fingerprint": "3d4a09ba66dc8117d590629021590ed0016d255f446b228d99aa57bdb5592006",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/bhayshul-tuten/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/brenton-strange/": {
-      "fingerprint": "8f3a8e8c5e5d8b0b86afeaeaf56ebbfb59c5f9307b1aab82f08afddb495dcf09",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/brenton-strange/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/chig-okonkwo/": {
-      "fingerprint": "a634dae2415168effec6d66da504d238124e2b12459ccb289e5ab978f201d90c",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/chig-okonkwo/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/cyrus-allen/": {
-      "fingerprint": "89f274febe620016fe7a341cbd27393180dbfd8420db3ad5a40b970fd4796ddf",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/cyrus-allen/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/david-njoku/": {
-      "fingerprint": "bdc167a9f1db7f547f0cfeac389c7357d9ab57ef891bb4ac1b812df3f30e2303",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/david-njoku/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/emmett-johnson/": {
-      "fingerprint": "d940e135e5e0e9b345a5b446da33b6b90ac29d719681bab2b5e1522bb2bc5c6b",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/emmett-johnson/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/jayden-daniels/": {
-      "fingerprint": "23521ad31ba210f02995bc3e6829d70bc9a40892ba7331942fe990edd91a91fa",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/jayden-daniels/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/josh-downs/": {
-      "fingerprint": "f7ac256b88bf9183513cc1108deb6440577d65a3e85c8debe5b0ec09d922d42c",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/josh-downs/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/keaton-mitchell/": {
-      "fingerprint": "ca9f9b5342072c6045346450688eb7234900b7d415c18e61d69f92aa2ac32324",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/keaton-mitchell/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/oronde-gadsden/": {
-      "fingerprint": "9c2e046cdfedcaac471f91648b3f9a46ff1421cef305033040f3652202f3ff99",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/oronde-gadsden/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/patrick-mahomes/": {
-      "fingerprint": "f4400757b77fb37c51169c1c9fa10363e07fc7cb0556b0e7c81e20b3795226e4",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/patrick-mahomes/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/rashee-rice/": {
-      "fingerprint": "6214af34969be33cf50d8dceeec4c6e33ce96beb60fe49dd9bcaaa5dc6c7666e",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/rashee-rice/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/travis-hunter/": {
-      "fingerprint": "3a0e809fb1416327473943bdf3673adbd99b1a82e9e0da5de17145f8db1f3b76",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/travis-hunter/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/trevor-lawrence/": {
-      "fingerprint": "9b80edd281fdc7b693253078e73ac9c28793aa7a95c5828551b2228c49cdbb33",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/trevor-lawrence/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/van-jefferson/": {
-      "fingerprint": "91777ed41ca3941c662ce8a1638cc1d603a6977c165279fa0c4232a8c15329c3",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/van-jefferson/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nfl/xavier-worthy/": {
-      "fingerprint": "77042fafaf29086ecefe7c6c2eb70312c757bc1088414f16f6cffd3dd1c61e75",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nfl/xavier-worthy/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/colton-dach/": {
-      "fingerprint": "a58ff855c5c9fb92709c4c41d8623e915ed639f9854c434795045a633479877a",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/colton-dach/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/connor-mcdavid/": {
-      "fingerprint": "a528ff9b5967b850527a2aa561ed8ff66f6503aeaa4e11d33c1f0ead7cbb4d37",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/connor-mcdavid/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/evan-bouchard/": {
-      "fingerprint": "788dc8d4c896eaee62e91c5fc30bae910753883539d8abf3efd73228fd3eec23",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/evan-bouchard/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/jacob-markstrom/": {
-      "fingerprint": "64d6b0afd9b13251bbd1c8819ed4ff57f56fe9fd64c73cb05d007671d0a0a6fa",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/jacob-markstrom/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/jake-walman/": {
-      "fingerprint": "d7fa1b1f159bebe585e63e6f08328ca8782455e27a07bdf49aa824d4b3454435",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/jake-walman/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/josh-anderson/": {
-      "fingerprint": "d316b913980b7a27f64ce9ca81a1fc03aa9fa7375bbc49bb7cffe9848171ff69",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/josh-anderson/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/kasperi-kapanen/": {
-      "fingerprint": "8520f5a74271de794a14e01f1a49d326f52dfdc1ebe7aba3d488c04a64f717f4",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/kasperi-kapanen/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/kirby-dach/": {
-      "fingerprint": "789426af3c385f9237207504a1b2851f640fbec941978861f5e43f95cbb6f21b",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/kirby-dach/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/leon-draisaitl/": {
-      "fingerprint": "705808fef694d51440dfffc5ec8ae20f3a2d80f7b48c60152eabcf38dcf79fa4",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/leon-draisaitl/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/matt-savoie/": {
-      "fingerprint": "779e3fa6ba1d60f54068f2e3d9e82f643e46434c793924e82ab048c76fac22d2",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/matt-savoie/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/mattias-ekholm/": {
-      "fingerprint": "533e761d42431b0e04e242f4770453209151764c30665902e965a22e14689ffa",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/mattias-ekholm/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/michael-brandsegg-nygard/": {
-      "fingerprint": "a36760672aa078e45f637e3d7cc86cadf16b0a436792937b4811041d45c36a5c",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/michael-brandsegg-nygard/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/mike-matheson/": {
-      "fingerprint": "7e0f7cc73d3bb3f358e11afcd545bbe8278bee78d312b5f3baf2c8fbb12650ed",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/mike-matheson/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/oliver-kapanen/": {
-      "fingerprint": "e91fd2ea01a295a47b578e7ff17b4b9da904ee087833d84e0a801a621817453a",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/oliver-kapanen/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/phillip-danault/": {
-      "fingerprint": "866322948130c3582004978b41c4555df633fb26b4ae5605652a2c8daf2e0404",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/phillip-danault/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/ryan-nugent-hopkins/": {
-      "fingerprint": "4ea9726eb73c0653bf325d56f03ef56ff24334f389fa452bbdb13c920eb89f6d",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/ryan-nugent-hopkins/index.html"
-    },
-    "https://propellerpicks.com/analyzer/nhl/vasily-podkolzin/": {
-      "fingerprint": "cc51761a640b1e2a2d206dd6c2c71e980e91909cc29bfb6c8e756e6bbac81d4e",
-      "lastmod": "2027-01-02",
-      "source": "analyzer/nhl/vasily-podkolzin/index.html"
     },
     "https://propellerpicks.com/blog/": {
       "fingerprint": "2cfd110d4d935bc1c4377d3b9f1ba9a173884d75adcb4f39675d9d1079161e31",
@@ -546,27 +366,27 @@
       "source": "picks/mlb/index.html"
     },
     "https://propellerpicks.com/picks/nba/": {
-      "fingerprint": "380a6c9d36735f8fd9763a1d642bff6bf284b982886facdd5a61c4deca8ae7c4",
+      "fingerprint": "4912887cae1caf336e7ffbf39242683fa19d303da5779c235c9034811d743bd1",
       "lastmod": "2027-01-02",
       "source": "picks/nba/index.html"
     },
     "https://propellerpicks.com/picks/nfl/": {
-      "fingerprint": "61758700dea5eaa5d2d21bd213f50c4740f968b82c3635931de43e9d8f3c0d19",
+      "fingerprint": "32885f3aa5b744284d8cedec94563fd7cb6cad9e9f5bf466ebf86af95e3578e3",
       "lastmod": "2027-01-02",
       "source": "picks/nfl/index.html"
     },
     "https://propellerpicks.com/picks/nhl/": {
-      "fingerprint": "1caba0d50a7c00575c7c3e6ad468664e476749fe467e6928d6775c04efe7da6b",
+      "fingerprint": "8685f2fe70f0b5dd7c5e65f1c1612f2fcbc1ee1201c75cd0f6f058161c8417ba",
       "lastmod": "2027-01-02",
       "source": "picks/nhl/index.html"
     },
     "https://propellerpicks.com/picks/pick6/": {
-      "fingerprint": "c5cc03b30be001ab40ea2cb53727cf9cd07927be07e75a3b906899868186464a",
+      "fingerprint": "b42bc8f62fffc10268a1295dc25928f76704ee51772d5c9ecf2aeb1127aa55d6",
       "lastmod": "2027-01-02",
       "source": "picks/pick6/index.html"
     },
     "https://propellerpicks.com/picks/prizepicks/": {
-      "fingerprint": "95f0660996ccf6c81032f306838291fad170ada393c1618c05062e8b91db1526",
+      "fingerprint": "921186eee95712129429ffc2d8c47d3e154b3120a96741c814ae528998e3cab1",
       "lastmod": "2027-01-02",
       "source": "picks/prizepicks/index.html"
     },
@@ -576,7 +396,7 @@
       "source": "picks/soccer/index.html"
     },
     "https://propellerpicks.com/picks/underdog/": {
-      "fingerprint": "1376b593b38e6e51fa549be5a79e406afcfd986580dca532225222f34b0d41a7",
+      "fingerprint": "27496e9d704144c3be407fefba42cc1f97f5ea59958cc7f13d53ff6828a88707",
       "lastmod": "2027-01-02",
       "source": "picks/underdog/index.html"
     },
@@ -611,7 +431,7 @@
       "source": "research/prospective-record/index.html"
     },
     "https://propellerpicks.com/results/": {
-      "fingerprint": "2fcaa5b8a89557938b3a6096fb553b8255daa49da05040fa8ee9ba342cd686fd",
+      "fingerprint": "38d876a0d292b5d63c945f01f103aafbfe91e38655c91eb0d3e26d966cff2074",
       "lastmod": "2027-01-02",
       "source": "results/index.html"
     },

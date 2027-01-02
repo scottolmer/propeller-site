@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-02T14:11:27Z",
+  "generated_at": "2027-01-02T16:02:41Z",
   "latest_sample_game_date": "2027-01-01",
   "canonical_report": "https://propellerpicks.com/results/",
   "historical_database": {
@@ -319,11 +319,11 @@
       "bookmaker": "betmgm"
     },
     {
-      "result_id": "pr_09dcf9ea44206e836c6c",
+      "result_id": "pr_385d4d5897a78cdce383",
       "sport": "nba",
       "player_name": "Naji Marshall",
       "stat_type": "pts_rebs_asts",
-      "line": 23.5,
+      "line": 24.5,
       "predicted_direction": "UNDER",
       "predicted_score": 36.5,
       "confidence_pct": 63.5,
@@ -347,11 +347,11 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_385d4d5897a78cdce383",
+      "result_id": "pr_09dcf9ea44206e836c6c",
       "sport": "nba",
       "player_name": "Naji Marshall",
       "stat_type": "pts_rebs_asts",
-      "line": 24.5,
+      "line": 23.5,
       "predicted_direction": "UNDER",
       "predicted_score": 36.5,
       "confidence_pct": 63.5,
@@ -697,11 +697,11 @@
       "bookmaker": "betmgm"
     },
     {
-      "result_id": "pr_fb5669ffd74a59165a00",
+      "result_id": "pr_1088cc7d1464842b40d0",
       "sport": "nba",
       "player_name": "Naji Marshall",
       "stat_type": "pts_rebs",
-      "line": 19.5,
+      "line": 20.5,
       "predicted_direction": "UNDER",
       "predicted_score": 36.9,
       "confidence_pct": 63.099998474121094,
@@ -711,11 +711,11 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_1088cc7d1464842b40d0",
+      "result_id": "pr_fb5669ffd74a59165a00",
       "sport": "nba",
       "player_name": "Naji Marshall",
       "stat_type": "pts_rebs",
-      "line": 20.5,
+      "line": 19.5,
       "predicted_direction": "UNDER",
       "predicted_score": 36.9,
       "confidence_pct": 63.099998474121094,
@@ -907,16 +907,16 @@
       "bookmaker": "betmgm"
     },
     {
-      "result_id": "pr_c7610a6eb444cb122998",
-      "sport": "nba",
-      "player_name": "Ja'Kobe Walter",
-      "stat_type": "pts_rebs",
-      "line": 17.5,
+      "result_id": "pr_692f07e05565bec42dd8",
+      "sport": "nhl",
+      "player_name": "Nils Hoglander",
+      "stat_type": "assists",
+      "line": 0.5,
       "predicted_direction": "UNDER",
       "predicted_score": 37.2,
       "confidence_pct": 62.79999923706055,
-      "result": "loss",
-      "actual_value": 22.0,
+      "result": "win",
+      "actual_value": 0.0,
       "game_date": "2027-01-01",
       "bookmaker": "draftkings"
     },
@@ -949,16 +949,16 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_692f07e05565bec42dd8",
-      "sport": "nhl",
-      "player_name": "Nils Hoglander",
-      "stat_type": "assists",
-      "line": 0.5,
+      "result_id": "pr_c7610a6eb444cb122998",
+      "sport": "nba",
+      "player_name": "Ja'Kobe Walter",
+      "stat_type": "pts_rebs",
+      "line": 17.5,
       "predicted_direction": "UNDER",
       "predicted_score": 37.2,
       "confidence_pct": 62.79999923706055,
-      "result": "win",
-      "actual_value": 0.0,
+      "result": "loss",
+      "actual_value": 22.0,
       "game_date": "2027-01-01",
       "bookmaker": "draftkings"
     },
@@ -1313,20 +1313,6 @@
       "bookmaker": "bovada"
     },
     {
-      "result_id": "pr_eaf360ef78b0bd2e5251",
-      "sport": "nba",
-      "player_name": "Tyler Herro",
-      "stat_type": "pts_rebs",
-      "line": 23.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 37.3,
-      "confidence_pct": 62.70000076293945,
-      "result": "loss",
-      "actual_value": 39.0,
-      "game_date": "2027-01-01",
-      "bookmaker": "draftkings"
-    },
-    {
       "result_id": "pr_5397c271f5c821deabf7",
       "sport": "nba",
       "player_name": "Brice Sensabaugh",
@@ -1337,6 +1323,20 @@
       "confidence_pct": 62.70000076293945,
       "result": "win",
       "actual_value": 15.0,
+      "game_date": "2027-01-01",
+      "bookmaker": "draftkings"
+    },
+    {
+      "result_id": "pr_eaf360ef78b0bd2e5251",
+      "sport": "nba",
+      "player_name": "Tyler Herro",
+      "stat_type": "pts_rebs",
+      "line": 23.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 37.3,
+      "confidence_pct": 62.70000076293945,
+      "result": "loss",
+      "actual_value": 39.0,
       "game_date": "2027-01-01",
       "bookmaker": "draftkings"
     },
@@ -1397,20 +1397,6 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_f3f5f4597f54bdb69b6c",
-      "sport": "nba",
-      "player_name": "Ja'Kobe Walter",
-      "stat_type": "pts_rebs",
-      "line": 16.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 37.6,
-      "confidence_pct": 62.400001525878906,
-      "result": "loss",
-      "actual_value": 22.0,
-      "game_date": "2027-01-01",
-      "bookmaker": "draftkings"
-    },
-    {
       "result_id": "pr_f42a6a51b4159f0cf6e4",
       "sport": "nba",
       "player_name": "Brice Sensabaugh",
@@ -1435,6 +1421,20 @@
       "confidence_pct": 62.400001525878906,
       "result": "loss",
       "actual_value": 40.0,
+      "game_date": "2027-01-01",
+      "bookmaker": "draftkings"
+    },
+    {
+      "result_id": "pr_f3f5f4597f54bdb69b6c",
+      "sport": "nba",
+      "player_name": "Ja'Kobe Walter",
+      "stat_type": "pts_rebs",
+      "line": 16.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 37.6,
+      "confidence_pct": 62.400001525878906,
+      "result": "loss",
+      "actual_value": 22.0,
       "game_date": "2027-01-01",
       "bookmaker": "draftkings"
     },
@@ -1565,20 +1565,6 @@
       "bookmaker": "draftkings"
     },
     {
-      "result_id": "pr_9188b503e3c8dc1e779c",
-      "sport": "nhl",
-      "player_name": "Alex Bump",
-      "stat_type": "assists",
-      "line": 0.5,
-      "predicted_direction": "UNDER",
-      "predicted_score": 37.9,
-      "confidence_pct": 62.099998474121094,
-      "result": "win",
-      "actual_value": 0.0,
-      "game_date": "2027-01-01",
-      "bookmaker": "betmgm"
-    },
-    {
       "result_id": "pr_781e1f428187d8dd74bd",
       "sport": "nba",
       "player_name": "Naji Marshall",
@@ -1591,6 +1577,20 @@
       "actual_value": 17.0,
       "game_date": "2027-01-01",
       "bookmaker": "draftkings"
+    },
+    {
+      "result_id": "pr_9188b503e3c8dc1e779c",
+      "sport": "nhl",
+      "player_name": "Alex Bump",
+      "stat_type": "assists",
+      "line": 0.5,
+      "predicted_direction": "UNDER",
+      "predicted_score": 37.9,
+      "confidence_pct": 62.099998474121094,
+      "result": "win",
+      "actual_value": 0.0,
+      "game_date": "2027-01-01",
+      "bookmaker": "betmgm"
     },
     {
       "result_id": "pr_0af2fda3ad0832ff42dd",
